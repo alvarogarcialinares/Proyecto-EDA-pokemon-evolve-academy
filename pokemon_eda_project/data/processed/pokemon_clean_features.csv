@@ -1,0 +1,1351 @@
+pokedex_number,name,type_1,type_2,hp,attack,defense,sp_attack,sp_defense,speed,base_stat_total,height_m,weight_kg,abilities,hidden_ability,generation,is_legendary,is_baby,ability_1,ability_2,has_second_type,has_hidden_ability,power_level
+1,Bulbasaur,Grass,Poison,45,49,49,65,65,45,318,0.7,6.9,overgrow|chlorophyll,chlorophyll,1,False,False,overgrow,,True,True,bajo
+2,Ivysaur,Grass,Poison,60,62,63,80,80,60,405,1.0,13.0,overgrow|chlorophyll,chlorophyll,1,False,False,overgrow,,True,True,medio
+3,Venusaur,Grass,Poison,80,82,83,100,100,80,525,2.0,100.0,overgrow|chlorophyll,chlorophyll,1,False,False,overgrow,,True,True,alto
+4,Charmander,Fire,Sin segundo tipo,39,52,43,60,50,65,309,0.6,8.5,blaze|solar-power,solar-power,1,False,False,blaze,,False,True,bajo
+5,Charmeleon,Fire,Sin segundo tipo,58,64,58,80,65,80,405,1.1,19.0,blaze|solar-power,solar-power,1,False,False,blaze,,False,True,medio
+6,Charizard,Fire,Flying,78,84,78,109,85,100,534,1.7,90.5,blaze|solar-power,solar-power,1,False,False,blaze,,True,True,alto
+7,Squirtle,Water,Sin segundo tipo,44,48,65,50,64,43,314,0.5,9.0,torrent|rain-dish,rain-dish,1,False,False,torrent,,False,True,bajo
+8,Wartortle,Water,Sin segundo tipo,59,63,80,65,80,58,405,1.0,22.5,torrent|rain-dish,rain-dish,1,False,False,torrent,,False,True,medio
+9,Blastoise,Water,Sin segundo tipo,79,83,100,85,105,78,530,1.6,85.5,torrent|rain-dish,rain-dish,1,False,False,torrent,,False,True,alto
+10,Caterpie,Bug,Sin segundo tipo,45,30,35,20,20,45,195,0.3,2.9,shield-dust|run-away,run-away,1,False,False,shield-dust,,False,True,bajo
+11,Metapod,Bug,Sin segundo tipo,50,20,55,25,25,30,205,0.7,9.9,shed-skin,,1,False,False,shed-skin,,False,False,bajo
+12,Butterfree,Bug,Flying,60,45,50,90,80,70,395,1.1,32.0,compound-eyes|tinted-lens,tinted-lens,1,False,False,compound-eyes,,True,True,medio
+13,Weedle,Bug,Poison,40,35,30,20,20,50,195,0.3,3.2,shield-dust|run-away,run-away,1,False,False,shield-dust,,True,True,bajo
+14,Kakuna,Bug,Poison,45,25,50,25,25,35,205,0.6,10.0,shed-skin,,1,False,False,shed-skin,,True,False,bajo
+15,Beedrill,Bug,Poison,65,90,40,45,80,75,395,1.0,29.5,swarm|sniper,sniper,1,False,False,swarm,,True,True,medio
+16,Pidgey,Normal,Flying,40,45,40,35,35,56,251,0.3,1.8,keen-eye|tangled-feet|big-pecks,big-pecks,1,False,False,keen-eye,tangled-feet,True,True,bajo
+17,Pidgeotto,Normal,Flying,63,60,55,50,50,71,349,1.1,30.0,keen-eye|tangled-feet|big-pecks,big-pecks,1,False,False,keen-eye,tangled-feet,True,True,medio
+18,Pidgeot,Normal,Flying,83,80,75,70,70,101,479,1.5,39.5,keen-eye|tangled-feet|big-pecks,big-pecks,1,False,False,keen-eye,tangled-feet,True,True,alto
+19,Rattata,Normal,Sin segundo tipo,30,56,35,25,35,72,253,0.3,3.5,run-away|guts|hustle,hustle,1,False,False,run-away,guts,False,True,bajo
+20,Raticate,Normal,Sin segundo tipo,55,81,60,50,70,97,413,0.7,18.5,run-away|guts|hustle,hustle,1,False,False,run-away,guts,False,True,medio
+21,Spearow,Normal,Flying,40,60,30,31,31,70,262,0.3,2.0,keen-eye|sniper,sniper,1,False,False,keen-eye,,True,True,bajo
+22,Fearow,Normal,Flying,65,90,65,61,61,100,442,1.2,38.0,keen-eye|sniper,sniper,1,False,False,keen-eye,,True,True,medio
+23,Ekans,Poison,Sin segundo tipo,35,60,44,40,54,55,288,2.0,6.9,intimidate|shed-skin|unnerve,unnerve,1,False,False,intimidate,shed-skin,False,True,bajo
+24,Arbok,Poison,Sin segundo tipo,60,95,69,65,79,80,448,3.5,65.0,intimidate|shed-skin|unnerve,unnerve,1,False,False,intimidate,shed-skin,False,True,medio
+25,Pikachu,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+26,Raichu,Electric,Sin segundo tipo,60,90,55,90,80,110,485,0.8,30.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,alto
+27,Sandshrew,Ground,Sin segundo tipo,50,75,85,20,30,40,300,0.6,12.0,sand-veil|sand-rush,sand-rush,1,False,False,sand-veil,,False,True,bajo
+28,Sandslash,Ground,Sin segundo tipo,75,100,110,45,55,65,450,1.0,29.5,sand-veil|sand-rush,sand-rush,1,False,False,sand-veil,,False,True,medio
+29,Nidoran-F,Poison,Sin segundo tipo,55,47,52,40,40,41,275,0.4,7.0,poison-point|rivalry|hustle,hustle,1,False,False,poison-point,rivalry,False,True,bajo
+30,Nidorina,Poison,Sin segundo tipo,70,62,67,55,55,56,365,0.8,20.0,poison-point|rivalry|hustle,hustle,1,False,False,poison-point,rivalry,False,True,medio
+31,Nidoqueen,Poison,Ground,90,92,87,75,85,76,505,1.3,60.0,poison-point|rivalry|sheer-force,sheer-force,1,False,False,poison-point,rivalry,True,True,alto
+32,Nidoran-M,Poison,Sin segundo tipo,46,57,40,40,40,50,273,0.5,9.0,poison-point|rivalry|hustle,hustle,1,False,False,poison-point,rivalry,False,True,bajo
+33,Nidorino,Poison,Sin segundo tipo,61,72,57,55,55,65,365,0.9,19.5,poison-point|rivalry|hustle,hustle,1,False,False,poison-point,rivalry,False,True,medio
+34,Nidoking,Poison,Ground,81,102,77,85,75,85,505,1.4,62.0,poison-point|rivalry|sheer-force,sheer-force,1,False,False,poison-point,rivalry,True,True,alto
+35,Clefairy,Fairy,Sin segundo tipo,70,45,48,60,65,35,323,0.6,7.5,cute-charm|magic-guard|friend-guard,friend-guard,1,False,False,cute-charm,magic-guard,False,True,bajo
+36,Clefable,Fairy,Sin segundo tipo,95,70,73,95,90,60,483,1.3,40.0,cute-charm|magic-guard|unaware,unaware,1,False,False,cute-charm,magic-guard,False,True,alto
+37,Vulpix,Fire,Sin segundo tipo,38,41,40,50,65,65,299,0.6,9.9,flash-fire|drought,drought,1,False,False,flash-fire,,False,True,bajo
+38,Ninetales,Fire,Sin segundo tipo,73,76,75,81,100,100,505,1.1,19.9,flash-fire|drought,drought,1,False,False,flash-fire,,False,True,alto
+39,Jigglypuff,Normal,Fairy,115,45,20,45,25,20,270,0.5,5.5,cute-charm|competitive|friend-guard,friend-guard,1,False,False,cute-charm,competitive,True,True,bajo
+40,Wigglytuff,Normal,Fairy,140,70,45,85,50,45,435,1.0,12.0,cute-charm|competitive|frisk,frisk,1,False,False,cute-charm,competitive,True,True,medio
+41,Zubat,Poison,Flying,40,45,35,30,40,55,245,0.8,7.5,inner-focus|infiltrator,infiltrator,1,False,False,inner-focus,,True,True,bajo
+42,Golbat,Poison,Flying,75,80,70,65,75,90,455,1.6,55.0,inner-focus|infiltrator,infiltrator,1,False,False,inner-focus,,True,True,alto
+43,Oddish,Grass,Poison,45,50,55,75,65,30,320,0.5,5.4,chlorophyll|run-away,run-away,1,False,False,chlorophyll,,True,True,bajo
+44,Gloom,Grass,Poison,60,65,70,85,75,40,395,0.8,8.6,chlorophyll|stench,stench,1,False,False,chlorophyll,,True,True,medio
+45,Vileplume,Grass,Poison,75,80,85,110,90,50,490,1.2,18.6,chlorophyll|effect-spore,effect-spore,1,False,False,chlorophyll,,True,True,alto
+46,Paras,Bug,Grass,35,70,55,45,55,25,285,0.3,5.4,effect-spore|dry-skin|damp,damp,1,False,False,effect-spore,dry-skin,True,True,bajo
+47,Parasect,Bug,Grass,60,95,80,60,80,30,405,1.0,29.5,effect-spore|dry-skin|damp,damp,1,False,False,effect-spore,dry-skin,True,True,medio
+48,Venonat,Bug,Poison,60,55,50,40,55,45,305,1.0,30.0,compound-eyes|tinted-lens|run-away,run-away,1,False,False,compound-eyes,tinted-lens,True,True,bajo
+49,Venomoth,Bug,Poison,70,65,60,90,75,90,450,1.5,12.5,shield-dust|tinted-lens|wonder-skin,wonder-skin,1,False,False,shield-dust,tinted-lens,True,True,medio
+50,Diglett,Ground,Sin segundo tipo,10,55,25,35,45,95,265,0.2,0.8,sand-veil|arena-trap|sand-force,sand-force,1,False,False,sand-veil,arena-trap,False,True,bajo
+51,Dugtrio,Ground,Sin segundo tipo,35,100,50,50,70,120,425,0.7,33.3,sand-veil|arena-trap|sand-force,sand-force,1,False,False,sand-veil,arena-trap,False,True,medio
+52,Meowth,Normal,Sin segundo tipo,40,45,35,40,40,90,290,0.4,4.2,pickup|technician|unnerve,unnerve,1,False,False,pickup,technician,False,True,bajo
+53,Persian,Normal,Sin segundo tipo,65,70,60,65,65,115,440,1.0,32.0,limber|technician|unnerve,unnerve,1,False,False,limber,technician,False,True,medio
+54,Psyduck,Water,Sin segundo tipo,50,52,48,65,50,55,320,0.8,19.6,damp|cloud-nine|swift-swim,swift-swim,1,False,False,damp,cloud-nine,False,True,bajo
+55,Golduck,Water,Sin segundo tipo,80,82,78,95,80,85,500,1.7,76.6,damp|cloud-nine|swift-swim,swift-swim,1,False,False,damp,cloud-nine,False,True,alto
+56,Mankey,Fighting,Sin segundo tipo,40,80,35,35,45,70,305,0.5,28.0,vital-spirit|anger-point|defiant,defiant,1,False,False,vital-spirit,anger-point,False,True,bajo
+57,Primeape,Fighting,Sin segundo tipo,65,105,60,60,70,95,455,1.0,32.0,vital-spirit|anger-point|defiant,defiant,1,False,False,vital-spirit,anger-point,False,True,alto
+58,Growlithe,Fire,Sin segundo tipo,55,70,45,70,50,60,350,0.7,19.0,intimidate|flash-fire|justified,justified,1,False,False,intimidate,flash-fire,False,True,medio
+59,Arcanine,Fire,Sin segundo tipo,90,110,80,100,80,95,555,1.9,155.0,intimidate|flash-fire|justified,justified,1,False,False,intimidate,flash-fire,False,True,alto
+60,Poliwag,Water,Sin segundo tipo,40,50,40,40,40,90,300,0.6,12.4,water-absorb|damp|swift-swim,swift-swim,1,False,False,water-absorb,damp,False,True,bajo
+61,Poliwhirl,Water,Sin segundo tipo,65,65,65,50,50,90,385,1.0,20.0,water-absorb|damp|swift-swim,swift-swim,1,False,False,water-absorb,damp,False,True,medio
+62,Poliwrath,Water,Fighting,90,95,95,70,90,70,510,1.3,54.0,water-absorb|damp|swift-swim,swift-swim,1,False,False,water-absorb,damp,True,True,alto
+63,Abra,Psychic,Sin segundo tipo,25,20,15,105,55,90,310,0.9,19.5,synchronize|inner-focus|magic-guard,magic-guard,1,False,False,synchronize,inner-focus,False,True,bajo
+64,Kadabra,Psychic,Sin segundo tipo,40,35,30,120,70,105,400,1.3,56.5,synchronize|inner-focus|magic-guard,magic-guard,1,False,False,synchronize,inner-focus,False,True,medio
+65,Alakazam,Psychic,Sin segundo tipo,55,50,45,135,95,120,500,1.5,48.0,synchronize|inner-focus|magic-guard,magic-guard,1,False,False,synchronize,inner-focus,False,True,alto
+66,Machop,Fighting,Sin segundo tipo,70,80,50,35,35,35,305,0.8,19.5,guts|no-guard|steadfast,steadfast,1,False,False,guts,no-guard,False,True,bajo
+67,Machoke,Fighting,Sin segundo tipo,80,100,70,50,60,45,405,1.5,70.5,guts|no-guard|steadfast,steadfast,1,False,False,guts,no-guard,False,True,medio
+68,Machamp,Fighting,Sin segundo tipo,90,130,80,65,85,55,505,1.6,130.0,guts|no-guard|steadfast,steadfast,1,False,False,guts,no-guard,False,True,alto
+69,Bellsprout,Grass,Poison,50,75,35,70,30,40,300,0.7,4.0,chlorophyll|gluttony,gluttony,1,False,False,chlorophyll,,True,True,bajo
+70,Weepinbell,Grass,Poison,65,90,50,85,45,55,390,1.0,6.4,chlorophyll|gluttony,gluttony,1,False,False,chlorophyll,,True,True,medio
+71,Victreebel,Grass,Poison,80,105,65,100,70,70,490,1.7,15.5,chlorophyll|gluttony,gluttony,1,False,False,chlorophyll,,True,True,alto
+72,Tentacool,Water,Poison,40,40,35,50,100,70,335,0.9,45.5,clear-body|liquid-ooze|rain-dish,rain-dish,1,False,False,clear-body,liquid-ooze,True,True,medio
+73,Tentacruel,Water,Poison,80,70,65,80,120,100,515,1.6,55.0,clear-body|liquid-ooze|rain-dish,rain-dish,1,False,False,clear-body,liquid-ooze,True,True,alto
+74,Geodude,Rock,Ground,40,80,100,30,30,20,300,0.4,20.0,rock-head|sturdy|sand-veil,sand-veil,1,False,False,rock-head,sturdy,True,True,bajo
+75,Graveler,Rock,Ground,55,95,115,45,45,35,390,1.0,105.0,rock-head|sturdy|sand-veil,sand-veil,1,False,False,rock-head,sturdy,True,True,medio
+76,Golem,Rock,Ground,80,120,130,55,65,45,495,1.4,300.0,rock-head|sturdy|sand-veil,sand-veil,1,False,False,rock-head,sturdy,True,True,alto
+77,Ponyta,Fire,Sin segundo tipo,50,85,55,65,65,90,410,1.0,30.0,run-away|flash-fire|flame-body,flame-body,1,False,False,run-away,flash-fire,False,True,medio
+78,Rapidash,Fire,Sin segundo tipo,65,100,70,80,80,105,500,1.7,95.0,run-away|flash-fire|flame-body,flame-body,1,False,False,run-away,flash-fire,False,True,alto
+79,Slowpoke,Water,Psychic,90,65,65,40,40,15,315,1.2,36.0,oblivious|own-tempo|regenerator,regenerator,1,False,False,oblivious,own-tempo,True,True,bajo
+80,Slowbro,Water,Psychic,95,75,110,100,80,30,490,1.6,78.5,oblivious|own-tempo|regenerator,regenerator,1,False,False,oblivious,own-tempo,True,True,alto
+81,Magnemite,Electric,Steel,25,35,70,95,55,45,325,0.3,6.0,magnet-pull|sturdy|analytic,analytic,1,False,False,magnet-pull,sturdy,True,True,bajo
+82,Magneton,Electric,Steel,50,60,95,120,70,70,465,1.0,60.0,magnet-pull|sturdy|analytic,analytic,1,False,False,magnet-pull,sturdy,True,True,alto
+83,Farfetchd,Normal,Flying,52,90,55,58,62,60,377,0.8,15.0,keen-eye|inner-focus|defiant,defiant,1,False,False,keen-eye,inner-focus,True,True,medio
+84,Doduo,Normal,Flying,35,85,45,35,35,75,310,1.4,39.2,run-away|early-bird|tangled-feet,tangled-feet,1,False,False,run-away,early-bird,True,True,bajo
+85,Dodrio,Normal,Flying,60,110,70,60,60,110,470,1.8,85.2,run-away|early-bird|tangled-feet,tangled-feet,1,False,False,run-away,early-bird,True,True,alto
+86,Seel,Water,Sin segundo tipo,65,45,55,45,70,45,325,1.1,90.0,thick-fat|hydration|ice-body,ice-body,1,False,False,thick-fat,hydration,False,True,bajo
+87,Dewgong,Water,Ice,90,70,80,70,95,70,475,1.7,120.0,thick-fat|hydration|ice-body,ice-body,1,False,False,thick-fat,hydration,True,True,alto
+88,Grimer,Poison,Sin segundo tipo,80,80,50,40,50,25,325,0.9,30.0,stench|sticky-hold|poison-touch,poison-touch,1,False,False,stench,sticky-hold,False,True,bajo
+89,Muk,Poison,Sin segundo tipo,105,105,75,65,100,50,500,1.2,30.0,stench|sticky-hold|poison-touch,poison-touch,1,False,False,stench,sticky-hold,False,True,alto
+90,Shellder,Water,Sin segundo tipo,30,65,100,45,25,40,305,0.3,4.0,shell-armor|skill-link|overcoat,overcoat,1,False,False,shell-armor,skill-link,False,True,bajo
+91,Cloyster,Water,Ice,50,95,180,85,45,70,525,1.5,132.5,shell-armor|skill-link|overcoat,overcoat,1,False,False,shell-armor,skill-link,True,True,alto
+92,Gastly,Ghost,Poison,30,35,30,100,35,80,310,1.3,0.1,levitate,,1,False,False,levitate,,True,False,bajo
+93,Haunter,Ghost,Poison,45,50,45,115,55,95,405,1.6,0.1,levitate,,1,False,False,levitate,,True,False,medio
+94,Gengar,Ghost,Poison,60,65,60,130,75,110,500,1.5,40.5,cursed-body,,1,False,False,cursed-body,,True,False,alto
+95,Onix,Rock,Ground,35,45,160,30,45,70,385,8.8,210.0,rock-head|sturdy|weak-armor,weak-armor,1,False,False,rock-head,sturdy,True,True,medio
+96,Drowzee,Psychic,Sin segundo tipo,60,48,45,43,90,42,328,1.0,32.4,insomnia|forewarn|inner-focus,inner-focus,1,False,False,insomnia,forewarn,False,True,bajo
+97,Hypno,Psychic,Sin segundo tipo,85,73,70,73,115,67,483,1.6,75.6,insomnia|forewarn|inner-focus,inner-focus,1,False,False,insomnia,forewarn,False,True,alto
+98,Krabby,Water,Sin segundo tipo,30,105,90,25,25,50,325,0.4,6.5,hyper-cutter|shell-armor|sheer-force,sheer-force,1,False,False,hyper-cutter,shell-armor,False,True,bajo
+99,Kingler,Water,Sin segundo tipo,55,130,115,50,50,75,475,1.3,60.0,hyper-cutter|shell-armor|sheer-force,sheer-force,1,False,False,hyper-cutter,shell-armor,False,True,alto
+100,Voltorb,Electric,Sin segundo tipo,40,30,50,55,55,100,330,0.5,10.4,soundproof|static|aftermath,aftermath,1,False,False,soundproof,static,False,True,bajo
+101,Electrode,Electric,Sin segundo tipo,60,50,70,80,80,150,490,1.2,66.6,soundproof|static|aftermath,aftermath,1,False,False,soundproof,static,False,True,alto
+102,Exeggcute,Grass,Psychic,60,40,80,60,45,40,325,0.4,2.5,chlorophyll|harvest,harvest,1,False,False,chlorophyll,,True,True,bajo
+103,Exeggutor,Grass,Psychic,95,95,85,125,75,55,530,2.0,120.0,chlorophyll|harvest,harvest,1,False,False,chlorophyll,,True,True,alto
+104,Cubone,Ground,Sin segundo tipo,50,50,95,40,50,35,320,0.4,6.5,rock-head|lightning-rod|battle-armor,battle-armor,1,False,False,rock-head,lightning-rod,False,True,bajo
+105,Marowak,Ground,Sin segundo tipo,60,80,110,50,80,45,425,1.0,45.0,rock-head|lightning-rod|battle-armor,battle-armor,1,False,False,rock-head,lightning-rod,False,True,medio
+106,Hitmonlee,Fighting,Sin segundo tipo,50,120,53,35,110,87,455,1.5,49.8,limber|reckless|unburden,unburden,1,False,False,limber,reckless,False,True,alto
+107,Hitmonchan,Fighting,Sin segundo tipo,50,105,79,35,110,76,455,1.4,50.2,keen-eye|iron-fist|inner-focus,inner-focus,1,False,False,keen-eye,iron-fist,False,True,alto
+108,Lickitung,Normal,Sin segundo tipo,90,55,75,60,75,30,385,1.2,65.5,own-tempo|oblivious|cloud-nine,cloud-nine,1,False,False,own-tempo,oblivious,False,True,medio
+109,Koffing,Poison,Sin segundo tipo,40,65,95,60,45,35,340,0.6,1.0,levitate|neutralizing-gas|stench,stench,1,False,False,levitate,neutralizing-gas,False,True,medio
+110,Weezing,Poison,Sin segundo tipo,65,90,120,85,70,60,490,1.2,9.5,levitate|neutralizing-gas|stench,stench,1,False,False,levitate,neutralizing-gas,False,True,alto
+111,Rhyhorn,Ground,Rock,80,85,95,30,30,25,345,1.0,115.0,lightning-rod|rock-head|reckless,reckless,1,False,False,lightning-rod,rock-head,True,True,medio
+112,Rhydon,Ground,Rock,105,130,120,45,45,40,485,1.9,120.0,lightning-rod|rock-head|reckless,reckless,1,False,False,lightning-rod,rock-head,True,True,alto
+113,Chansey,Normal,Sin segundo tipo,250,5,5,35,105,50,450,1.1,34.6,natural-cure|serene-grace|healer,healer,1,False,False,natural-cure,serene-grace,False,True,medio
+114,Tangela,Grass,Sin segundo tipo,65,55,115,100,40,60,435,1.0,35.0,chlorophyll|leaf-guard|regenerator,regenerator,1,False,False,chlorophyll,leaf-guard,False,True,medio
+115,Kangaskhan,Normal,Sin segundo tipo,105,95,80,40,80,90,490,2.2,80.0,early-bird|scrappy|inner-focus,inner-focus,1,False,False,early-bird,scrappy,False,True,alto
+116,Horsea,Water,Sin segundo tipo,30,40,70,70,25,60,295,0.4,8.0,swift-swim|sniper|damp,damp,1,False,False,swift-swim,sniper,False,True,bajo
+117,Seadra,Water,Sin segundo tipo,55,65,95,95,45,85,440,1.2,25.0,poison-point|sniper|damp,damp,1,False,False,poison-point,sniper,False,True,medio
+118,Goldeen,Water,Sin segundo tipo,45,67,60,35,50,63,320,0.6,15.0,swift-swim|water-veil|lightning-rod,lightning-rod,1,False,False,swift-swim,water-veil,False,True,bajo
+119,Seaking,Water,Sin segundo tipo,80,92,65,65,80,68,450,1.3,39.0,swift-swim|water-veil|lightning-rod,lightning-rod,1,False,False,swift-swim,water-veil,False,True,medio
+120,Staryu,Water,Sin segundo tipo,30,45,55,70,55,85,340,0.8,34.5,illuminate|natural-cure|analytic,analytic,1,False,False,illuminate,natural-cure,False,True,medio
+121,Starmie,Water,Psychic,60,75,85,100,85,115,520,1.1,80.0,illuminate|natural-cure|analytic,analytic,1,False,False,illuminate,natural-cure,True,True,alto
+122,Mr-Mime,Psychic,Fairy,40,45,65,100,120,90,460,1.3,54.5,soundproof|filter|technician,technician,1,False,False,soundproof,filter,True,True,alto
+123,Scyther,Bug,Flying,70,110,80,55,80,105,500,1.5,56.0,swarm|technician|steadfast,steadfast,1,False,False,swarm,technician,True,True,alto
+124,Jynx,Ice,Psychic,65,50,35,115,95,95,455,1.4,40.6,oblivious|forewarn|dry-skin,dry-skin,1,False,False,oblivious,forewarn,True,True,alto
+125,Electabuzz,Electric,Sin segundo tipo,65,83,57,95,85,105,490,1.1,30.0,static|vital-spirit,vital-spirit,1,False,False,static,,False,True,alto
+126,Magmar,Fire,Sin segundo tipo,65,95,57,100,85,93,495,1.3,44.5,flame-body|vital-spirit,vital-spirit,1,False,False,flame-body,,False,True,alto
+127,Pinsir,Bug,Sin segundo tipo,65,125,100,55,70,85,500,1.5,55.0,hyper-cutter|mold-breaker|moxie,moxie,1,False,False,hyper-cutter,mold-breaker,False,True,alto
+128,Tauros,Normal,Sin segundo tipo,75,100,95,40,70,110,490,1.4,88.4,intimidate|anger-point|sheer-force,sheer-force,1,False,False,intimidate,anger-point,False,True,alto
+129,Magikarp,Water,Sin segundo tipo,20,10,55,15,20,80,200,0.9,10.0,swift-swim|rattled,rattled,1,False,False,swift-swim,,False,True,bajo
+130,Gyarados,Water,Flying,95,125,79,60,100,81,540,6.5,235.0,intimidate|moxie,moxie,1,False,False,intimidate,,True,True,alto
+131,Lapras,Water,Ice,130,85,80,85,95,60,535,2.5,220.0,water-absorb|shell-armor|hydration,hydration,1,False,False,water-absorb,shell-armor,True,True,alto
+132,Ditto,Normal,Sin segundo tipo,48,48,48,48,48,48,288,0.3,4.0,limber|imposter,imposter,1,False,False,limber,,False,True,bajo
+133,Eevee,Normal,Sin segundo tipo,55,55,50,45,65,55,325,0.3,6.5,run-away|adaptability|anticipation,anticipation,1,False,False,run-away,adaptability,False,True,bajo
+134,Vaporeon,Water,Sin segundo tipo,130,65,60,110,95,65,525,1.0,29.0,water-absorb|hydration,hydration,1,False,False,water-absorb,,False,True,alto
+135,Jolteon,Electric,Sin segundo tipo,65,65,60,110,95,130,525,0.8,24.5,volt-absorb|quick-feet,quick-feet,1,False,False,volt-absorb,,False,True,alto
+136,Flareon,Fire,Sin segundo tipo,65,130,60,95,110,65,525,0.9,25.0,flash-fire|guts,guts,1,False,False,flash-fire,,False,True,alto
+137,Porygon,Normal,Sin segundo tipo,65,60,70,85,75,40,395,0.8,36.5,trace|download|analytic,analytic,1,False,False,trace,download,False,True,medio
+138,Omanyte,Rock,Water,35,40,100,90,55,35,355,0.4,7.5,swift-swim|shell-armor|weak-armor,weak-armor,1,False,False,swift-swim,shell-armor,True,True,medio
+139,Omastar,Rock,Water,70,60,125,115,70,55,495,1.0,35.0,swift-swim|shell-armor|weak-armor,weak-armor,1,False,False,swift-swim,shell-armor,True,True,alto
+140,Kabuto,Rock,Water,30,80,90,55,45,55,355,0.5,11.5,swift-swim|battle-armor|weak-armor,weak-armor,1,False,False,swift-swim,battle-armor,True,True,medio
+141,Kabutops,Rock,Water,60,115,105,65,70,80,495,1.3,40.5,swift-swim|battle-armor|weak-armor,weak-armor,1,False,False,swift-swim,battle-armor,True,True,alto
+142,Aerodactyl,Rock,Flying,80,105,65,60,75,130,515,1.8,59.0,rock-head|pressure|unnerve,unnerve,1,False,False,rock-head,pressure,True,True,alto
+143,Snorlax,Normal,Sin segundo tipo,160,110,65,65,110,30,540,2.1,460.0,immunity|thick-fat|gluttony,gluttony,1,False,False,immunity,thick-fat,False,True,alto
+144,Articuno,Ice,Flying,90,85,100,95,125,85,580,1.7,55.4,pressure|snow-cloak,snow-cloak,1,True,False,pressure,,True,True,alto
+145,Zapdos,Electric,Flying,90,90,85,125,90,100,580,1.6,52.6,pressure|static,static,1,True,False,pressure,,True,True,alto
+146,Moltres,Fire,Flying,90,100,90,125,85,90,580,2.0,60.0,pressure|flame-body,flame-body,1,True,False,pressure,,True,True,alto
+147,Dratini,Dragon,Sin segundo tipo,41,64,45,50,50,50,300,1.8,3.3,shed-skin|marvel-scale,marvel-scale,1,False,False,shed-skin,,False,True,bajo
+148,Dragonair,Dragon,Sin segundo tipo,61,84,65,70,70,70,420,4.0,16.5,shed-skin|marvel-scale,marvel-scale,1,False,False,shed-skin,,False,True,medio
+149,Dragonite,Dragon,Flying,91,134,95,100,100,80,600,2.2,210.0,inner-focus|multiscale,multiscale,1,False,False,inner-focus,,True,True,muy alto
+150,Mewtwo,Psychic,Sin segundo tipo,106,110,90,154,90,130,680,2.0,122.0,pressure|unnerve,unnerve,1,True,False,pressure,,False,True,muy alto
+151,Mew,Psychic,Sin segundo tipo,100,100,100,100,100,100,600,0.4,4.0,synchronize,,1,False,False,synchronize,,False,False,muy alto
+152,Chikorita,Grass,Sin segundo tipo,45,49,65,49,65,45,318,0.9,6.4,overgrow|leaf-guard,leaf-guard,2,False,False,overgrow,,False,True,bajo
+153,Bayleef,Grass,Sin segundo tipo,60,62,80,63,80,60,405,1.2,15.8,overgrow|leaf-guard,leaf-guard,2,False,False,overgrow,,False,True,medio
+154,Meganium,Grass,Sin segundo tipo,80,82,100,83,100,80,525,1.8,100.5,overgrow|leaf-guard,leaf-guard,2,False,False,overgrow,,False,True,alto
+155,Cyndaquil,Fire,Sin segundo tipo,39,52,43,60,50,65,309,0.5,7.9,blaze|flash-fire,flash-fire,2,False,False,blaze,,False,True,bajo
+156,Quilava,Fire,Sin segundo tipo,58,64,58,80,65,80,405,0.9,19.0,blaze|flash-fire,flash-fire,2,False,False,blaze,,False,True,medio
+157,Typhlosion,Fire,Sin segundo tipo,78,84,78,109,85,100,534,1.7,79.5,blaze|flash-fire,flash-fire,2,False,False,blaze,,False,True,alto
+158,Totodile,Water,Sin segundo tipo,50,65,64,44,48,43,314,0.6,9.5,torrent|sheer-force,sheer-force,2,False,False,torrent,,False,True,bajo
+159,Croconaw,Water,Sin segundo tipo,65,80,80,59,63,58,405,1.1,25.0,torrent|sheer-force,sheer-force,2,False,False,torrent,,False,True,medio
+160,Feraligatr,Water,Sin segundo tipo,85,105,100,79,83,78,530,2.3,88.8,torrent|sheer-force,sheer-force,2,False,False,torrent,,False,True,alto
+161,Sentret,Normal,Sin segundo tipo,35,46,34,35,45,20,215,0.8,6.0,run-away|keen-eye|frisk,frisk,2,False,False,run-away,keen-eye,False,True,bajo
+162,Furret,Normal,Sin segundo tipo,85,76,64,45,55,90,415,1.8,32.5,run-away|keen-eye|frisk,frisk,2,False,False,run-away,keen-eye,False,True,medio
+163,Hoothoot,Normal,Flying,60,30,30,36,56,50,262,0.7,21.2,insomnia|keen-eye|tinted-lens,tinted-lens,2,False,False,insomnia,keen-eye,True,True,bajo
+164,Noctowl,Normal,Flying,100,50,50,86,96,70,452,1.6,40.8,insomnia|keen-eye|tinted-lens,tinted-lens,2,False,False,insomnia,keen-eye,True,True,alto
+165,Ledyba,Bug,Flying,40,20,30,40,80,55,265,1.0,10.8,swarm|early-bird|rattled,rattled,2,False,False,swarm,early-bird,True,True,bajo
+166,Ledian,Bug,Flying,55,35,50,55,110,85,390,1.4,35.6,swarm|early-bird|iron-fist,iron-fist,2,False,False,swarm,early-bird,True,True,medio
+167,Spinarak,Bug,Poison,40,60,40,40,40,30,250,0.5,8.5,swarm|insomnia|sniper,sniper,2,False,False,swarm,insomnia,True,True,bajo
+168,Ariados,Bug,Poison,70,90,70,60,70,40,400,1.1,33.5,swarm|insomnia|sniper,sniper,2,False,False,swarm,insomnia,True,True,medio
+169,Crobat,Poison,Flying,85,90,80,70,80,130,535,1.8,75.0,inner-focus|infiltrator,infiltrator,2,False,False,inner-focus,,True,True,alto
+170,Chinchou,Water,Electric,75,38,38,56,56,67,330,0.5,12.0,volt-absorb|illuminate|water-absorb,water-absorb,2,False,False,volt-absorb,illuminate,True,True,bajo
+171,Lanturn,Water,Electric,125,58,58,76,76,67,460,1.2,22.5,volt-absorb|illuminate|water-absorb,water-absorb,2,False,False,volt-absorb,illuminate,True,True,alto
+172,Pichu,Electric,Sin segundo tipo,20,40,15,35,35,60,205,0.3,2.0,static|lightning-rod,lightning-rod,2,False,True,static,,False,True,bajo
+173,Cleffa,Fairy,Sin segundo tipo,50,25,28,45,55,15,218,0.3,3.0,cute-charm|magic-guard|friend-guard,friend-guard,2,False,True,cute-charm,magic-guard,False,True,bajo
+174,Igglybuff,Normal,Fairy,90,30,15,40,20,15,210,0.3,1.0,cute-charm|competitive|friend-guard,friend-guard,2,False,True,cute-charm,competitive,True,True,bajo
+175,Togepi,Fairy,Sin segundo tipo,35,20,65,40,65,20,245,0.3,1.5,hustle|serene-grace|super-luck,super-luck,2,False,True,hustle,serene-grace,False,True,bajo
+176,Togetic,Fairy,Flying,55,40,85,80,105,40,405,0.6,3.2,hustle|serene-grace|super-luck,super-luck,2,False,False,hustle,serene-grace,True,True,medio
+177,Natu,Psychic,Flying,40,50,45,70,45,70,320,0.2,2.0,synchronize|early-bird|magic-bounce,magic-bounce,2,False,False,synchronize,early-bird,True,True,bajo
+178,Xatu,Psychic,Flying,65,75,70,95,70,95,470,1.5,15.0,synchronize|early-bird|magic-bounce,magic-bounce,2,False,False,synchronize,early-bird,True,True,alto
+179,Mareep,Electric,Sin segundo tipo,55,40,40,65,45,35,280,0.6,7.8,static|plus,plus,2,False,False,static,,False,True,bajo
+180,Flaaffy,Electric,Sin segundo tipo,70,55,55,80,60,45,365,0.8,13.3,static|plus,plus,2,False,False,static,,False,True,medio
+181,Ampharos,Electric,Sin segundo tipo,90,75,85,115,90,55,510,1.4,61.5,static|plus,plus,2,False,False,static,,False,True,alto
+182,Bellossom,Grass,Sin segundo tipo,75,80,95,90,100,50,490,0.4,5.8,chlorophyll|healer,healer,2,False,False,chlorophyll,,False,True,alto
+183,Marill,Water,Fairy,70,20,50,20,50,40,250,0.4,8.5,thick-fat|huge-power|sap-sipper,sap-sipper,2,False,False,thick-fat,huge-power,True,True,bajo
+184,Azumarill,Water,Fairy,100,50,80,60,80,50,420,0.8,28.5,thick-fat|huge-power|sap-sipper,sap-sipper,2,False,False,thick-fat,huge-power,True,True,medio
+185,Sudowoodo,Rock,Sin segundo tipo,70,100,115,30,65,30,410,1.2,38.0,sturdy|rock-head|rattled,rattled,2,False,False,sturdy,rock-head,False,True,medio
+186,Politoed,Water,Sin segundo tipo,90,75,75,90,100,70,500,1.1,33.9,water-absorb|damp|drizzle,drizzle,2,False,False,water-absorb,damp,False,True,alto
+187,Hoppip,Grass,Flying,35,35,40,35,55,50,250,0.4,0.5,chlorophyll|leaf-guard|infiltrator,infiltrator,2,False,False,chlorophyll,leaf-guard,True,True,bajo
+188,Skiploom,Grass,Flying,55,45,50,45,65,80,340,0.6,1.0,chlorophyll|leaf-guard|infiltrator,infiltrator,2,False,False,chlorophyll,leaf-guard,True,True,medio
+189,Jumpluff,Grass,Flying,75,55,70,55,95,110,460,0.8,3.0,chlorophyll|leaf-guard|infiltrator,infiltrator,2,False,False,chlorophyll,leaf-guard,True,True,alto
+190,Aipom,Normal,Sin segundo tipo,55,70,55,40,55,85,360,0.8,11.5,run-away|pickup|skill-link,skill-link,2,False,False,run-away,pickup,False,True,medio
+191,Sunkern,Grass,Sin segundo tipo,30,30,30,30,30,30,180,0.3,1.8,chlorophyll|solar-power|early-bird,early-bird,2,False,False,chlorophyll,solar-power,False,True,bajo
+192,Sunflora,Grass,Sin segundo tipo,75,75,55,105,85,30,425,0.8,8.5,chlorophyll|solar-power|early-bird,early-bird,2,False,False,chlorophyll,solar-power,False,True,medio
+193,Yanma,Bug,Flying,65,65,45,75,45,95,390,1.2,38.0,speed-boost|compound-eyes|frisk,frisk,2,False,False,speed-boost,compound-eyes,True,True,medio
+194,Wooper,Water,Ground,55,45,45,25,25,15,210,0.4,8.5,damp|water-absorb|unaware,unaware,2,False,False,damp,water-absorb,True,True,bajo
+195,Quagsire,Water,Ground,95,85,85,65,65,35,430,1.4,75.0,damp|water-absorb|unaware,unaware,2,False,False,damp,water-absorb,True,True,medio
+196,Espeon,Psychic,Sin segundo tipo,65,65,60,130,95,110,525,0.9,26.5,synchronize|magic-bounce,magic-bounce,2,False,False,synchronize,,False,True,alto
+197,Umbreon,Dark,Sin segundo tipo,95,65,110,60,130,65,525,1.0,27.0,synchronize|inner-focus,inner-focus,2,False,False,synchronize,,False,True,alto
+198,Murkrow,Dark,Flying,60,85,42,85,42,91,405,0.5,2.1,insomnia|super-luck|prankster,prankster,2,False,False,insomnia,super-luck,True,True,medio
+199,Slowking,Water,Psychic,95,75,80,100,110,30,490,2.0,79.5,oblivious|own-tempo|regenerator,regenerator,2,False,False,oblivious,own-tempo,True,True,alto
+200,Misdreavus,Ghost,Sin segundo tipo,60,60,60,85,85,85,435,0.7,1.0,levitate,,2,False,False,levitate,,False,False,medio
+201,Unown,Psychic,Sin segundo tipo,48,72,48,72,48,48,336,0.5,5.0,levitate,,2,False,False,levitate,,False,False,medio
+202,Wobbuffet,Psychic,Sin segundo tipo,190,33,58,33,58,33,405,1.3,28.5,shadow-tag|telepathy,telepathy,2,False,False,shadow-tag,,False,True,medio
+203,Girafarig,Normal,Psychic,70,80,65,90,65,85,455,1.5,41.5,inner-focus|early-bird|sap-sipper,sap-sipper,2,False,False,inner-focus,early-bird,True,True,alto
+204,Pineco,Bug,Sin segundo tipo,50,65,90,35,35,15,290,0.6,7.2,sturdy|overcoat,overcoat,2,False,False,sturdy,,False,True,bajo
+205,Forretress,Bug,Steel,75,90,140,60,60,40,465,1.2,125.8,sturdy|overcoat,overcoat,2,False,False,sturdy,,True,True,alto
+206,Dunsparce,Normal,Sin segundo tipo,100,70,70,65,65,45,415,1.5,14.0,serene-grace|run-away|rattled,rattled,2,False,False,serene-grace,run-away,False,True,medio
+207,Gligar,Ground,Flying,65,75,105,35,65,85,430,1.1,64.8,hyper-cutter|sand-veil|immunity,immunity,2,False,False,hyper-cutter,sand-veil,True,True,medio
+208,Steelix,Steel,Ground,75,85,200,55,65,30,510,9.2,400.0,rock-head|sturdy|sheer-force,sheer-force,2,False,False,rock-head,sturdy,True,True,alto
+209,Snubbull,Fairy,Sin segundo tipo,60,80,50,40,40,30,300,0.6,7.8,intimidate|run-away|rattled,rattled,2,False,False,intimidate,run-away,False,True,bajo
+210,Granbull,Fairy,Sin segundo tipo,90,120,75,60,60,45,450,1.4,48.7,intimidate|quick-feet|rattled,rattled,2,False,False,intimidate,quick-feet,False,True,medio
+211,Qwilfish,Water,Poison,65,95,85,55,55,85,440,0.5,3.9,poison-point|swift-swim|intimidate,intimidate,2,False,False,poison-point,swift-swim,True,True,medio
+212,Scizor,Bug,Steel,70,130,100,55,80,65,500,1.8,118.0,swarm|technician|light-metal,light-metal,2,False,False,swarm,technician,True,True,alto
+213,Shuckle,Bug,Rock,20,10,230,10,230,5,505,0.6,20.5,sturdy|gluttony|contrary,contrary,2,False,False,sturdy,gluttony,True,True,alto
+214,Heracross,Bug,Fighting,80,125,75,40,95,85,500,1.5,54.0,swarm|guts|moxie,moxie,2,False,False,swarm,guts,True,True,alto
+215,Sneasel,Dark,Ice,55,95,55,35,75,115,430,0.9,28.0,inner-focus|keen-eye|pickpocket,pickpocket,2,False,False,inner-focus,keen-eye,True,True,medio
+216,Teddiursa,Normal,Sin segundo tipo,60,80,50,50,50,40,330,0.6,8.8,pickup|quick-feet|honey-gather,honey-gather,2,False,False,pickup,quick-feet,False,True,bajo
+217,Ursaring,Normal,Sin segundo tipo,90,130,75,75,75,55,500,1.8,125.8,guts|quick-feet|unnerve,unnerve,2,False,False,guts,quick-feet,False,True,alto
+218,Slugma,Fire,Sin segundo tipo,40,40,40,70,40,20,250,0.7,35.0,magma-armor|flame-body|weak-armor,weak-armor,2,False,False,magma-armor,flame-body,False,True,bajo
+219,Magcargo,Fire,Rock,60,50,120,90,80,30,430,0.8,55.0,magma-armor|flame-body|weak-armor,weak-armor,2,False,False,magma-armor,flame-body,True,True,medio
+220,Swinub,Ice,Ground,50,50,40,30,30,50,250,0.4,6.5,oblivious|snow-cloak|thick-fat,thick-fat,2,False,False,oblivious,snow-cloak,True,True,bajo
+221,Piloswine,Ice,Ground,100,100,80,60,60,50,450,1.1,55.8,oblivious|snow-cloak|thick-fat,thick-fat,2,False,False,oblivious,snow-cloak,True,True,medio
+222,Corsola,Water,Rock,65,55,95,65,95,35,410,0.6,5.0,hustle|natural-cure|regenerator,regenerator,2,False,False,hustle,natural-cure,True,True,medio
+223,Remoraid,Water,Sin segundo tipo,35,65,35,65,35,65,300,0.6,12.0,hustle|sniper|moody,moody,2,False,False,hustle,sniper,False,True,bajo
+224,Octillery,Water,Sin segundo tipo,75,105,75,105,75,45,480,0.9,28.5,suction-cups|sniper|moody,moody,2,False,False,suction-cups,sniper,False,True,alto
+225,Delibird,Ice,Flying,45,55,45,65,45,75,330,0.9,16.0,vital-spirit|hustle|insomnia,insomnia,2,False,False,vital-spirit,hustle,True,True,bajo
+226,Mantine,Water,Flying,85,40,70,80,140,70,485,2.1,220.0,swift-swim|water-absorb|water-veil,water-veil,2,False,False,swift-swim,water-absorb,True,True,alto
+227,Skarmory,Steel,Flying,65,80,140,40,70,70,465,1.7,50.5,keen-eye|sturdy|weak-armor,weak-armor,2,False,False,keen-eye,sturdy,True,True,alto
+228,Houndour,Dark,Fire,45,60,30,80,50,65,330,0.6,10.8,early-bird|flash-fire|unnerve,unnerve,2,False,False,early-bird,flash-fire,True,True,bajo
+229,Houndoom,Dark,Fire,75,90,50,110,80,95,500,1.4,35.0,early-bird|flash-fire|unnerve,unnerve,2,False,False,early-bird,flash-fire,True,True,alto
+230,Kingdra,Water,Dragon,75,95,95,95,95,85,540,1.8,152.0,swift-swim|sniper|damp,damp,2,False,False,swift-swim,sniper,True,True,alto
+231,Phanpy,Ground,Sin segundo tipo,90,60,60,40,40,40,330,0.5,33.5,pickup|sand-veil,sand-veil,2,False,False,pickup,,False,True,bajo
+232,Donphan,Ground,Sin segundo tipo,90,120,120,60,60,50,500,1.1,120.0,sturdy|sand-veil,sand-veil,2,False,False,sturdy,,False,True,alto
+233,Porygon2,Normal,Sin segundo tipo,85,80,90,105,95,60,515,0.6,32.5,trace|download|analytic,analytic,2,False,False,trace,download,False,True,alto
+234,Stantler,Normal,Sin segundo tipo,73,95,62,85,65,85,465,1.4,71.2,intimidate|frisk|sap-sipper,sap-sipper,2,False,False,intimidate,frisk,False,True,alto
+235,Smeargle,Normal,Sin segundo tipo,55,20,35,20,45,75,250,1.2,58.0,own-tempo|technician|moody,moody,2,False,False,own-tempo,technician,False,True,bajo
+236,Tyrogue,Fighting,Sin segundo tipo,35,35,35,35,35,35,210,0.7,21.0,guts|steadfast|vital-spirit,vital-spirit,2,False,True,guts,steadfast,False,True,bajo
+237,Hitmontop,Fighting,Sin segundo tipo,50,95,95,35,110,70,455,1.4,48.0,intimidate|technician|steadfast,steadfast,2,False,False,intimidate,technician,False,True,alto
+238,Smoochum,Ice,Psychic,45,30,15,85,65,65,305,0.4,6.0,oblivious|forewarn|hydration,hydration,2,False,True,oblivious,forewarn,True,True,bajo
+239,Elekid,Electric,Sin segundo tipo,45,63,37,65,55,95,360,0.6,23.5,static|vital-spirit,vital-spirit,2,False,True,static,,False,True,medio
+240,Magby,Fire,Sin segundo tipo,45,75,37,70,55,83,365,0.7,21.4,flame-body|vital-spirit,vital-spirit,2,False,True,flame-body,,False,True,medio
+241,Miltank,Normal,Sin segundo tipo,95,80,105,40,70,100,490,1.2,75.5,thick-fat|scrappy|sap-sipper,sap-sipper,2,False,False,thick-fat,scrappy,False,True,alto
+242,Blissey,Normal,Sin segundo tipo,255,10,10,75,135,55,540,1.5,46.8,natural-cure|serene-grace|healer,healer,2,False,False,natural-cure,serene-grace,False,True,alto
+243,Raikou,Electric,Sin segundo tipo,90,85,75,115,100,115,580,1.9,178.0,pressure|inner-focus,inner-focus,2,True,False,pressure,,False,True,alto
+244,Entei,Fire,Sin segundo tipo,115,115,85,90,75,100,580,2.1,198.0,pressure|inner-focus,inner-focus,2,True,False,pressure,,False,True,alto
+245,Suicune,Water,Sin segundo tipo,100,75,115,90,115,85,580,2.0,187.0,pressure|inner-focus,inner-focus,2,True,False,pressure,,False,True,alto
+246,Larvitar,Rock,Ground,50,64,50,45,50,41,300,0.6,72.0,guts|sand-veil,sand-veil,2,False,False,guts,,True,True,bajo
+247,Pupitar,Rock,Ground,70,84,70,65,70,51,410,1.2,152.0,shed-skin,,2,False,False,shed-skin,,True,False,medio
+248,Tyranitar,Rock,Dark,100,134,110,95,100,61,600,2.0,202.0,sand-stream|unnerve,unnerve,2,False,False,sand-stream,,True,True,muy alto
+249,Lugia,Psychic,Flying,106,90,130,90,154,110,680,5.2,216.0,pressure|multiscale,multiscale,2,True,False,pressure,,True,True,muy alto
+250,Ho-Oh,Fire,Flying,106,130,90,110,154,90,680,3.8,199.0,pressure|regenerator,regenerator,2,True,False,pressure,,True,True,muy alto
+251,Celebi,Psychic,Grass,100,100,100,100,100,100,600,0.6,5.0,natural-cure,,2,False,False,natural-cure,,True,False,muy alto
+252,Treecko,Grass,Sin segundo tipo,40,45,35,65,55,70,310,0.5,5.0,overgrow|unburden,unburden,3,False,False,overgrow,,False,True,bajo
+253,Grovyle,Grass,Sin segundo tipo,50,65,45,85,65,95,405,0.9,21.6,overgrow|unburden,unburden,3,False,False,overgrow,,False,True,medio
+254,Sceptile,Grass,Sin segundo tipo,70,85,65,105,85,120,530,1.7,52.2,overgrow|unburden,unburden,3,False,False,overgrow,,False,True,alto
+255,Torchic,Fire,Sin segundo tipo,45,60,40,70,50,45,310,0.4,2.5,blaze|speed-boost,speed-boost,3,False,False,blaze,,False,True,bajo
+256,Combusken,Fire,Fighting,60,85,60,85,60,55,405,0.9,19.5,blaze|speed-boost,speed-boost,3,False,False,blaze,,True,True,medio
+257,Blaziken,Fire,Fighting,80,120,70,110,70,80,530,1.9,52.0,blaze|speed-boost,speed-boost,3,False,False,blaze,,True,True,alto
+258,Mudkip,Water,Sin segundo tipo,50,70,50,50,50,40,310,0.4,7.6,torrent|damp,damp,3,False,False,torrent,,False,True,bajo
+259,Marshtomp,Water,Ground,70,85,70,60,70,50,405,0.7,28.0,torrent|damp,damp,3,False,False,torrent,,True,True,medio
+260,Swampert,Water,Ground,100,110,90,85,90,60,535,1.5,81.9,torrent|damp,damp,3,False,False,torrent,,True,True,alto
+261,Poochyena,Dark,Sin segundo tipo,35,55,35,30,30,35,220,0.5,13.6,run-away|quick-feet|rattled,rattled,3,False,False,run-away,quick-feet,False,True,bajo
+262,Mightyena,Dark,Sin segundo tipo,70,90,70,60,60,70,420,1.0,37.0,intimidate|quick-feet|moxie,moxie,3,False,False,intimidate,quick-feet,False,True,medio
+263,Zigzagoon,Normal,Sin segundo tipo,38,30,41,30,41,60,240,0.4,17.5,pickup|gluttony|quick-feet,quick-feet,3,False,False,pickup,gluttony,False,True,bajo
+264,Linoone,Normal,Sin segundo tipo,78,70,61,50,61,100,420,0.5,32.5,pickup|gluttony|quick-feet,quick-feet,3,False,False,pickup,gluttony,False,True,medio
+265,Wurmple,Bug,Sin segundo tipo,45,45,35,20,30,20,195,0.3,3.6,shield-dust|run-away,run-away,3,False,False,shield-dust,,False,True,bajo
+266,Silcoon,Bug,Sin segundo tipo,50,35,55,25,25,15,205,0.6,10.0,shed-skin,,3,False,False,shed-skin,,False,False,bajo
+267,Beautifly,Bug,Flying,60,70,50,100,50,65,395,1.0,28.4,swarm|rivalry,rivalry,3,False,False,swarm,,True,True,medio
+268,Cascoon,Bug,Sin segundo tipo,50,35,55,25,25,15,205,0.7,11.5,shed-skin,,3,False,False,shed-skin,,False,False,bajo
+269,Dustox,Bug,Poison,60,50,70,50,90,65,385,1.2,31.6,shield-dust|compound-eyes,compound-eyes,3,False,False,shield-dust,,True,True,medio
+270,Lotad,Water,Grass,40,30,30,40,50,30,220,0.5,2.6,swift-swim|rain-dish|own-tempo,own-tempo,3,False,False,swift-swim,rain-dish,True,True,bajo
+271,Lombre,Water,Grass,60,50,50,60,70,50,340,1.2,32.5,swift-swim|rain-dish|own-tempo,own-tempo,3,False,False,swift-swim,rain-dish,True,True,medio
+272,Ludicolo,Water,Grass,80,70,70,90,100,70,480,1.5,55.0,swift-swim|rain-dish|own-tempo,own-tempo,3,False,False,swift-swim,rain-dish,True,True,alto
+273,Seedot,Grass,Sin segundo tipo,40,40,50,30,30,30,220,0.5,4.0,chlorophyll|early-bird|pickpocket,pickpocket,3,False,False,chlorophyll,early-bird,False,True,bajo
+274,Nuzleaf,Grass,Dark,70,70,40,60,40,60,340,1.0,28.0,chlorophyll|early-bird|pickpocket,pickpocket,3,False,False,chlorophyll,early-bird,True,True,medio
+275,Shiftry,Grass,Dark,90,100,60,90,60,80,480,1.3,59.6,chlorophyll|wind-rider|pickpocket,pickpocket,3,False,False,chlorophyll,wind-rider,True,True,alto
+276,Taillow,Normal,Flying,40,55,30,30,30,85,270,0.3,2.3,guts|scrappy,scrappy,3,False,False,guts,,True,True,bajo
+277,Swellow,Normal,Flying,60,85,60,75,50,125,455,0.7,19.8,guts|scrappy,scrappy,3,False,False,guts,,True,True,alto
+278,Wingull,Water,Flying,40,30,30,55,30,85,270,0.6,9.5,keen-eye|hydration|rain-dish,rain-dish,3,False,False,keen-eye,hydration,True,True,bajo
+279,Pelipper,Water,Flying,60,50,100,95,70,65,440,1.2,28.0,keen-eye|drizzle|rain-dish,rain-dish,3,False,False,keen-eye,drizzle,True,True,medio
+280,Ralts,Psychic,Fairy,28,25,25,45,35,40,198,0.4,6.6,synchronize|trace|telepathy,telepathy,3,False,False,synchronize,trace,True,True,bajo
+281,Kirlia,Psychic,Fairy,38,35,35,65,55,50,278,0.8,20.2,synchronize|trace|telepathy,telepathy,3,False,False,synchronize,trace,True,True,bajo
+282,Gardevoir,Psychic,Fairy,68,65,65,125,115,80,518,1.6,48.4,synchronize|trace|telepathy,telepathy,3,False,False,synchronize,trace,True,True,alto
+283,Surskit,Bug,Water,40,30,32,50,52,65,269,0.5,1.7,swift-swim|rain-dish,rain-dish,3,False,False,swift-swim,,True,True,bajo
+284,Masquerain,Bug,Flying,70,60,62,100,82,80,454,0.8,3.6,intimidate|unnerve,unnerve,3,False,False,intimidate,,True,True,alto
+285,Shroomish,Grass,Sin segundo tipo,60,40,60,40,60,35,295,0.4,4.5,effect-spore|poison-heal|quick-feet,quick-feet,3,False,False,effect-spore,poison-heal,False,True,bajo
+286,Breloom,Grass,Fighting,60,130,80,60,60,70,460,1.2,39.2,effect-spore|poison-heal|technician,technician,3,False,False,effect-spore,poison-heal,True,True,alto
+287,Slakoth,Normal,Sin segundo tipo,60,60,60,35,35,30,280,0.8,24.0,truant,,3,False,False,truant,,False,False,bajo
+288,Vigoroth,Normal,Sin segundo tipo,80,80,80,55,55,90,440,1.4,46.5,vital-spirit,,3,False,False,vital-spirit,,False,False,medio
+289,Slaking,Normal,Sin segundo tipo,150,160,100,95,65,100,670,2.0,130.5,truant,,3,False,False,truant,,False,False,muy alto
+290,Nincada,Bug,Ground,31,45,90,30,30,40,266,0.5,5.5,compound-eyes|run-away,run-away,3,False,False,compound-eyes,,True,True,bajo
+291,Ninjask,Bug,Flying,61,90,45,50,50,160,456,0.8,12.0,speed-boost|infiltrator,infiltrator,3,False,False,speed-boost,,True,True,alto
+292,Shedinja,Bug,Ghost,1,90,45,30,30,40,236,0.8,1.2,wonder-guard,,3,False,False,wonder-guard,,True,False,bajo
+293,Whismur,Normal,Sin segundo tipo,64,51,23,51,23,28,240,0.6,16.3,soundproof|rattled,rattled,3,False,False,soundproof,,False,True,bajo
+294,Loudred,Normal,Sin segundo tipo,84,71,43,71,43,48,360,1.0,40.5,soundproof|scrappy,scrappy,3,False,False,soundproof,,False,True,medio
+295,Exploud,Normal,Sin segundo tipo,104,91,63,91,73,68,490,1.5,84.0,soundproof|scrappy,scrappy,3,False,False,soundproof,,False,True,alto
+296,Makuhita,Fighting,Sin segundo tipo,72,60,30,20,30,25,237,1.0,86.4,thick-fat|guts|sheer-force,sheer-force,3,False,False,thick-fat,guts,False,True,bajo
+297,Hariyama,Fighting,Sin segundo tipo,144,120,60,40,60,50,474,2.3,253.8,thick-fat|guts|sheer-force,sheer-force,3,False,False,thick-fat,guts,False,True,alto
+298,Azurill,Normal,Fairy,50,20,40,20,40,20,190,0.2,2.0,thick-fat|huge-power|sap-sipper,sap-sipper,3,False,True,thick-fat,huge-power,True,True,bajo
+299,Nosepass,Rock,Sin segundo tipo,30,45,135,45,90,30,375,1.0,97.0,sturdy|magnet-pull|sand-force,sand-force,3,False,False,sturdy,magnet-pull,False,True,medio
+300,Skitty,Normal,Sin segundo tipo,50,45,45,35,35,50,260,0.6,11.0,cute-charm|normalize|wonder-skin,wonder-skin,3,False,False,cute-charm,normalize,False,True,bajo
+301,Delcatty,Normal,Sin segundo tipo,70,65,65,55,55,90,400,1.1,32.6,cute-charm|normalize|wonder-skin,wonder-skin,3,False,False,cute-charm,normalize,False,True,medio
+302,Sableye,Dark,Ghost,50,75,75,65,65,50,380,0.5,11.0,keen-eye|stall|prankster,prankster,3,False,False,keen-eye,stall,True,True,medio
+303,Mawile,Steel,Fairy,50,85,85,55,55,50,380,0.6,11.5,hyper-cutter|intimidate|sheer-force,sheer-force,3,False,False,hyper-cutter,intimidate,True,True,medio
+304,Aron,Steel,Rock,50,70,100,40,40,30,330,0.4,60.0,sturdy|rock-head|heavy-metal,heavy-metal,3,False,False,sturdy,rock-head,True,True,bajo
+305,Lairon,Steel,Rock,60,90,140,50,50,40,430,0.9,120.0,sturdy|rock-head|heavy-metal,heavy-metal,3,False,False,sturdy,rock-head,True,True,medio
+306,Aggron,Steel,Rock,70,110,180,60,60,50,530,2.1,360.0,sturdy|rock-head|heavy-metal,heavy-metal,3,False,False,sturdy,rock-head,True,True,alto
+307,Meditite,Fighting,Psychic,30,40,55,40,55,60,280,0.6,11.2,pure-power|telepathy,telepathy,3,False,False,pure-power,,True,True,bajo
+308,Medicham,Fighting,Psychic,60,60,75,60,75,80,410,1.3,31.5,pure-power|telepathy,telepathy,3,False,False,pure-power,,True,True,medio
+309,Electrike,Electric,Sin segundo tipo,40,45,40,65,40,65,295,0.6,15.2,static|lightning-rod|minus,minus,3,False,False,static,lightning-rod,False,True,bajo
+310,Manectric,Electric,Sin segundo tipo,70,75,60,105,60,105,475,1.5,40.2,static|lightning-rod|minus,minus,3,False,False,static,lightning-rod,False,True,alto
+311,Plusle,Electric,Sin segundo tipo,60,50,40,85,75,95,405,0.4,4.2,plus|lightning-rod,lightning-rod,3,False,False,plus,,False,True,medio
+312,Minun,Electric,Sin segundo tipo,60,40,50,75,85,95,405,0.4,4.2,minus|volt-absorb,volt-absorb,3,False,False,minus,,False,True,medio
+313,Volbeat,Bug,Sin segundo tipo,65,73,75,47,85,85,430,0.7,17.7,illuminate|swarm|prankster,prankster,3,False,False,illuminate,swarm,False,True,medio
+314,Illumise,Bug,Sin segundo tipo,65,47,75,73,85,85,430,0.6,17.7,oblivious|tinted-lens|prankster,prankster,3,False,False,oblivious,tinted-lens,False,True,medio
+315,Roselia,Grass,Poison,50,60,45,100,80,65,400,0.3,2.0,natural-cure|poison-point|leaf-guard,leaf-guard,3,False,False,natural-cure,poison-point,True,True,medio
+316,Gulpin,Poison,Sin segundo tipo,70,43,53,43,53,40,302,0.4,10.3,liquid-ooze|sticky-hold|gluttony,gluttony,3,False,False,liquid-ooze,sticky-hold,False,True,bajo
+317,Swalot,Poison,Sin segundo tipo,100,73,83,73,83,55,467,1.7,80.0,liquid-ooze|sticky-hold|gluttony,gluttony,3,False,False,liquid-ooze,sticky-hold,False,True,alto
+318,Carvanha,Water,Dark,45,90,20,65,20,65,305,0.8,20.8,rough-skin|speed-boost,speed-boost,3,False,False,rough-skin,,True,True,bajo
+319,Sharpedo,Water,Dark,70,120,40,95,40,95,460,1.8,88.8,rough-skin|speed-boost,speed-boost,3,False,False,rough-skin,,True,True,alto
+320,Wailmer,Water,Sin segundo tipo,130,70,35,70,35,60,400,2.0,130.0,water-veil|oblivious|pressure,pressure,3,False,False,water-veil,oblivious,False,True,medio
+321,Wailord,Water,Sin segundo tipo,170,90,45,90,45,60,500,14.5,398.0,water-veil|oblivious|pressure,pressure,3,False,False,water-veil,oblivious,False,True,alto
+322,Numel,Fire,Ground,60,60,40,65,45,35,305,0.7,24.0,oblivious|simple|own-tempo,own-tempo,3,False,False,oblivious,simple,True,True,bajo
+323,Camerupt,Fire,Ground,70,100,70,105,75,40,460,1.9,220.0,magma-armor|solid-rock|anger-point,anger-point,3,False,False,magma-armor,solid-rock,True,True,alto
+324,Torkoal,Fire,Sin segundo tipo,70,85,140,85,70,20,470,0.5,80.4,white-smoke|drought|shell-armor,shell-armor,3,False,False,white-smoke,drought,False,True,alto
+325,Spoink,Psychic,Sin segundo tipo,60,25,35,70,80,60,330,0.7,30.6,thick-fat|own-tempo|gluttony,gluttony,3,False,False,thick-fat,own-tempo,False,True,bajo
+326,Grumpig,Psychic,Sin segundo tipo,80,45,65,90,110,80,470,0.9,71.5,thick-fat|own-tempo|gluttony,gluttony,3,False,False,thick-fat,own-tempo,False,True,alto
+327,Spinda,Normal,Sin segundo tipo,60,60,60,60,60,60,360,1.1,5.0,own-tempo|tangled-feet|contrary,contrary,3,False,False,own-tempo,tangled-feet,False,True,medio
+328,Trapinch,Ground,Sin segundo tipo,45,100,45,45,45,10,290,0.7,15.0,hyper-cutter|arena-trap|sheer-force,sheer-force,3,False,False,hyper-cutter,arena-trap,False,True,bajo
+329,Vibrava,Ground,Dragon,50,70,50,50,50,70,340,1.1,15.3,levitate,,3,False,False,levitate,,True,False,medio
+330,Flygon,Ground,Dragon,80,100,80,80,80,100,520,2.0,82.0,levitate,,3,False,False,levitate,,True,False,alto
+331,Cacnea,Grass,Sin segundo tipo,50,85,40,85,40,35,335,0.4,51.3,sand-veil|water-absorb,water-absorb,3,False,False,sand-veil,,False,True,medio
+332,Cacturne,Grass,Dark,70,115,60,115,60,55,475,1.3,77.4,sand-veil|water-absorb,water-absorb,3,False,False,sand-veil,,True,True,alto
+333,Swablu,Normal,Flying,45,40,60,40,75,50,310,0.4,1.2,natural-cure|cloud-nine,cloud-nine,3,False,False,natural-cure,,True,True,bajo
+334,Altaria,Dragon,Flying,75,70,90,70,105,80,490,1.1,20.6,natural-cure|cloud-nine,cloud-nine,3,False,False,natural-cure,,True,True,alto
+335,Zangoose,Normal,Sin segundo tipo,73,115,60,60,60,90,458,1.3,40.3,immunity|toxic-boost,toxic-boost,3,False,False,immunity,,False,True,alto
+336,Seviper,Poison,Sin segundo tipo,73,100,60,100,60,65,458,2.7,52.5,shed-skin|infiltrator,infiltrator,3,False,False,shed-skin,,False,True,alto
+337,Lunatone,Rock,Psychic,90,55,65,95,85,70,460,1.0,168.0,levitate,,3,False,False,levitate,,True,False,alto
+338,Solrock,Rock,Psychic,90,95,85,55,65,70,460,1.2,154.0,levitate,,3,False,False,levitate,,True,False,alto
+339,Barboach,Water,Ground,50,48,43,46,41,60,288,0.4,1.9,oblivious|anticipation|hydration,hydration,3,False,False,oblivious,anticipation,True,True,bajo
+340,Whiscash,Water,Ground,110,78,73,76,71,60,468,0.9,23.6,oblivious|anticipation|hydration,hydration,3,False,False,oblivious,anticipation,True,True,alto
+341,Corphish,Water,Sin segundo tipo,43,80,65,50,35,35,308,0.6,11.5,hyper-cutter|shell-armor|adaptability,adaptability,3,False,False,hyper-cutter,shell-armor,False,True,bajo
+342,Crawdaunt,Water,Dark,63,120,85,90,55,55,468,1.1,32.8,hyper-cutter|shell-armor|adaptability,adaptability,3,False,False,hyper-cutter,shell-armor,True,True,alto
+343,Baltoy,Ground,Psychic,40,40,55,40,70,55,300,0.5,21.5,levitate,,3,False,False,levitate,,True,False,bajo
+344,Claydol,Ground,Psychic,60,70,105,70,120,75,500,1.5,108.0,levitate,,3,False,False,levitate,,True,False,alto
+345,Lileep,Rock,Grass,66,41,77,61,87,23,355,1.0,23.8,suction-cups|storm-drain,storm-drain,3,False,False,suction-cups,,True,True,medio
+346,Cradily,Rock,Grass,86,81,97,81,107,43,495,1.5,60.4,suction-cups|storm-drain,storm-drain,3,False,False,suction-cups,,True,True,alto
+347,Anorith,Rock,Bug,45,95,50,40,50,75,355,0.7,12.5,battle-armor|swift-swim,swift-swim,3,False,False,battle-armor,,True,True,medio
+348,Armaldo,Rock,Bug,75,125,100,70,80,45,495,1.5,68.2,battle-armor|swift-swim,swift-swim,3,False,False,battle-armor,,True,True,alto
+349,Feebas,Water,Sin segundo tipo,20,15,20,10,55,80,200,0.6,7.4,swift-swim|oblivious|adaptability,adaptability,3,False,False,swift-swim,oblivious,False,True,bajo
+350,Milotic,Water,Sin segundo tipo,95,60,79,100,125,81,540,6.2,162.0,marvel-scale|competitive|cute-charm,cute-charm,3,False,False,marvel-scale,competitive,False,True,alto
+351,Castform,Normal,Sin segundo tipo,70,70,70,70,70,70,420,0.3,0.8,forecast,,3,False,False,forecast,,False,False,medio
+352,Kecleon,Normal,Sin segundo tipo,60,90,70,60,120,40,440,1.0,22.0,color-change|protean,protean,3,False,False,color-change,,False,True,medio
+353,Shuppet,Ghost,Sin segundo tipo,44,75,35,63,33,45,295,0.6,2.3,insomnia|frisk|cursed-body,cursed-body,3,False,False,insomnia,frisk,False,True,bajo
+354,Banette,Ghost,Sin segundo tipo,64,115,65,83,63,65,455,1.1,12.5,insomnia|frisk|cursed-body,cursed-body,3,False,False,insomnia,frisk,False,True,alto
+355,Duskull,Ghost,Sin segundo tipo,20,40,90,30,90,25,295,0.8,15.0,levitate|frisk,frisk,3,False,False,levitate,,False,True,bajo
+356,Dusclops,Ghost,Sin segundo tipo,40,70,130,60,130,25,455,1.6,30.6,pressure|frisk,frisk,3,False,False,pressure,,False,True,alto
+357,Tropius,Grass,Flying,99,68,83,72,87,51,460,2.0,100.0,chlorophyll|solar-power|harvest,harvest,3,False,False,chlorophyll,solar-power,True,True,alto
+358,Chimecho,Psychic,Sin segundo tipo,75,50,80,95,90,65,455,0.6,1.0,levitate,,3,False,False,levitate,,False,False,alto
+359,Absol,Dark,Sin segundo tipo,65,130,60,75,60,75,465,1.2,47.0,pressure|super-luck|justified,justified,3,False,False,pressure,super-luck,False,True,alto
+360,Wynaut,Psychic,Sin segundo tipo,95,23,48,23,48,23,260,0.6,14.0,shadow-tag|telepathy,telepathy,3,False,True,shadow-tag,,False,True,bajo
+361,Snorunt,Ice,Sin segundo tipo,50,50,50,50,50,50,300,0.7,16.8,inner-focus|ice-body|moody,moody,3,False,False,inner-focus,ice-body,False,True,bajo
+362,Glalie,Ice,Sin segundo tipo,80,80,80,80,80,80,480,1.5,256.5,inner-focus|ice-body|moody,moody,3,False,False,inner-focus,ice-body,False,True,alto
+363,Spheal,Ice,Water,70,40,50,55,50,25,290,0.8,39.5,thick-fat|ice-body|oblivious,oblivious,3,False,False,thick-fat,ice-body,True,True,bajo
+364,Sealeo,Ice,Water,90,60,70,75,70,45,410,1.1,87.6,thick-fat|ice-body|oblivious,oblivious,3,False,False,thick-fat,ice-body,True,True,medio
+365,Walrein,Ice,Water,110,80,90,95,90,65,530,1.4,150.6,thick-fat|ice-body|oblivious,oblivious,3,False,False,thick-fat,ice-body,True,True,alto
+366,Clamperl,Water,Sin segundo tipo,35,64,85,74,55,32,345,0.4,52.5,shell-armor|rattled,rattled,3,False,False,shell-armor,,False,True,medio
+367,Huntail,Water,Sin segundo tipo,55,104,105,94,75,52,485,1.7,27.0,swift-swim|water-veil,water-veil,3,False,False,swift-swim,,False,True,alto
+368,Gorebyss,Water,Sin segundo tipo,55,84,105,114,75,52,485,1.8,22.6,swift-swim|hydration,hydration,3,False,False,swift-swim,,False,True,alto
+369,Relicanth,Water,Rock,100,90,130,45,65,55,485,1.0,23.4,swift-swim|rock-head|sturdy,sturdy,3,False,False,swift-swim,rock-head,True,True,alto
+370,Luvdisc,Water,Sin segundo tipo,43,30,55,40,65,97,330,0.6,8.7,swift-swim|hydration,hydration,3,False,False,swift-swim,,False,True,bajo
+371,Bagon,Dragon,Sin segundo tipo,45,75,60,40,30,50,300,0.6,42.1,rock-head|sheer-force,sheer-force,3,False,False,rock-head,,False,True,bajo
+372,Shelgon,Dragon,Sin segundo tipo,65,95,100,60,50,50,420,1.1,110.5,rock-head|overcoat,overcoat,3,False,False,rock-head,,False,True,medio
+373,Salamence,Dragon,Flying,95,135,80,110,80,100,600,1.5,102.6,intimidate|moxie,moxie,3,False,False,intimidate,,True,True,muy alto
+374,Beldum,Steel,Psychic,40,55,80,35,60,30,300,0.6,95.2,clear-body|light-metal,light-metal,3,False,False,clear-body,,True,True,bajo
+375,Metang,Steel,Psychic,60,75,100,55,80,50,420,1.2,202.5,clear-body|light-metal,light-metal,3,False,False,clear-body,,True,True,medio
+376,Metagross,Steel,Psychic,80,135,130,95,90,70,600,1.6,550.0,clear-body|light-metal,light-metal,3,False,False,clear-body,,True,True,muy alto
+377,Regirock,Rock,Sin segundo tipo,80,100,200,50,100,50,580,1.7,230.0,clear-body|sturdy,sturdy,3,True,False,clear-body,,False,True,alto
+378,Regice,Ice,Sin segundo tipo,80,50,100,100,200,50,580,1.8,175.0,clear-body|ice-body,ice-body,3,True,False,clear-body,,False,True,alto
+379,Registeel,Steel,Sin segundo tipo,80,75,150,75,150,50,580,1.9,205.0,clear-body|light-metal,light-metal,3,True,False,clear-body,,False,True,alto
+380,Latias,Dragon,Psychic,80,80,90,110,130,110,600,1.4,40.0,levitate,,3,True,False,levitate,,True,False,muy alto
+381,Latios,Dragon,Psychic,80,90,80,130,110,110,600,2.0,60.0,levitate,,3,True,False,levitate,,True,False,muy alto
+382,Kyogre,Water,Sin segundo tipo,100,100,90,150,140,90,670,4.5,352.0,drizzle,,3,True,False,drizzle,,False,False,muy alto
+383,Groudon,Ground,Sin segundo tipo,100,150,140,100,90,90,670,3.5,950.0,drought,,3,True,False,drought,,False,False,muy alto
+384,Rayquaza,Dragon,Flying,105,150,90,150,90,95,680,7.0,206.5,air-lock,,3,True,False,air-lock,,True,False,muy alto
+385,Jirachi,Steel,Psychic,100,100,100,100,100,100,600,0.3,1.1,serene-grace,,3,False,False,serene-grace,,True,False,muy alto
+386,Deoxys-Normal,Psychic,Sin segundo tipo,50,150,50,150,50,150,600,1.7,60.8,pressure,,3,False,False,pressure,,False,False,muy alto
+387,Turtwig,Grass,Sin segundo tipo,55,68,64,45,55,31,318,0.4,10.2,overgrow|shell-armor,shell-armor,4,False,False,overgrow,,False,True,bajo
+388,Grotle,Grass,Sin segundo tipo,75,89,85,55,65,36,405,1.1,97.0,overgrow|shell-armor,shell-armor,4,False,False,overgrow,,False,True,medio
+389,Torterra,Grass,Ground,95,109,105,75,85,56,525,2.2,310.0,overgrow|shell-armor,shell-armor,4,False,False,overgrow,,True,True,alto
+390,Chimchar,Fire,Sin segundo tipo,44,58,44,58,44,61,309,0.5,6.2,blaze|iron-fist,iron-fist,4,False,False,blaze,,False,True,bajo
+391,Monferno,Fire,Fighting,64,78,52,78,52,81,405,0.9,22.0,blaze|iron-fist,iron-fist,4,False,False,blaze,,True,True,medio
+392,Infernape,Fire,Fighting,76,104,71,104,71,108,534,1.2,55.0,blaze|iron-fist,iron-fist,4,False,False,blaze,,True,True,alto
+393,Piplup,Water,Sin segundo tipo,53,51,53,61,56,40,314,0.4,5.2,torrent|competitive,competitive,4,False,False,torrent,,False,True,bajo
+394,Prinplup,Water,Sin segundo tipo,64,66,68,81,76,50,405,0.8,23.0,torrent|competitive,competitive,4,False,False,torrent,,False,True,medio
+395,Empoleon,Water,Steel,84,86,88,111,101,60,530,1.7,84.5,torrent|competitive,competitive,4,False,False,torrent,,True,True,alto
+396,Starly,Normal,Flying,40,55,30,30,30,60,245,0.3,2.0,keen-eye|reckless,reckless,4,False,False,keen-eye,,True,True,bajo
+397,Staravia,Normal,Flying,55,75,50,40,40,80,340,0.6,15.5,intimidate|reckless,reckless,4,False,False,intimidate,,True,True,medio
+398,Staraptor,Normal,Flying,85,120,70,50,60,100,485,1.2,24.9,intimidate|reckless,reckless,4,False,False,intimidate,,True,True,alto
+399,Bidoof,Normal,Sin segundo tipo,59,45,40,35,40,31,250,0.5,20.0,simple|unaware|moody,moody,4,False,False,simple,unaware,False,True,bajo
+400,Bibarel,Normal,Water,79,85,60,55,60,71,410,1.0,31.5,simple|unaware|moody,moody,4,False,False,simple,unaware,True,True,medio
+401,Kricketot,Bug,Sin segundo tipo,37,25,41,25,41,25,194,0.3,2.2,shed-skin|run-away,run-away,4,False,False,shed-skin,,False,True,bajo
+402,Kricketune,Bug,Sin segundo tipo,77,85,51,55,51,65,384,1.0,25.5,swarm|technician,technician,4,False,False,swarm,,False,True,medio
+403,Shinx,Electric,Sin segundo tipo,45,65,34,40,34,45,263,0.5,9.5,rivalry|intimidate|guts,guts,4,False,False,rivalry,intimidate,False,True,bajo
+404,Luxio,Electric,Sin segundo tipo,60,85,49,60,49,60,363,0.9,30.5,rivalry|intimidate|guts,guts,4,False,False,rivalry,intimidate,False,True,medio
+405,Luxray,Electric,Sin segundo tipo,80,120,79,95,79,70,523,1.4,42.0,rivalry|intimidate|guts,guts,4,False,False,rivalry,intimidate,False,True,alto
+406,Budew,Grass,Poison,40,30,35,50,70,55,280,0.2,1.2,natural-cure|poison-point|leaf-guard,leaf-guard,4,False,True,natural-cure,poison-point,True,True,bajo
+407,Roserade,Grass,Poison,60,70,65,125,105,90,515,0.9,14.5,natural-cure|poison-point|technician,technician,4,False,False,natural-cure,poison-point,True,True,alto
+408,Cranidos,Rock,Sin segundo tipo,67,125,40,30,30,58,350,0.9,31.5,mold-breaker|sheer-force,sheer-force,4,False,False,mold-breaker,,False,True,medio
+409,Rampardos,Rock,Sin segundo tipo,97,165,60,65,50,58,495,1.6,102.5,mold-breaker|sheer-force,sheer-force,4,False,False,mold-breaker,,False,True,alto
+410,Shieldon,Rock,Steel,30,42,118,42,88,30,350,0.5,57.0,sturdy|soundproof,soundproof,4,False,False,sturdy,,True,True,medio
+411,Bastiodon,Rock,Steel,60,52,168,47,138,30,495,1.3,149.5,sturdy|soundproof,soundproof,4,False,False,sturdy,,True,True,alto
+412,Burmy,Bug,Sin segundo tipo,40,29,45,29,45,36,224,0.2,3.4,shed-skin|overcoat,overcoat,4,False,False,shed-skin,,False,True,bajo
+413,Wormadam-Plant,Bug,Grass,60,59,85,79,105,36,424,0.5,6.5,anticipation|overcoat,overcoat,4,False,False,anticipation,,True,True,medio
+414,Mothim,Bug,Flying,70,94,50,94,50,66,424,0.9,23.3,swarm|tinted-lens,tinted-lens,4,False,False,swarm,,True,True,medio
+415,Combee,Bug,Flying,30,30,42,30,42,70,244,0.3,5.5,honey-gather|hustle,hustle,4,False,False,honey-gather,,True,True,bajo
+416,Vespiquen,Bug,Flying,70,80,102,80,102,40,474,1.2,38.5,pressure|unnerve,unnerve,4,False,False,pressure,,True,True,alto
+417,Pachirisu,Electric,Sin segundo tipo,60,45,70,45,90,95,405,0.4,3.9,run-away|pickup|volt-absorb,volt-absorb,4,False,False,run-away,pickup,False,True,medio
+418,Buizel,Water,Sin segundo tipo,55,65,35,60,30,85,330,0.7,29.5,swift-swim|water-veil,water-veil,4,False,False,swift-swim,,False,True,bajo
+419,Floatzel,Water,Sin segundo tipo,85,105,55,85,50,115,495,1.1,33.5,swift-swim|water-veil,water-veil,4,False,False,swift-swim,,False,True,alto
+420,Cherubi,Grass,Sin segundo tipo,45,35,45,62,53,35,275,0.4,3.3,chlorophyll,,4,False,False,chlorophyll,,False,False,bajo
+421,Cherrim,Grass,Sin segundo tipo,70,60,70,87,78,85,450,0.5,9.3,flower-gift,,4,False,False,flower-gift,,False,False,medio
+422,Shellos,Water,Sin segundo tipo,76,48,48,57,62,34,325,0.3,6.3,sticky-hold|storm-drain|sand-force,sand-force,4,False,False,sticky-hold,storm-drain,False,True,bajo
+423,Gastrodon,Water,Ground,111,83,68,92,82,39,475,0.9,29.9,sticky-hold|storm-drain|sand-force,sand-force,4,False,False,sticky-hold,storm-drain,True,True,alto
+424,Ambipom,Normal,Sin segundo tipo,75,100,66,60,66,115,482,1.2,20.3,technician|pickup|skill-link,skill-link,4,False,False,technician,pickup,False,True,alto
+425,Drifloon,Ghost,Flying,90,50,34,60,44,70,348,0.4,1.2,aftermath|unburden|flare-boost,flare-boost,4,False,False,aftermath,unburden,True,True,medio
+426,Drifblim,Ghost,Flying,150,80,44,90,54,80,498,1.2,15.0,aftermath|unburden|flare-boost,flare-boost,4,False,False,aftermath,unburden,True,True,alto
+427,Buneary,Normal,Sin segundo tipo,55,66,44,44,56,85,350,0.4,5.5,run-away|klutz|limber,limber,4,False,False,run-away,klutz,False,True,medio
+428,Lopunny,Normal,Sin segundo tipo,65,76,84,54,96,105,480,1.2,33.3,cute-charm|klutz|limber,limber,4,False,False,cute-charm,klutz,False,True,alto
+429,Mismagius,Ghost,Sin segundo tipo,60,60,60,105,105,105,495,0.9,4.4,levitate,,4,False,False,levitate,,False,False,alto
+430,Honchkrow,Dark,Flying,100,125,52,105,52,71,505,0.9,27.3,insomnia|super-luck|moxie,moxie,4,False,False,insomnia,super-luck,True,True,alto
+431,Glameow,Normal,Sin segundo tipo,49,55,42,42,37,85,310,0.5,3.9,limber|own-tempo|keen-eye,keen-eye,4,False,False,limber,own-tempo,False,True,bajo
+432,Purugly,Normal,Sin segundo tipo,71,82,64,64,59,112,452,1.0,43.8,thick-fat|own-tempo|defiant,defiant,4,False,False,thick-fat,own-tempo,False,True,alto
+433,Chingling,Psychic,Sin segundo tipo,45,30,50,65,50,45,285,0.2,0.6,levitate,,4,False,True,levitate,,False,False,bajo
+434,Stunky,Poison,Dark,63,63,47,41,41,74,329,0.4,19.2,stench|aftermath|keen-eye,keen-eye,4,False,False,stench,aftermath,True,True,bajo
+435,Skuntank,Poison,Dark,103,93,67,71,61,84,479,1.0,38.0,stench|aftermath|keen-eye,keen-eye,4,False,False,stench,aftermath,True,True,alto
+436,Bronzor,Steel,Psychic,57,24,86,24,86,23,300,0.5,60.5,levitate|heatproof|heavy-metal,heavy-metal,4,False,False,levitate,heatproof,True,True,bajo
+437,Bronzong,Steel,Psychic,67,89,116,79,116,33,500,1.3,187.0,levitate|heatproof|heavy-metal,heavy-metal,4,False,False,levitate,heatproof,True,True,alto
+438,Bonsly,Rock,Sin segundo tipo,50,80,95,10,45,10,290,0.5,15.0,sturdy|rock-head|rattled,rattled,4,False,True,sturdy,rock-head,False,True,bajo
+439,Mime-Jr,Psychic,Fairy,20,25,45,70,90,60,310,0.6,13.0,soundproof|filter|technician,technician,4,False,True,soundproof,filter,True,True,bajo
+440,Happiny,Normal,Sin segundo tipo,100,5,5,15,65,30,220,0.6,24.4,natural-cure|serene-grace|friend-guard,friend-guard,4,False,True,natural-cure,serene-grace,False,True,bajo
+441,Chatot,Normal,Flying,76,65,45,92,42,91,411,0.5,1.9,keen-eye|tangled-feet|big-pecks,big-pecks,4,False,False,keen-eye,tangled-feet,True,True,medio
+442,Spiritomb,Ghost,Dark,50,92,108,92,108,35,485,1.0,108.0,pressure|infiltrator,infiltrator,4,False,False,pressure,,True,True,alto
+443,Gible,Dragon,Ground,58,70,45,40,45,42,300,0.7,20.5,sand-veil|rough-skin,rough-skin,4,False,False,sand-veil,,True,True,bajo
+444,Gabite,Dragon,Ground,68,90,65,50,55,82,410,1.4,56.0,sand-veil|rough-skin,rough-skin,4,False,False,sand-veil,,True,True,medio
+445,Garchomp,Dragon,Ground,108,130,95,80,85,102,600,1.9,95.0,sand-veil|rough-skin,rough-skin,4,False,False,sand-veil,,True,True,muy alto
+446,Munchlax,Normal,Sin segundo tipo,135,85,40,40,85,5,390,0.6,105.0,pickup|thick-fat|gluttony,gluttony,4,False,True,pickup,thick-fat,False,True,medio
+447,Riolu,Fighting,Sin segundo tipo,40,70,40,35,40,60,285,0.7,20.2,steadfast|inner-focus|prankster,prankster,4,False,True,steadfast,inner-focus,False,True,bajo
+448,Lucario,Fighting,Steel,70,110,70,115,70,90,525,1.2,54.0,steadfast|inner-focus|justified,justified,4,False,False,steadfast,inner-focus,True,True,alto
+449,Hippopotas,Ground,Sin segundo tipo,68,72,78,38,42,32,330,0.8,49.5,sand-stream|sand-force,sand-force,4,False,False,sand-stream,,False,True,bajo
+450,Hippowdon,Ground,Sin segundo tipo,108,112,118,68,72,47,525,2.0,300.0,sand-stream|sand-force,sand-force,4,False,False,sand-stream,,False,True,alto
+451,Skorupi,Poison,Bug,40,50,90,30,55,65,330,0.8,12.0,battle-armor|sniper|keen-eye,keen-eye,4,False,False,battle-armor,sniper,True,True,bajo
+452,Drapion,Poison,Dark,70,90,110,60,75,95,500,1.3,61.5,battle-armor|sniper|keen-eye,keen-eye,4,False,False,battle-armor,sniper,True,True,alto
+453,Croagunk,Poison,Fighting,48,61,40,61,40,50,300,0.7,23.0,anticipation|dry-skin|poison-touch,poison-touch,4,False,False,anticipation,dry-skin,True,True,bajo
+454,Toxicroak,Poison,Fighting,83,106,65,86,65,85,490,1.3,44.4,anticipation|dry-skin|poison-touch,poison-touch,4,False,False,anticipation,dry-skin,True,True,alto
+455,Carnivine,Grass,Sin segundo tipo,74,100,72,90,72,46,454,1.4,27.0,levitate,,4,False,False,levitate,,False,False,alto
+456,Finneon,Water,Sin segundo tipo,49,49,56,49,61,66,330,0.4,7.0,swift-swim|storm-drain|water-veil,water-veil,4,False,False,swift-swim,storm-drain,False,True,bajo
+457,Lumineon,Water,Sin segundo tipo,69,69,76,69,86,91,460,1.2,24.0,swift-swim|storm-drain|water-veil,water-veil,4,False,False,swift-swim,storm-drain,False,True,alto
+458,Mantyke,Water,Flying,45,20,50,60,120,50,345,1.0,65.0,swift-swim|water-absorb|water-veil,water-veil,4,False,True,swift-swim,water-absorb,True,True,medio
+459,Snover,Grass,Ice,60,62,50,62,60,40,334,1.0,50.5,snow-warning|soundproof,soundproof,4,False,False,snow-warning,,True,True,medio
+460,Abomasnow,Grass,Ice,90,92,75,92,85,60,494,2.2,135.5,snow-warning|soundproof,soundproof,4,False,False,snow-warning,,True,True,alto
+461,Weavile,Dark,Ice,70,120,65,45,85,125,510,1.1,34.0,pressure|pickpocket,pickpocket,4,False,False,pressure,,True,True,alto
+462,Magnezone,Electric,Steel,70,70,115,130,90,60,535,1.2,180.0,magnet-pull|sturdy|analytic,analytic,4,False,False,magnet-pull,sturdy,True,True,alto
+463,Lickilicky,Normal,Sin segundo tipo,110,85,95,80,95,50,515,1.7,140.0,own-tempo|oblivious|cloud-nine,cloud-nine,4,False,False,own-tempo,oblivious,False,True,alto
+464,Rhyperior,Ground,Rock,115,140,130,55,55,40,535,2.4,282.8,lightning-rod|solid-rock|reckless,reckless,4,False,False,lightning-rod,solid-rock,True,True,alto
+465,Tangrowth,Grass,Sin segundo tipo,100,100,125,110,50,50,535,2.0,128.6,chlorophyll|leaf-guard|regenerator,regenerator,4,False,False,chlorophyll,leaf-guard,False,True,alto
+466,Electivire,Electric,Sin segundo tipo,75,123,67,95,85,95,540,1.8,138.6,motor-drive|vital-spirit,vital-spirit,4,False,False,motor-drive,,False,True,alto
+467,Magmortar,Fire,Sin segundo tipo,75,95,67,125,95,83,540,1.6,68.0,flame-body|vital-spirit,vital-spirit,4,False,False,flame-body,,False,True,alto
+468,Togekiss,Fairy,Flying,85,50,95,120,115,80,545,1.5,38.0,hustle|serene-grace|super-luck,super-luck,4,False,False,hustle,serene-grace,True,True,alto
+469,Yanmega,Bug,Flying,86,76,86,116,56,95,515,1.9,51.5,speed-boost|tinted-lens|frisk,frisk,4,False,False,speed-boost,tinted-lens,True,True,alto
+470,Leafeon,Grass,Sin segundo tipo,65,110,130,60,65,95,525,1.0,25.5,leaf-guard|chlorophyll,chlorophyll,4,False,False,leaf-guard,,False,True,alto
+471,Glaceon,Ice,Sin segundo tipo,65,60,110,130,95,65,525,0.8,25.9,snow-cloak|ice-body,ice-body,4,False,False,snow-cloak,,False,True,alto
+472,Gliscor,Ground,Flying,75,95,125,45,75,95,510,2.0,42.5,hyper-cutter|sand-veil|poison-heal,poison-heal,4,False,False,hyper-cutter,sand-veil,True,True,alto
+473,Mamoswine,Ice,Ground,110,130,80,70,60,80,530,2.5,291.0,oblivious|snow-cloak|thick-fat,thick-fat,4,False,False,oblivious,snow-cloak,True,True,alto
+474,Porygon-Z,Normal,Sin segundo tipo,85,80,70,135,75,90,535,0.9,34.0,adaptability|download|analytic,analytic,4,False,False,adaptability,download,False,True,alto
+475,Gallade,Psychic,Fighting,68,125,65,65,115,80,518,1.6,52.0,steadfast|sharpness|justified,justified,4,False,False,steadfast,sharpness,True,True,alto
+476,Probopass,Rock,Steel,60,55,145,75,150,40,525,1.4,340.0,sturdy|magnet-pull|sand-force,sand-force,4,False,False,sturdy,magnet-pull,True,True,alto
+477,Dusknoir,Ghost,Sin segundo tipo,45,100,135,65,135,45,525,2.2,106.6,pressure|frisk,frisk,4,False,False,pressure,,False,True,alto
+478,Froslass,Ice,Ghost,70,80,70,80,70,110,480,1.3,26.6,snow-cloak|cursed-body,cursed-body,4,False,False,snow-cloak,,True,True,alto
+479,Rotom,Electric,Ghost,50,50,77,95,77,91,440,0.3,0.3,levitate,,4,False,False,levitate,,True,False,medio
+480,Uxie,Psychic,Sin segundo tipo,75,75,130,75,130,95,580,0.3,0.3,levitate,,4,True,False,levitate,,False,False,alto
+481,Mesprit,Psychic,Sin segundo tipo,80,105,105,105,105,80,580,0.3,0.3,levitate,,4,True,False,levitate,,False,False,alto
+482,Azelf,Psychic,Sin segundo tipo,75,125,70,125,70,115,580,0.3,0.3,levitate,,4,True,False,levitate,,False,False,alto
+483,Dialga,Steel,Dragon,100,120,120,150,100,90,680,5.4,683.0,pressure|telepathy,telepathy,4,True,False,pressure,,True,True,muy alto
+484,Palkia,Water,Dragon,90,120,100,150,120,100,680,4.2,336.0,pressure|telepathy,telepathy,4,True,False,pressure,,True,True,muy alto
+485,Heatran,Fire,Steel,91,90,106,130,106,77,600,1.7,430.0,flash-fire|flame-body,flame-body,4,True,False,flash-fire,,True,True,muy alto
+486,Regigigas,Normal,Sin segundo tipo,110,160,110,80,110,100,670,3.7,420.0,slow-start,,4,True,False,slow-start,,False,False,muy alto
+487,Giratina-Altered,Ghost,Dragon,150,100,120,100,120,90,680,4.5,750.0,pressure|telepathy,telepathy,4,True,False,pressure,,True,True,muy alto
+488,Cresselia,Psychic,Sin segundo tipo,120,70,110,75,120,85,580,1.5,85.6,levitate,,4,True,False,levitate,,False,False,alto
+489,Phione,Water,Sin segundo tipo,80,80,80,80,80,80,480,0.4,3.1,hydration,,4,False,False,hydration,,False,False,alto
+490,Manaphy,Water,Sin segundo tipo,100,100,100,100,100,100,600,0.3,1.4,hydration,,4,False,False,hydration,,False,False,muy alto
+491,Darkrai,Dark,Sin segundo tipo,70,90,90,135,90,125,600,1.5,50.5,bad-dreams,,4,False,False,bad-dreams,,False,False,muy alto
+492,Shaymin-Land,Grass,Sin segundo tipo,100,100,100,100,100,100,600,0.2,2.1,natural-cure,,4,False,False,natural-cure,,False,False,muy alto
+493,Arceus,Normal,Sin segundo tipo,120,120,120,120,120,120,720,3.2,320.0,multitype,,4,False,False,multitype,,False,False,muy alto
+494,Victini,Psychic,Fire,100,100,100,100,100,100,600,0.4,4.0,victory-star,,5,False,False,victory-star,,True,False,muy alto
+495,Snivy,Grass,Sin segundo tipo,45,45,55,45,55,63,308,0.6,8.1,overgrow|contrary,contrary,5,False,False,overgrow,,False,True,bajo
+496,Servine,Grass,Sin segundo tipo,60,60,75,60,75,83,413,0.8,16.0,overgrow|contrary,contrary,5,False,False,overgrow,,False,True,medio
+497,Serperior,Grass,Sin segundo tipo,75,75,95,75,95,113,528,3.3,63.0,overgrow|contrary,contrary,5,False,False,overgrow,,False,True,alto
+498,Tepig,Fire,Sin segundo tipo,65,63,45,45,45,45,308,0.5,9.9,blaze|thick-fat,thick-fat,5,False,False,blaze,,False,True,bajo
+499,Pignite,Fire,Fighting,90,93,55,70,55,55,418,1.0,55.5,blaze|thick-fat,thick-fat,5,False,False,blaze,,True,True,medio
+500,Emboar,Fire,Fighting,110,123,65,100,65,65,528,1.6,150.0,blaze|reckless,reckless,5,False,False,blaze,,True,True,alto
+501,Oshawott,Water,Sin segundo tipo,55,55,45,63,45,45,308,0.5,5.9,torrent|shell-armor,shell-armor,5,False,False,torrent,,False,True,bajo
+502,Dewott,Water,Sin segundo tipo,75,75,60,83,60,60,413,0.8,24.5,torrent|shell-armor,shell-armor,5,False,False,torrent,,False,True,medio
+503,Samurott,Water,Sin segundo tipo,95,100,85,108,70,70,528,1.5,94.6,torrent|shell-armor,shell-armor,5,False,False,torrent,,False,True,alto
+504,Patrat,Normal,Sin segundo tipo,45,55,39,35,39,42,255,0.5,11.6,run-away|keen-eye|analytic,analytic,5,False,False,run-away,keen-eye,False,True,bajo
+505,Watchog,Normal,Sin segundo tipo,60,85,69,60,69,77,420,1.1,27.0,illuminate|keen-eye|analytic,analytic,5,False,False,illuminate,keen-eye,False,True,medio
+506,Lillipup,Normal,Sin segundo tipo,45,60,45,25,45,55,275,0.4,4.1,vital-spirit|pickup|run-away,run-away,5,False,False,vital-spirit,pickup,False,True,bajo
+507,Herdier,Normal,Sin segundo tipo,65,80,65,35,65,60,370,0.9,14.7,intimidate|sand-rush|scrappy,scrappy,5,False,False,intimidate,sand-rush,False,True,medio
+508,Stoutland,Normal,Sin segundo tipo,85,110,90,45,90,80,500,1.2,61.0,intimidate|sand-rush|scrappy,scrappy,5,False,False,intimidate,sand-rush,False,True,alto
+509,Purrloin,Dark,Sin segundo tipo,41,50,37,50,37,66,281,0.4,10.1,limber|unburden|prankster,prankster,5,False,False,limber,unburden,False,True,bajo
+510,Liepard,Dark,Sin segundo tipo,64,88,50,88,50,106,446,1.1,37.5,limber|unburden|prankster,prankster,5,False,False,limber,unburden,False,True,medio
+511,Pansage,Grass,Sin segundo tipo,50,53,48,53,48,64,316,0.6,10.5,gluttony|overgrow,overgrow,5,False,False,gluttony,,False,True,bajo
+512,Simisage,Grass,Sin segundo tipo,75,98,63,98,63,101,498,1.1,30.5,gluttony|overgrow,overgrow,5,False,False,gluttony,,False,True,alto
+513,Pansear,Fire,Sin segundo tipo,50,53,48,53,48,64,316,0.6,11.0,gluttony|blaze,blaze,5,False,False,gluttony,,False,True,bajo
+514,Simisear,Fire,Sin segundo tipo,75,98,63,98,63,101,498,1.0,28.0,gluttony|blaze,blaze,5,False,False,gluttony,,False,True,alto
+515,Panpour,Water,Sin segundo tipo,50,53,48,53,48,64,316,0.6,13.5,gluttony|torrent,torrent,5,False,False,gluttony,,False,True,bajo
+516,Simipour,Water,Sin segundo tipo,75,98,63,98,63,101,498,1.0,29.0,gluttony|torrent,torrent,5,False,False,gluttony,,False,True,alto
+517,Munna,Psychic,Sin segundo tipo,76,25,45,67,55,24,292,0.6,23.3,forewarn|synchronize|telepathy,telepathy,5,False,False,forewarn,synchronize,False,True,bajo
+518,Musharna,Psychic,Sin segundo tipo,116,55,85,107,95,29,487,1.1,60.5,forewarn|synchronize|telepathy,telepathy,5,False,False,forewarn,synchronize,False,True,alto
+519,Pidove,Normal,Flying,50,55,50,36,30,43,264,0.3,2.1,big-pecks|super-luck|rivalry,rivalry,5,False,False,big-pecks,super-luck,True,True,bajo
+520,Tranquill,Normal,Flying,62,77,62,50,42,65,358,0.6,15.0,big-pecks|super-luck|rivalry,rivalry,5,False,False,big-pecks,super-luck,True,True,medio
+521,Unfezant,Normal,Flying,80,115,80,65,55,93,488,1.2,29.0,big-pecks|super-luck|rivalry,rivalry,5,False,False,big-pecks,super-luck,True,True,alto
+522,Blitzle,Electric,Sin segundo tipo,45,60,32,50,32,76,295,0.8,29.8,lightning-rod|motor-drive|sap-sipper,sap-sipper,5,False,False,lightning-rod,motor-drive,False,True,bajo
+523,Zebstrika,Electric,Sin segundo tipo,75,100,63,80,63,116,497,1.6,79.5,lightning-rod|motor-drive|sap-sipper,sap-sipper,5,False,False,lightning-rod,motor-drive,False,True,alto
+524,Roggenrola,Rock,Sin segundo tipo,55,75,85,25,25,15,280,0.4,18.0,sturdy|weak-armor|sand-force,sand-force,5,False,False,sturdy,weak-armor,False,True,bajo
+525,Boldore,Rock,Sin segundo tipo,70,105,105,50,40,20,390,0.9,102.0,sturdy|weak-armor|sand-force,sand-force,5,False,False,sturdy,weak-armor,False,True,medio
+526,Gigalith,Rock,Sin segundo tipo,85,135,130,60,80,25,515,1.7,260.0,sturdy|sand-stream|sand-force,sand-force,5,False,False,sturdy,sand-stream,False,True,alto
+527,Woobat,Psychic,Flying,65,45,43,55,43,72,323,0.4,2.1,unaware|klutz|simple,simple,5,False,False,unaware,klutz,True,True,bajo
+528,Swoobat,Psychic,Flying,67,57,55,77,55,114,425,0.9,10.5,unaware|klutz|simple,simple,5,False,False,unaware,klutz,True,True,medio
+529,Drilbur,Ground,Sin segundo tipo,60,85,40,30,45,68,328,0.3,8.5,sand-rush|sand-force|mold-breaker,mold-breaker,5,False,False,sand-rush,sand-force,False,True,bajo
+530,Excadrill,Ground,Steel,110,135,60,50,65,88,508,0.7,40.4,sand-rush|sand-force|mold-breaker,mold-breaker,5,False,False,sand-rush,sand-force,True,True,alto
+531,Audino,Normal,Sin segundo tipo,103,60,86,60,86,50,445,1.1,31.0,healer|regenerator|klutz,klutz,5,False,False,healer,regenerator,False,True,medio
+532,Timburr,Fighting,Sin segundo tipo,75,80,55,25,35,35,305,0.6,12.5,guts|sheer-force|iron-fist,iron-fist,5,False,False,guts,sheer-force,False,True,bajo
+533,Gurdurr,Fighting,Sin segundo tipo,85,105,85,40,50,40,405,1.2,40.0,guts|sheer-force|iron-fist,iron-fist,5,False,False,guts,sheer-force,False,True,medio
+534,Conkeldurr,Fighting,Sin segundo tipo,105,140,95,55,65,45,505,1.4,87.0,guts|sheer-force|iron-fist,iron-fist,5,False,False,guts,sheer-force,False,True,alto
+535,Tympole,Water,Sin segundo tipo,50,50,40,50,40,64,294,0.5,4.5,swift-swim|hydration|water-absorb,water-absorb,5,False,False,swift-swim,hydration,False,True,bajo
+536,Palpitoad,Water,Ground,75,65,55,65,55,69,384,0.8,17.0,swift-swim|hydration|water-absorb,water-absorb,5,False,False,swift-swim,hydration,True,True,medio
+537,Seismitoad,Water,Ground,105,95,75,85,75,74,509,1.5,62.0,swift-swim|poison-touch|water-absorb,water-absorb,5,False,False,swift-swim,poison-touch,True,True,alto
+538,Throh,Fighting,Sin segundo tipo,120,100,85,30,85,45,465,1.3,55.5,guts|inner-focus|mold-breaker,mold-breaker,5,False,False,guts,inner-focus,False,True,alto
+539,Sawk,Fighting,Sin segundo tipo,75,125,75,30,75,85,465,1.4,51.0,sturdy|inner-focus|mold-breaker,mold-breaker,5,False,False,sturdy,inner-focus,False,True,alto
+540,Sewaddle,Bug,Grass,45,53,70,40,60,42,310,0.3,2.5,swarm|chlorophyll|overcoat,overcoat,5,False,False,swarm,chlorophyll,True,True,bajo
+541,Swadloon,Bug,Grass,55,63,90,50,80,42,380,0.5,7.3,leaf-guard|chlorophyll|overcoat,overcoat,5,False,False,leaf-guard,chlorophyll,True,True,medio
+542,Leavanny,Bug,Grass,75,103,80,70,80,92,500,1.2,20.5,swarm|chlorophyll|overcoat,overcoat,5,False,False,swarm,chlorophyll,True,True,alto
+543,Venipede,Bug,Poison,30,45,59,30,39,57,260,0.4,5.3,poison-point|swarm|speed-boost,speed-boost,5,False,False,poison-point,swarm,True,True,bajo
+544,Whirlipede,Bug,Poison,40,55,99,40,79,47,360,1.2,58.5,poison-point|swarm|speed-boost,speed-boost,5,False,False,poison-point,swarm,True,True,medio
+545,Scolipede,Bug,Poison,60,100,89,55,69,112,485,2.5,200.5,poison-point|swarm|speed-boost,speed-boost,5,False,False,poison-point,swarm,True,True,alto
+546,Cottonee,Grass,Fairy,40,27,60,37,50,66,280,0.3,0.6,prankster|infiltrator|chlorophyll,chlorophyll,5,False,False,prankster,infiltrator,True,True,bajo
+547,Whimsicott,Grass,Fairy,60,67,85,77,75,116,480,0.7,6.6,prankster|infiltrator|chlorophyll,chlorophyll,5,False,False,prankster,infiltrator,True,True,alto
+548,Petilil,Grass,Sin segundo tipo,45,35,50,70,50,30,280,0.5,6.6,chlorophyll|own-tempo|leaf-guard,leaf-guard,5,False,False,chlorophyll,own-tempo,False,True,bajo
+549,Lilligant,Grass,Sin segundo tipo,70,60,75,110,75,90,480,1.1,16.3,chlorophyll|own-tempo|leaf-guard,leaf-guard,5,False,False,chlorophyll,own-tempo,False,True,alto
+550,Basculin-Red-Striped,Water,Sin segundo tipo,70,92,65,80,55,98,460,1.0,18.0,reckless|adaptability|mold-breaker,mold-breaker,5,False,False,reckless,adaptability,False,True,alto
+551,Sandile,Ground,Dark,50,72,35,35,35,65,292,0.7,15.2,intimidate|moxie|anger-point,anger-point,5,False,False,intimidate,moxie,True,True,bajo
+552,Krokorok,Ground,Dark,60,82,45,45,45,74,351,1.0,33.4,intimidate|moxie|anger-point,anger-point,5,False,False,intimidate,moxie,True,True,medio
+553,Krookodile,Ground,Dark,95,117,80,65,70,92,519,1.5,96.3,intimidate|moxie|anger-point,anger-point,5,False,False,intimidate,moxie,True,True,alto
+554,Darumaka,Fire,Sin segundo tipo,70,90,45,15,45,50,315,0.6,37.5,hustle|inner-focus,inner-focus,5,False,False,hustle,,False,True,bajo
+555,Darmanitan-Standard,Fire,Sin segundo tipo,105,140,55,30,55,95,480,1.3,92.9,sheer-force|zen-mode,zen-mode,5,False,False,sheer-force,,False,True,alto
+556,Maractus,Grass,Sin segundo tipo,75,86,67,106,67,60,461,1.0,28.0,water-absorb|chlorophyll|storm-drain,storm-drain,5,False,False,water-absorb,chlorophyll,False,True,alto
+557,Dwebble,Bug,Rock,50,65,85,35,35,55,325,0.3,14.5,sturdy|shell-armor|weak-armor,weak-armor,5,False,False,sturdy,shell-armor,True,True,bajo
+558,Crustle,Bug,Rock,70,105,125,65,75,45,485,1.4,200.0,sturdy|shell-armor|weak-armor,weak-armor,5,False,False,sturdy,shell-armor,True,True,alto
+559,Scraggy,Dark,Fighting,50,75,70,35,70,48,348,0.6,11.8,shed-skin|moxie|intimidate,intimidate,5,False,False,shed-skin,moxie,True,True,medio
+560,Scrafty,Dark,Fighting,65,90,115,45,115,58,488,1.1,30.0,shed-skin|moxie|intimidate,intimidate,5,False,False,shed-skin,moxie,True,True,alto
+561,Sigilyph,Psychic,Flying,72,58,80,103,80,97,490,1.4,14.0,wonder-skin|magic-guard|tinted-lens,tinted-lens,5,False,False,wonder-skin,magic-guard,True,True,alto
+562,Yamask,Ghost,Sin segundo tipo,38,30,85,55,65,30,303,0.5,1.5,mummy,,5,False,False,mummy,,False,False,bajo
+563,Cofagrigus,Ghost,Sin segundo tipo,58,50,145,95,105,30,483,1.7,76.5,mummy,,5,False,False,mummy,,False,False,alto
+564,Tirtouga,Water,Rock,54,78,103,53,45,22,355,0.7,16.5,solid-rock|sturdy|swift-swim,swift-swim,5,False,False,solid-rock,sturdy,True,True,medio
+565,Carracosta,Water,Rock,74,108,133,83,65,32,495,1.2,81.0,solid-rock|sturdy|swift-swim,swift-swim,5,False,False,solid-rock,sturdy,True,True,alto
+566,Archen,Rock,Flying,55,112,45,74,45,70,401,0.5,9.5,defeatist,,5,False,False,defeatist,,True,False,medio
+567,Archeops,Rock,Flying,75,140,65,112,65,110,567,1.4,32.0,defeatist,,5,False,False,defeatist,,True,False,alto
+568,Trubbish,Poison,Sin segundo tipo,50,50,62,40,62,65,329,0.6,31.0,stench|sticky-hold|aftermath,aftermath,5,False,False,stench,sticky-hold,False,True,bajo
+569,Garbodor,Poison,Sin segundo tipo,80,95,82,60,82,75,474,1.9,107.3,stench|weak-armor|aftermath,aftermath,5,False,False,stench,weak-armor,False,True,alto
+570,Zorua,Dark,Sin segundo tipo,40,65,40,80,40,65,330,0.7,12.5,illusion,,5,False,False,illusion,,False,False,bajo
+571,Zoroark,Dark,Sin segundo tipo,60,105,60,120,60,105,510,1.6,81.1,illusion,,5,False,False,illusion,,False,False,alto
+572,Minccino,Normal,Sin segundo tipo,55,50,40,40,40,75,300,0.4,5.8,cute-charm|technician|skill-link,skill-link,5,False,False,cute-charm,technician,False,True,bajo
+573,Cinccino,Normal,Sin segundo tipo,75,95,60,65,60,115,470,0.5,7.5,cute-charm|technician|skill-link,skill-link,5,False,False,cute-charm,technician,False,True,alto
+574,Gothita,Psychic,Sin segundo tipo,45,30,50,55,65,45,290,0.4,5.8,frisk|competitive|shadow-tag,shadow-tag,5,False,False,frisk,competitive,False,True,bajo
+575,Gothorita,Psychic,Sin segundo tipo,60,45,70,75,85,55,390,0.7,18.0,frisk|competitive|shadow-tag,shadow-tag,5,False,False,frisk,competitive,False,True,medio
+576,Gothitelle,Psychic,Sin segundo tipo,70,55,95,95,110,65,490,1.5,44.0,frisk|competitive|shadow-tag,shadow-tag,5,False,False,frisk,competitive,False,True,alto
+577,Solosis,Psychic,Sin segundo tipo,45,30,40,105,50,20,290,0.3,1.0,overcoat|magic-guard|regenerator,regenerator,5,False,False,overcoat,magic-guard,False,True,bajo
+578,Duosion,Psychic,Sin segundo tipo,65,40,50,125,60,30,370,0.6,8.0,overcoat|magic-guard|regenerator,regenerator,5,False,False,overcoat,magic-guard,False,True,medio
+579,Reuniclus,Psychic,Sin segundo tipo,110,65,75,125,85,30,490,1.0,20.1,overcoat|magic-guard|regenerator,regenerator,5,False,False,overcoat,magic-guard,False,True,alto
+580,Ducklett,Water,Flying,62,44,50,44,50,55,305,0.5,5.5,keen-eye|big-pecks|hydration,hydration,5,False,False,keen-eye,big-pecks,True,True,bajo
+581,Swanna,Water,Flying,75,87,63,87,63,98,473,1.3,24.2,keen-eye|big-pecks|hydration,hydration,5,False,False,keen-eye,big-pecks,True,True,alto
+582,Vanillite,Ice,Sin segundo tipo,36,50,50,65,60,44,305,0.4,5.7,ice-body|snow-cloak|weak-armor,weak-armor,5,False,False,ice-body,snow-cloak,False,True,bajo
+583,Vanillish,Ice,Sin segundo tipo,51,65,65,80,75,59,395,1.1,41.0,ice-body|snow-cloak|weak-armor,weak-armor,5,False,False,ice-body,snow-cloak,False,True,medio
+584,Vanilluxe,Ice,Sin segundo tipo,71,95,85,110,95,79,535,1.3,57.5,ice-body|snow-warning|weak-armor,weak-armor,5,False,False,ice-body,snow-warning,False,True,alto
+585,Deerling,Normal,Grass,60,60,50,40,50,75,335,0.6,19.5,chlorophyll|sap-sipper|serene-grace,serene-grace,5,False,False,chlorophyll,sap-sipper,True,True,medio
+586,Sawsbuck,Normal,Grass,80,100,70,60,70,95,475,1.9,92.5,chlorophyll|sap-sipper|serene-grace,serene-grace,5,False,False,chlorophyll,sap-sipper,True,True,alto
+587,Emolga,Electric,Flying,55,75,60,75,60,103,428,0.4,5.0,static|motor-drive,motor-drive,5,False,False,static,,True,True,medio
+588,Karrablast,Bug,Sin segundo tipo,50,75,45,40,45,60,315,0.5,5.9,swarm|shed-skin|no-guard,no-guard,5,False,False,swarm,shed-skin,False,True,bajo
+589,Escavalier,Bug,Steel,70,135,105,60,105,20,495,1.0,33.0,swarm|shell-armor|overcoat,overcoat,5,False,False,swarm,shell-armor,True,True,alto
+590,Foongus,Grass,Poison,69,55,45,55,55,15,294,0.2,1.0,effect-spore|regenerator,regenerator,5,False,False,effect-spore,,True,True,bajo
+591,Amoonguss,Grass,Poison,114,85,70,85,80,30,464,0.6,10.5,effect-spore|regenerator,regenerator,5,False,False,effect-spore,,True,True,alto
+592,Frillish-Male,Water,Ghost,55,40,50,65,85,40,335,1.2,33.0,water-absorb|cursed-body|damp,damp,5,False,False,water-absorb,cursed-body,True,True,medio
+593,Jellicent-Male,Water,Ghost,100,60,70,85,105,60,480,2.2,135.0,water-absorb|cursed-body|damp,damp,5,False,False,water-absorb,cursed-body,True,True,alto
+594,Alomomola,Water,Sin segundo tipo,165,75,80,40,45,65,470,1.2,31.6,healer|hydration|regenerator,regenerator,5,False,False,healer,hydration,False,True,alto
+595,Joltik,Bug,Electric,50,47,50,57,50,65,319,0.1,0.6,compound-eyes|unnerve|swarm,swarm,5,False,False,compound-eyes,unnerve,True,True,bajo
+596,Galvantula,Bug,Electric,70,77,60,97,60,108,472,0.8,14.3,compound-eyes|unnerve|swarm,swarm,5,False,False,compound-eyes,unnerve,True,True,alto
+597,Ferroseed,Grass,Steel,44,50,91,24,86,10,305,0.6,18.8,iron-barbs,,5,False,False,iron-barbs,,True,False,bajo
+598,Ferrothorn,Grass,Steel,74,94,131,54,116,20,489,1.0,110.0,iron-barbs|anticipation,anticipation,5,False,False,iron-barbs,,True,True,alto
+599,Klink,Steel,Sin segundo tipo,40,55,70,45,60,30,300,0.3,21.0,plus|minus|clear-body,clear-body,5,False,False,plus,minus,False,True,bajo
+600,Klang,Steel,Sin segundo tipo,60,80,95,70,85,50,440,0.6,51.0,plus|minus|clear-body,clear-body,5,False,False,plus,minus,False,True,medio
+601,Klinklang,Steel,Sin segundo tipo,60,100,115,70,85,90,520,0.6,81.0,plus|minus|clear-body,clear-body,5,False,False,plus,minus,False,True,alto
+602,Tynamo,Electric,Sin segundo tipo,35,55,40,45,40,60,275,0.2,0.3,levitate,,5,False,False,levitate,,False,False,bajo
+603,Eelektrik,Electric,Sin segundo tipo,65,85,70,75,70,40,405,1.2,22.0,levitate,,5,False,False,levitate,,False,False,medio
+604,Eelektross,Electric,Sin segundo tipo,85,115,80,105,80,50,515,2.1,80.5,levitate,,5,False,False,levitate,,False,False,alto
+605,Elgyem,Psychic,Sin segundo tipo,55,55,55,85,55,30,335,0.5,9.0,telepathy|synchronize|analytic,analytic,5,False,False,telepathy,synchronize,False,True,medio
+606,Beheeyem,Psychic,Sin segundo tipo,75,75,75,125,95,40,485,1.0,34.5,telepathy|synchronize|analytic,analytic,5,False,False,telepathy,synchronize,False,True,alto
+607,Litwick,Ghost,Fire,50,30,55,65,55,20,275,0.3,3.1,flash-fire|flame-body|infiltrator,infiltrator,5,False,False,flash-fire,flame-body,True,True,bajo
+608,Lampent,Ghost,Fire,60,40,60,95,60,55,370,0.6,13.0,flash-fire|flame-body|infiltrator,infiltrator,5,False,False,flash-fire,flame-body,True,True,medio
+609,Chandelure,Ghost,Fire,60,55,90,145,90,80,520,1.0,34.3,flash-fire|flame-body|infiltrator,infiltrator,5,False,False,flash-fire,flame-body,True,True,alto
+610,Axew,Dragon,Sin segundo tipo,46,87,60,30,40,57,320,0.6,18.0,rivalry|mold-breaker|unnerve,unnerve,5,False,False,rivalry,mold-breaker,False,True,bajo
+611,Fraxure,Dragon,Sin segundo tipo,66,117,70,40,50,67,410,1.0,36.0,rivalry|mold-breaker|unnerve,unnerve,5,False,False,rivalry,mold-breaker,False,True,medio
+612,Haxorus,Dragon,Sin segundo tipo,76,147,90,60,70,97,540,1.8,105.5,rivalry|mold-breaker|unnerve,unnerve,5,False,False,rivalry,mold-breaker,False,True,alto
+613,Cubchoo,Ice,Sin segundo tipo,55,70,40,60,40,40,305,0.5,8.5,snow-cloak|slush-rush|rattled,rattled,5,False,False,snow-cloak,slush-rush,False,True,bajo
+614,Beartic,Ice,Sin segundo tipo,95,130,80,70,80,50,505,2.6,260.0,snow-cloak|slush-rush|swift-swim,swift-swim,5,False,False,snow-cloak,slush-rush,False,True,alto
+615,Cryogonal,Ice,Sin segundo tipo,80,50,50,95,135,105,515,1.1,148.0,levitate,,5,False,False,levitate,,False,False,alto
+616,Shelmet,Bug,Sin segundo tipo,50,40,85,40,65,25,305,0.4,7.7,hydration|shell-armor|overcoat,overcoat,5,False,False,hydration,shell-armor,False,True,bajo
+617,Accelgor,Bug,Sin segundo tipo,80,70,40,100,60,145,495,0.8,25.3,hydration|sticky-hold|unburden,unburden,5,False,False,hydration,sticky-hold,False,True,alto
+618,Stunfisk,Ground,Electric,109,66,84,81,99,32,471,0.7,11.0,static|limber|sand-veil,sand-veil,5,False,False,static,limber,True,True,alto
+619,Mienfoo,Fighting,Sin segundo tipo,45,85,50,55,50,65,350,0.9,20.0,inner-focus|regenerator|reckless,reckless,5,False,False,inner-focus,regenerator,False,True,medio
+620,Mienshao,Fighting,Sin segundo tipo,65,125,60,95,60,105,510,1.4,35.5,inner-focus|regenerator|reckless,reckless,5,False,False,inner-focus,regenerator,False,True,alto
+621,Druddigon,Dragon,Sin segundo tipo,77,120,90,60,90,48,485,1.6,139.0,rough-skin|sheer-force|mold-breaker,mold-breaker,5,False,False,rough-skin,sheer-force,False,True,alto
+622,Golett,Ground,Ghost,59,74,50,35,50,35,303,1.0,92.0,iron-fist|klutz|no-guard,no-guard,5,False,False,iron-fist,klutz,True,True,bajo
+623,Golurk,Ground,Ghost,89,124,80,55,80,55,483,2.8,330.0,iron-fist|klutz|no-guard,no-guard,5,False,False,iron-fist,klutz,True,True,alto
+624,Pawniard,Dark,Steel,45,85,70,40,40,60,340,0.5,10.2,defiant|inner-focus|pressure,pressure,5,False,False,defiant,inner-focus,True,True,medio
+625,Bisharp,Dark,Steel,65,125,100,60,70,70,490,1.6,70.0,defiant|inner-focus|pressure,pressure,5,False,False,defiant,inner-focus,True,True,alto
+626,Bouffalant,Normal,Sin segundo tipo,95,110,95,40,95,55,490,1.6,94.6,reckless|sap-sipper|soundproof,soundproof,5,False,False,reckless,sap-sipper,False,True,alto
+627,Rufflet,Normal,Flying,70,83,50,37,50,60,350,0.5,10.5,keen-eye|sheer-force|hustle,hustle,5,False,False,keen-eye,sheer-force,True,True,medio
+628,Braviary,Normal,Flying,100,123,75,57,75,80,510,1.5,41.0,keen-eye|sheer-force|defiant,defiant,5,False,False,keen-eye,sheer-force,True,True,alto
+629,Vullaby,Dark,Flying,70,55,75,45,65,60,370,0.5,9.0,big-pecks|overcoat|weak-armor,weak-armor,5,False,False,big-pecks,overcoat,True,True,medio
+630,Mandibuzz,Dark,Flying,110,65,105,55,95,80,510,1.2,39.5,big-pecks|overcoat|weak-armor,weak-armor,5,False,False,big-pecks,overcoat,True,True,alto
+631,Heatmor,Fire,Sin segundo tipo,85,97,66,105,66,65,484,1.4,58.0,gluttony|flash-fire|white-smoke,white-smoke,5,False,False,gluttony,flash-fire,False,True,alto
+632,Durant,Bug,Steel,58,109,112,48,48,109,484,0.3,33.0,swarm|hustle|truant,truant,5,False,False,swarm,hustle,True,True,alto
+633,Deino,Dark,Dragon,52,65,50,45,50,38,300,0.8,17.3,hustle,,5,False,False,hustle,,True,False,bajo
+634,Zweilous,Dark,Dragon,72,85,70,65,70,58,420,1.4,50.0,hustle,,5,False,False,hustle,,True,False,medio
+635,Hydreigon,Dark,Dragon,92,105,90,125,90,98,600,1.8,160.0,levitate,,5,False,False,levitate,,True,False,muy alto
+636,Larvesta,Bug,Fire,55,85,55,50,55,60,360,1.1,28.8,flame-body|swarm,swarm,5,False,False,flame-body,,True,True,medio
+637,Volcarona,Bug,Fire,85,60,65,135,105,100,550,1.6,46.0,flame-body|swarm,swarm,5,False,False,flame-body,,True,True,alto
+638,Cobalion,Steel,Fighting,91,90,129,90,72,108,580,2.1,250.0,justified,,5,True,False,justified,,True,False,alto
+639,Terrakion,Rock,Fighting,91,129,90,72,90,108,580,1.9,260.0,justified,,5,True,False,justified,,True,False,alto
+640,Virizion,Grass,Fighting,91,90,72,90,129,108,580,2.0,200.0,justified,,5,True,False,justified,,True,False,alto
+641,Tornadus-Incarnate,Flying,Sin segundo tipo,79,115,70,125,80,111,580,1.5,63.0,prankster|defiant,defiant,5,True,False,prankster,,False,True,alto
+642,Thundurus-Incarnate,Electric,Flying,79,115,70,125,80,111,580,1.5,61.0,prankster|defiant,defiant,5,True,False,prankster,,True,True,alto
+643,Reshiram,Dragon,Fire,100,120,100,150,120,90,680,3.2,330.0,turboblaze,,5,True,False,turboblaze,,True,False,muy alto
+644,Zekrom,Dragon,Electric,100,150,120,120,100,90,680,2.9,345.0,teravolt,,5,True,False,teravolt,,True,False,muy alto
+645,Landorus-Incarnate,Ground,Flying,89,125,90,115,80,101,600,1.5,68.0,sand-force|sheer-force,sheer-force,5,True,False,sand-force,,True,True,muy alto
+646,Kyurem,Dragon,Ice,125,130,90,130,90,95,660,3.0,325.0,pressure,,5,True,False,pressure,,True,False,muy alto
+647,Keldeo-Ordinary,Water,Fighting,91,72,90,129,90,108,580,1.4,48.5,justified,,5,False,False,justified,,True,False,alto
+648,Meloetta-Aria,Normal,Psychic,100,77,77,128,128,90,600,0.6,6.5,serene-grace,,5,False,False,serene-grace,,True,False,muy alto
+649,Genesect,Bug,Steel,71,120,95,120,95,99,600,1.5,82.5,download,,5,False,False,download,,True,False,muy alto
+650,Chespin,Grass,Sin segundo tipo,56,61,65,48,45,38,313,0.4,9.0,overgrow|bulletproof,bulletproof,6,False,False,overgrow,,False,True,bajo
+651,Quilladin,Grass,Sin segundo tipo,61,78,95,56,58,57,405,0.7,29.0,overgrow|bulletproof,bulletproof,6,False,False,overgrow,,False,True,medio
+652,Chesnaught,Grass,Fighting,88,107,122,74,75,64,530,1.6,90.0,overgrow|bulletproof,bulletproof,6,False,False,overgrow,,True,True,alto
+653,Fennekin,Fire,Sin segundo tipo,40,45,40,62,60,60,307,0.4,9.4,blaze|magician,magician,6,False,False,blaze,,False,True,bajo
+654,Braixen,Fire,Sin segundo tipo,59,59,58,90,70,73,409,1.0,14.5,blaze|magician,magician,6,False,False,blaze,,False,True,medio
+655,Delphox,Fire,Psychic,75,69,72,114,100,104,534,1.5,39.0,blaze|magician,magician,6,False,False,blaze,,True,True,alto
+656,Froakie,Water,Sin segundo tipo,41,56,40,62,44,71,314,0.3,7.0,torrent|protean,protean,6,False,False,torrent,,False,True,bajo
+657,Frogadier,Water,Sin segundo tipo,54,63,52,83,56,97,405,0.6,10.9,torrent|protean,protean,6,False,False,torrent,,False,True,medio
+658,Greninja,Water,Dark,72,95,67,103,71,122,530,1.5,40.0,torrent|protean,protean,6,False,False,torrent,,True,True,alto
+659,Bunnelby,Normal,Sin segundo tipo,38,36,38,32,36,57,237,0.4,5.0,pickup|cheek-pouch|huge-power,huge-power,6,False,False,pickup,cheek-pouch,False,True,bajo
+660,Diggersby,Normal,Ground,85,56,77,50,77,78,423,1.0,42.4,pickup|cheek-pouch|huge-power,huge-power,6,False,False,pickup,cheek-pouch,True,True,medio
+661,Fletchling,Normal,Flying,45,50,43,40,38,62,278,0.3,1.7,big-pecks|gale-wings,gale-wings,6,False,False,big-pecks,,True,True,bajo
+662,Fletchinder,Fire,Flying,62,73,55,56,52,84,382,0.7,16.0,flame-body|gale-wings,gale-wings,6,False,False,flame-body,,True,True,medio
+663,Talonflame,Fire,Flying,78,81,71,74,69,126,499,1.2,24.5,flame-body|gale-wings,gale-wings,6,False,False,flame-body,,True,True,alto
+664,Scatterbug,Bug,Sin segundo tipo,38,35,40,27,25,35,200,0.3,2.5,shield-dust|compound-eyes|friend-guard,friend-guard,6,False,False,shield-dust,compound-eyes,False,True,bajo
+665,Spewpa,Bug,Sin segundo tipo,45,22,60,27,30,29,213,0.3,8.4,shed-skin|friend-guard,friend-guard,6,False,False,shed-skin,,False,True,bajo
+666,Vivillon,Bug,Flying,80,52,50,90,50,89,411,1.2,17.0,shield-dust|compound-eyes|friend-guard,friend-guard,6,False,False,shield-dust,compound-eyes,True,True,medio
+667,Litleo,Fire,Normal,62,50,58,73,54,72,369,0.6,13.5,rivalry|unnerve|moxie,moxie,6,False,False,rivalry,unnerve,True,True,medio
+668,Pyroar-Male,Fire,Normal,86,68,72,109,66,106,507,1.5,81.5,rivalry|unnerve|moxie,moxie,6,False,False,rivalry,unnerve,True,True,alto
+669,Flabebe,Fairy,Sin segundo tipo,44,38,39,61,79,42,303,0.1,0.1,flower-veil|symbiosis,symbiosis,6,False,False,flower-veil,,False,True,bajo
+670,Floette,Fairy,Sin segundo tipo,54,45,47,75,98,52,371,0.2,0.9,flower-veil|symbiosis,symbiosis,6,False,False,flower-veil,,False,True,medio
+671,Florges,Fairy,Sin segundo tipo,78,65,68,112,154,75,552,1.1,10.0,flower-veil|symbiosis,symbiosis,6,False,False,flower-veil,,False,True,alto
+672,Skiddo,Grass,Sin segundo tipo,66,65,48,62,57,52,350,0.9,31.0,sap-sipper|grass-pelt,grass-pelt,6,False,False,sap-sipper,,False,True,medio
+673,Gogoat,Grass,Sin segundo tipo,123,100,62,97,81,68,531,1.7,91.0,sap-sipper|grass-pelt,grass-pelt,6,False,False,sap-sipper,,False,True,alto
+674,Pancham,Fighting,Sin segundo tipo,67,82,62,46,48,43,348,0.6,8.0,iron-fist|mold-breaker|scrappy,scrappy,6,False,False,iron-fist,mold-breaker,False,True,medio
+675,Pangoro,Fighting,Dark,95,124,78,69,71,58,495,2.1,136.0,iron-fist|mold-breaker|scrappy,scrappy,6,False,False,iron-fist,mold-breaker,True,True,alto
+676,Furfrou,Normal,Sin segundo tipo,75,80,60,65,90,102,472,1.2,28.0,fur-coat,,6,False,False,fur-coat,,False,False,alto
+677,Espurr,Psychic,Sin segundo tipo,62,48,54,63,60,68,355,0.3,3.5,keen-eye|infiltrator|own-tempo,own-tempo,6,False,False,keen-eye,infiltrator,False,True,medio
+678,Meowstic-Male,Psychic,Sin segundo tipo,74,48,76,83,81,104,466,0.6,8.5,keen-eye|infiltrator|prankster,prankster,6,False,False,keen-eye,infiltrator,False,True,alto
+679,Honedge,Steel,Ghost,45,80,100,35,37,28,325,0.8,2.0,no-guard,,6,False,False,no-guard,,True,False,bajo
+680,Doublade,Steel,Ghost,59,110,150,45,49,35,448,0.8,4.5,no-guard,,6,False,False,no-guard,,True,False,medio
+681,Aegislash-Shield,Steel,Ghost,60,50,140,50,140,60,500,1.7,53.0,stance-change,,6,False,False,stance-change,,True,False,alto
+682,Spritzee,Fairy,Sin segundo tipo,78,52,60,63,65,23,341,0.2,0.5,healer|aroma-veil,aroma-veil,6,False,False,healer,,False,True,medio
+683,Aromatisse,Fairy,Sin segundo tipo,101,72,72,99,89,29,462,0.8,15.5,healer|aroma-veil,aroma-veil,6,False,False,healer,,False,True,alto
+684,Swirlix,Fairy,Sin segundo tipo,62,48,66,59,57,49,341,0.4,3.5,sweet-veil|unburden,unburden,6,False,False,sweet-veil,,False,True,medio
+685,Slurpuff,Fairy,Sin segundo tipo,82,80,86,85,75,72,480,0.8,5.0,sweet-veil|unburden,unburden,6,False,False,sweet-veil,,False,True,alto
+686,Inkay,Dark,Psychic,53,54,53,37,46,45,288,0.4,3.5,contrary|suction-cups|infiltrator,infiltrator,6,False,False,contrary,suction-cups,True,True,bajo
+687,Malamar,Dark,Psychic,86,92,88,68,75,73,482,1.5,47.0,contrary|suction-cups|infiltrator,infiltrator,6,False,False,contrary,suction-cups,True,True,alto
+688,Binacle,Rock,Water,42,52,67,39,56,50,306,0.5,31.0,tough-claws|sniper|pickpocket,pickpocket,6,False,False,tough-claws,sniper,True,True,bajo
+689,Barbaracle,Rock,Water,72,105,115,54,86,68,500,1.3,96.0,tough-claws|sniper|pickpocket,pickpocket,6,False,False,tough-claws,sniper,True,True,alto
+690,Skrelp,Poison,Water,50,60,60,60,60,30,320,0.5,7.3,poison-point|poison-touch|adaptability,adaptability,6,False,False,poison-point,poison-touch,True,True,bajo
+691,Dragalge,Poison,Dragon,65,75,90,97,123,44,494,1.8,81.5,poison-point|poison-touch|adaptability,adaptability,6,False,False,poison-point,poison-touch,True,True,alto
+692,Clauncher,Water,Sin segundo tipo,50,53,62,58,63,44,330,0.5,8.3,mega-launcher,,6,False,False,mega-launcher,,False,False,bajo
+693,Clawitzer,Water,Sin segundo tipo,71,73,88,120,89,59,500,1.3,35.3,mega-launcher,,6,False,False,mega-launcher,,False,False,alto
+694,Helioptile,Electric,Normal,44,38,33,61,43,70,289,0.5,6.0,dry-skin|sand-veil|solar-power,solar-power,6,False,False,dry-skin,sand-veil,True,True,bajo
+695,Heliolisk,Electric,Normal,62,55,52,109,94,109,481,1.0,21.0,dry-skin|sand-veil|solar-power,solar-power,6,False,False,dry-skin,sand-veil,True,True,alto
+696,Tyrunt,Rock,Dragon,58,89,77,45,45,48,362,0.8,26.0,strong-jaw|sturdy,sturdy,6,False,False,strong-jaw,,True,True,medio
+697,Tyrantrum,Rock,Dragon,82,121,119,69,59,71,521,2.5,270.0,strong-jaw|rock-head,rock-head,6,False,False,strong-jaw,,True,True,alto
+698,Amaura,Rock,Ice,77,59,50,67,63,46,362,1.3,25.2,refrigerate|snow-warning,snow-warning,6,False,False,refrigerate,,True,True,medio
+699,Aurorus,Rock,Ice,123,77,72,99,92,58,521,2.7,225.0,refrigerate|snow-warning,snow-warning,6,False,False,refrigerate,,True,True,alto
+700,Sylveon,Fairy,Sin segundo tipo,95,65,65,110,130,60,525,1.0,23.5,cute-charm|pixilate,pixilate,6,False,False,cute-charm,,False,True,alto
+701,Hawlucha,Fighting,Flying,78,92,75,74,63,118,500,0.8,21.5,limber|unburden|mold-breaker,mold-breaker,6,False,False,limber,unburden,True,True,alto
+702,Dedenne,Electric,Fairy,67,58,57,81,67,101,431,0.2,2.2,cheek-pouch|pickup|plus,plus,6,False,False,cheek-pouch,pickup,True,True,medio
+703,Carbink,Rock,Fairy,50,50,150,50,150,50,500,0.3,5.7,clear-body|sturdy,sturdy,6,False,False,clear-body,,True,True,alto
+704,Goomy,Dragon,Sin segundo tipo,45,50,35,55,75,40,300,0.3,2.8,sap-sipper|hydration|gooey,gooey,6,False,False,sap-sipper,hydration,False,True,bajo
+705,Sliggoo,Dragon,Sin segundo tipo,68,75,53,83,113,60,452,0.8,17.5,sap-sipper|hydration|gooey,gooey,6,False,False,sap-sipper,hydration,False,True,alto
+706,Goodra,Dragon,Sin segundo tipo,90,100,70,110,150,80,600,2.0,150.5,sap-sipper|hydration|gooey,gooey,6,False,False,sap-sipper,hydration,False,True,muy alto
+707,Klefki,Steel,Fairy,57,80,91,80,87,75,470,0.2,3.0,prankster|magician,magician,6,False,False,prankster,,True,True,alto
+708,Phantump,Ghost,Grass,43,70,48,50,60,38,309,0.4,7.0,natural-cure|frisk|harvest,harvest,6,False,False,natural-cure,frisk,True,True,bajo
+709,Trevenant,Ghost,Grass,85,110,76,65,82,56,474,1.5,71.0,natural-cure|frisk|harvest,harvest,6,False,False,natural-cure,frisk,True,True,alto
+710,Pumpkaboo-Average,Ghost,Grass,49,66,70,44,55,51,335,0.4,5.0,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,medio
+711,Gourgeist-Average,Ghost,Grass,65,90,122,58,75,84,494,0.9,12.5,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,alto
+712,Bergmite,Ice,Sin segundo tipo,55,69,85,32,35,28,304,1.0,99.5,own-tempo|ice-body|sturdy,sturdy,6,False,False,own-tempo,ice-body,False,True,bajo
+713,Avalugg,Ice,Sin segundo tipo,95,117,184,44,46,28,514,2.0,505.0,own-tempo|ice-body|sturdy,sturdy,6,False,False,own-tempo,ice-body,False,True,alto
+714,Noibat,Flying,Dragon,40,30,35,45,40,55,245,0.5,8.0,frisk|infiltrator|telepathy,telepathy,6,False,False,frisk,infiltrator,True,True,bajo
+715,Noivern,Flying,Dragon,85,70,80,97,80,123,535,1.5,85.0,frisk|infiltrator|telepathy,telepathy,6,False,False,frisk,infiltrator,True,True,alto
+716,Xerneas,Fairy,Sin segundo tipo,126,131,95,131,98,99,680,3.0,215.0,fairy-aura,,6,True,False,fairy-aura,,False,False,muy alto
+717,Yveltal,Dark,Flying,126,131,95,131,98,99,680,5.8,203.0,dark-aura,,6,True,False,dark-aura,,True,False,muy alto
+718,Zygarde-50,Dragon,Ground,108,100,121,81,95,95,600,5.0,305.0,aura-break,,6,True,False,aura-break,,True,False,muy alto
+719,Diancie,Rock,Fairy,50,100,150,100,150,50,600,0.7,8.8,clear-body,,6,False,False,clear-body,,True,False,muy alto
+720,Hoopa,Psychic,Ghost,80,110,60,150,130,70,600,0.5,9.0,magician,,6,False,False,magician,,True,False,muy alto
+721,Volcanion,Fire,Water,80,110,120,130,90,70,600,1.7,195.0,water-absorb,,6,False,False,water-absorb,,True,False,muy alto
+722,Rowlet,Grass,Flying,68,55,55,50,50,42,320,0.3,1.5,overgrow|long-reach,long-reach,7,False,False,overgrow,,True,True,bajo
+723,Dartrix,Grass,Flying,78,75,75,70,70,52,420,0.7,16.0,overgrow|long-reach,long-reach,7,False,False,overgrow,,True,True,medio
+724,Decidueye,Grass,Ghost,78,107,75,100,100,70,530,1.6,36.6,overgrow|long-reach,long-reach,7,False,False,overgrow,,True,True,alto
+725,Litten,Fire,Sin segundo tipo,45,65,40,60,40,70,320,0.4,4.3,blaze|intimidate,intimidate,7,False,False,blaze,,False,True,bajo
+726,Torracat,Fire,Sin segundo tipo,65,85,50,80,50,90,420,0.7,25.0,blaze|intimidate,intimidate,7,False,False,blaze,,False,True,medio
+727,Incineroar,Fire,Dark,95,115,90,80,90,60,530,1.8,83.0,blaze|intimidate,intimidate,7,False,False,blaze,,True,True,alto
+728,Popplio,Water,Sin segundo tipo,50,54,54,66,56,40,320,0.4,7.5,torrent|liquid-voice,liquid-voice,7,False,False,torrent,,False,True,bajo
+729,Brionne,Water,Sin segundo tipo,60,69,69,91,81,50,420,0.6,17.5,torrent|liquid-voice,liquid-voice,7,False,False,torrent,,False,True,medio
+730,Primarina,Water,Fairy,80,74,74,126,116,60,530,1.8,44.0,torrent|liquid-voice,liquid-voice,7,False,False,torrent,,True,True,alto
+731,Pikipek,Normal,Flying,35,75,30,30,30,65,265,0.3,1.2,keen-eye|skill-link|pickup,pickup,7,False,False,keen-eye,skill-link,True,True,bajo
+732,Trumbeak,Normal,Flying,55,85,50,40,50,75,355,0.6,14.8,keen-eye|skill-link|pickup,pickup,7,False,False,keen-eye,skill-link,True,True,medio
+733,Toucannon,Normal,Flying,80,120,75,75,75,60,485,1.1,26.0,keen-eye|skill-link|sheer-force,sheer-force,7,False,False,keen-eye,skill-link,True,True,alto
+734,Yungoos,Normal,Sin segundo tipo,48,70,30,30,30,45,253,0.4,6.0,stakeout|strong-jaw|adaptability,adaptability,7,False,False,stakeout,strong-jaw,False,True,bajo
+735,Gumshoos,Normal,Sin segundo tipo,88,110,60,55,60,45,418,0.7,14.2,stakeout|strong-jaw|adaptability,adaptability,7,False,False,stakeout,strong-jaw,False,True,medio
+736,Grubbin,Bug,Sin segundo tipo,47,62,45,55,45,46,300,0.4,4.4,swarm,,7,False,False,swarm,,False,False,bajo
+737,Charjabug,Bug,Electric,57,82,95,55,75,36,400,0.5,10.5,battery,,7,False,False,battery,,True,False,medio
+738,Vikavolt,Bug,Electric,77,70,90,145,75,43,500,1.5,45.0,levitate,,7,False,False,levitate,,True,False,alto
+739,Crabrawler,Fighting,Sin segundo tipo,47,82,57,42,47,63,338,0.6,7.0,hyper-cutter|iron-fist|anger-point,anger-point,7,False,False,hyper-cutter,iron-fist,False,True,medio
+740,Crabominable,Fighting,Ice,97,132,77,62,67,43,478,1.7,180.0,hyper-cutter|iron-fist|anger-point,anger-point,7,False,False,hyper-cutter,iron-fist,True,True,alto
+741,Oricorio-Baile,Fire,Flying,75,70,70,98,70,93,476,0.6,3.4,dancer,,7,False,False,dancer,,True,False,alto
+742,Cutiefly,Bug,Fairy,40,45,40,55,40,84,304,0.1,0.2,honey-gather|shield-dust|sweet-veil,sweet-veil,7,False,False,honey-gather,shield-dust,True,True,bajo
+743,Ribombee,Bug,Fairy,60,55,60,95,70,124,464,0.2,0.5,honey-gather|shield-dust|sweet-veil,sweet-veil,7,False,False,honey-gather,shield-dust,True,True,alto
+744,Rockruff,Rock,Sin segundo tipo,45,65,40,30,40,60,280,0.5,9.2,keen-eye|vital-spirit|steadfast,steadfast,7,False,False,keen-eye,vital-spirit,False,True,bajo
+745,Lycanroc-Midday,Rock,Sin segundo tipo,75,115,65,55,65,112,487,0.8,25.0,keen-eye|sand-rush|steadfast,steadfast,7,False,False,keen-eye,sand-rush,False,True,alto
+746,Wishiwashi-Solo,Water,Sin segundo tipo,45,20,20,25,25,40,175,0.2,0.3,schooling,,7,False,False,schooling,,False,False,bajo
+747,Mareanie,Poison,Water,50,53,62,43,52,45,305,0.4,8.0,merciless|limber|regenerator,regenerator,7,False,False,merciless,limber,True,True,bajo
+748,Toxapex,Poison,Water,50,63,152,53,142,35,495,0.7,14.5,merciless|limber|regenerator,regenerator,7,False,False,merciless,limber,True,True,alto
+749,Mudbray,Ground,Sin segundo tipo,70,100,70,45,55,45,385,1.0,110.0,own-tempo|stamina|inner-focus,inner-focus,7,False,False,own-tempo,stamina,False,True,medio
+750,Mudsdale,Ground,Sin segundo tipo,100,125,100,55,85,35,500,2.5,920.0,own-tempo|stamina|inner-focus,inner-focus,7,False,False,own-tempo,stamina,False,True,alto
+751,Dewpider,Water,Bug,38,40,52,40,72,27,269,0.3,4.0,water-bubble|water-absorb,water-absorb,7,False,False,water-bubble,,True,True,bajo
+752,Araquanid,Water,Bug,68,70,92,50,132,42,454,1.8,82.0,water-bubble|water-absorb,water-absorb,7,False,False,water-bubble,,True,True,alto
+753,Fomantis,Grass,Sin segundo tipo,40,55,35,50,35,35,250,0.3,1.5,leaf-guard|contrary,contrary,7,False,False,leaf-guard,,False,True,bajo
+754,Lurantis,Grass,Sin segundo tipo,70,105,90,80,90,45,480,0.9,18.5,leaf-guard|contrary,contrary,7,False,False,leaf-guard,,False,True,alto
+755,Morelull,Grass,Fairy,40,35,55,65,75,15,285,0.2,1.5,illuminate|effect-spore|rain-dish,rain-dish,7,False,False,illuminate,effect-spore,True,True,bajo
+756,Shiinotic,Grass,Fairy,60,45,80,90,100,30,405,1.0,11.5,illuminate|effect-spore|rain-dish,rain-dish,7,False,False,illuminate,effect-spore,True,True,medio
+757,Salandit,Poison,Fire,48,44,40,71,40,77,320,0.6,4.8,corrosion|oblivious,oblivious,7,False,False,corrosion,,True,True,bajo
+758,Salazzle,Poison,Fire,68,64,60,111,60,117,480,1.2,22.2,corrosion|oblivious,oblivious,7,False,False,corrosion,,True,True,alto
+759,Stufful,Normal,Fighting,70,75,50,45,50,50,340,0.5,6.8,fluffy|klutz|cute-charm,cute-charm,7,False,False,fluffy,klutz,True,True,medio
+760,Bewear,Normal,Fighting,120,125,80,55,60,60,500,2.1,135.0,fluffy|klutz|unnerve,unnerve,7,False,False,fluffy,klutz,True,True,alto
+761,Bounsweet,Grass,Sin segundo tipo,42,30,38,30,38,32,210,0.3,3.2,leaf-guard|oblivious|sweet-veil,sweet-veil,7,False,False,leaf-guard,oblivious,False,True,bajo
+762,Steenee,Grass,Sin segundo tipo,52,40,48,40,48,62,290,0.7,8.2,leaf-guard|oblivious|sweet-veil,sweet-veil,7,False,False,leaf-guard,oblivious,False,True,bajo
+763,Tsareena,Grass,Sin segundo tipo,72,120,98,50,98,72,510,1.2,21.4,leaf-guard|queenly-majesty|sweet-veil,sweet-veil,7,False,False,leaf-guard,queenly-majesty,False,True,alto
+764,Comfey,Fairy,Sin segundo tipo,51,52,90,82,110,100,485,0.1,0.3,flower-veil|triage|natural-cure,natural-cure,7,False,False,flower-veil,triage,False,True,alto
+765,Oranguru,Normal,Psychic,90,60,80,90,110,60,490,1.5,76.0,inner-focus|telepathy|symbiosis,symbiosis,7,False,False,inner-focus,telepathy,True,True,alto
+766,Passimian,Fighting,Sin segundo tipo,100,120,90,40,60,80,490,2.0,82.8,receiver|defiant,defiant,7,False,False,receiver,,False,True,alto
+767,Wimpod,Bug,Water,25,35,40,20,30,80,230,0.5,12.0,wimp-out,,7,False,False,wimp-out,,True,False,bajo
+768,Golisopod,Bug,Water,75,125,140,60,90,40,530,2.0,108.0,emergency-exit,,7,False,False,emergency-exit,,True,False,alto
+769,Sandygast,Ghost,Ground,55,55,80,70,45,15,320,0.5,70.0,water-compaction|sand-veil,sand-veil,7,False,False,water-compaction,,True,True,bajo
+770,Palossand,Ghost,Ground,85,75,110,100,75,35,480,1.3,250.0,water-compaction|sand-veil,sand-veil,7,False,False,water-compaction,,True,True,alto
+771,Pyukumuku,Water,Sin segundo tipo,55,60,130,30,130,5,410,0.3,1.2,innards-out|unaware,unaware,7,False,False,innards-out,,False,True,medio
+772,Type-Null,Normal,Sin segundo tipo,95,95,95,95,95,59,534,1.9,120.5,battle-armor,,7,True,False,battle-armor,,False,False,alto
+773,Silvally,Normal,Sin segundo tipo,95,95,95,95,95,95,570,2.3,100.5,rks-system,,7,True,False,rks-system,,False,False,alto
+774,Minior-Red-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+775,Komala,Normal,Sin segundo tipo,65,115,65,75,95,65,480,0.4,19.9,comatose,,7,False,False,comatose,,False,False,alto
+776,Turtonator,Fire,Dragon,60,78,135,91,85,36,485,2.0,212.0,shell-armor,,7,False,False,shell-armor,,True,False,alto
+777,Togedemaru,Electric,Steel,65,98,63,40,73,96,435,0.3,3.3,iron-barbs|lightning-rod|sturdy,sturdy,7,False,False,iron-barbs,lightning-rod,True,True,medio
+778,Mimikyu-Disguised,Ghost,Fairy,55,90,80,50,105,96,476,0.2,0.7,disguise,,7,False,False,disguise,,True,False,alto
+779,Bruxish,Water,Psychic,68,105,70,70,70,92,475,0.9,19.0,dazzling|strong-jaw|wonder-skin,wonder-skin,7,False,False,dazzling,strong-jaw,True,True,alto
+780,Drampa,Normal,Dragon,78,60,85,135,91,36,485,3.0,185.0,berserk|sap-sipper|cloud-nine,cloud-nine,7,False,False,berserk,sap-sipper,True,True,alto
+781,Dhelmise,Ghost,Grass,70,131,100,86,90,40,517,3.9,210.0,steelworker,,7,False,False,steelworker,,True,False,alto
+782,Jangmo-O,Dragon,Sin segundo tipo,45,55,65,45,45,45,300,0.6,29.7,bulletproof|soundproof|overcoat,overcoat,7,False,False,bulletproof,soundproof,False,True,bajo
+783,Hakamo-O,Dragon,Fighting,55,75,90,65,70,65,420,1.2,47.0,bulletproof|soundproof|overcoat,overcoat,7,False,False,bulletproof,soundproof,True,True,medio
+784,Kommo-O,Dragon,Fighting,75,110,125,100,105,85,600,1.6,78.2,bulletproof|soundproof|overcoat,overcoat,7,False,False,bulletproof,soundproof,True,True,muy alto
+785,Tapu-Koko,Electric,Fairy,70,115,85,95,75,130,570,1.8,20.5,electric-surge|telepathy,telepathy,7,True,False,electric-surge,,True,True,alto
+786,Tapu-Lele,Psychic,Fairy,70,85,75,130,115,95,570,1.2,18.6,psychic-surge|telepathy,telepathy,7,True,False,psychic-surge,,True,True,alto
+787,Tapu-Bulu,Grass,Fairy,70,130,115,85,95,75,570,1.9,45.5,grassy-surge|telepathy,telepathy,7,True,False,grassy-surge,,True,True,alto
+788,Tapu-Fini,Water,Fairy,70,75,115,95,130,85,570,1.3,21.2,misty-surge|telepathy,telepathy,7,True,False,misty-surge,,True,True,alto
+789,Cosmog,Psychic,Sin segundo tipo,43,29,31,29,31,37,200,0.2,0.1,unaware,,7,True,False,unaware,,False,False,bajo
+790,Cosmoem,Psychic,Sin segundo tipo,43,29,131,29,131,37,400,0.1,999.9,sturdy,,7,True,False,sturdy,,False,False,medio
+791,Solgaleo,Psychic,Steel,137,137,107,113,89,97,680,3.4,230.0,full-metal-body,,7,True,False,full-metal-body,,True,False,muy alto
+792,Lunala,Psychic,Ghost,137,113,89,137,107,97,680,4.0,120.0,shadow-shield,,7,True,False,shadow-shield,,True,False,muy alto
+793,Nihilego,Rock,Poison,109,53,47,127,131,103,570,1.2,55.5,beast-boost,,7,False,False,beast-boost,,True,False,alto
+794,Buzzwole,Bug,Fighting,107,139,139,53,53,79,570,2.4,333.6,beast-boost,,7,False,False,beast-boost,,True,False,alto
+795,Pheromosa,Bug,Fighting,71,137,37,137,37,151,570,1.8,25.0,beast-boost,,7,False,False,beast-boost,,True,False,alto
+796,Xurkitree,Electric,Sin segundo tipo,83,89,71,173,71,83,570,3.8,100.0,beast-boost,,7,False,False,beast-boost,,False,False,alto
+797,Celesteela,Steel,Flying,97,101,103,107,101,61,570,9.2,999.9,beast-boost,,7,False,False,beast-boost,,True,False,alto
+798,Kartana,Grass,Steel,59,181,131,59,31,109,570,0.3,0.1,beast-boost,,7,False,False,beast-boost,,True,False,alto
+799,Guzzlord,Dark,Dragon,223,101,53,97,53,43,570,5.5,888.0,beast-boost,,7,False,False,beast-boost,,True,False,alto
+800,Necrozma,Psychic,Sin segundo tipo,97,107,101,127,89,79,600,2.4,230.0,prism-armor,,7,True,False,prism-armor,,False,False,muy alto
+801,Magearna,Steel,Fairy,80,95,115,130,115,65,600,1.0,80.5,soul-heart,,7,False,False,soul-heart,,True,False,muy alto
+802,Marshadow,Fighting,Ghost,90,125,80,90,90,125,600,0.7,22.2,technician,,7,False,False,technician,,True,False,muy alto
+803,Poipole,Poison,Sin segundo tipo,67,73,67,73,67,73,420,0.6,1.8,beast-boost,,7,False,False,beast-boost,,False,False,medio
+804,Naganadel,Poison,Dragon,73,73,73,127,73,121,540,3.6,150.0,beast-boost,,7,False,False,beast-boost,,True,False,alto
+805,Stakataka,Rock,Steel,61,131,211,53,101,13,570,5.5,820.0,beast-boost,,7,False,False,beast-boost,,True,False,alto
+806,Blacephalon,Fire,Ghost,53,127,53,151,79,107,570,1.8,13.0,beast-boost,,7,False,False,beast-boost,,True,False,alto
+807,Zeraora,Electric,Sin segundo tipo,88,112,75,102,80,143,600,1.5,44.5,volt-absorb,,7,False,False,volt-absorb,,False,False,muy alto
+808,Meltan,Steel,Sin segundo tipo,46,65,65,55,35,34,300,0.2,8.0,magnet-pull,,7,False,False,magnet-pull,,False,False,bajo
+809,Melmetal,Steel,Sin segundo tipo,135,143,143,80,65,34,600,2.5,800.0,iron-fist,,7,False,False,iron-fist,,False,False,muy alto
+810,Grookey,Grass,Sin segundo tipo,50,65,50,40,40,65,310,0.3,5.0,overgrow|grassy-surge,grassy-surge,8,False,False,overgrow,,False,True,bajo
+811,Thwackey,Grass,Sin segundo tipo,70,85,70,55,60,80,420,0.7,14.0,overgrow|grassy-surge,grassy-surge,8,False,False,overgrow,,False,True,medio
+812,Rillaboom,Grass,Sin segundo tipo,100,125,90,60,70,85,530,2.1,90.0,overgrow|grassy-surge,grassy-surge,8,False,False,overgrow,,False,True,alto
+813,Scorbunny,Fire,Sin segundo tipo,50,71,40,40,40,69,310,0.3,4.5,blaze|libero,libero,8,False,False,blaze,,False,True,bajo
+814,Raboot,Fire,Sin segundo tipo,65,86,60,55,60,94,420,0.6,9.0,blaze|libero,libero,8,False,False,blaze,,False,True,medio
+815,Cinderace,Fire,Sin segundo tipo,80,116,75,65,75,119,530,1.4,33.0,blaze|libero,libero,8,False,False,blaze,,False,True,alto
+816,Sobble,Water,Sin segundo tipo,50,40,40,70,40,70,310,0.3,4.0,torrent|sniper,sniper,8,False,False,torrent,,False,True,bajo
+817,Drizzile,Water,Sin segundo tipo,65,60,55,95,55,90,420,0.7,11.5,torrent|sniper,sniper,8,False,False,torrent,,False,True,medio
+818,Inteleon,Water,Sin segundo tipo,70,85,65,125,65,120,530,1.9,45.2,torrent|sniper,sniper,8,False,False,torrent,,False,True,alto
+819,Skwovet,Normal,Sin segundo tipo,70,55,55,35,35,25,275,0.3,2.5,cheek-pouch|gluttony,gluttony,8,False,False,cheek-pouch,,False,True,bajo
+820,Greedent,Normal,Sin segundo tipo,120,95,95,55,75,20,460,0.6,6.0,cheek-pouch|gluttony,gluttony,8,False,False,cheek-pouch,,False,True,alto
+821,Rookidee,Flying,Sin segundo tipo,38,47,35,33,35,57,245,0.2,1.8,keen-eye|unnerve|big-pecks,big-pecks,8,False,False,keen-eye,unnerve,False,True,bajo
+822,Corvisquire,Flying,Sin segundo tipo,68,67,55,43,55,77,365,0.8,16.0,keen-eye|unnerve|big-pecks,big-pecks,8,False,False,keen-eye,unnerve,False,True,medio
+823,Corviknight,Flying,Steel,98,87,105,53,85,67,495,2.2,75.0,pressure|unnerve|mirror-armor,mirror-armor,8,False,False,pressure,unnerve,True,True,alto
+824,Blipbug,Bug,Sin segundo tipo,25,20,20,25,45,45,180,0.4,8.0,swarm|compound-eyes|telepathy,telepathy,8,False,False,swarm,compound-eyes,False,True,bajo
+825,Dottler,Bug,Psychic,50,35,80,50,90,30,335,0.4,19.5,swarm|compound-eyes|telepathy,telepathy,8,False,False,swarm,compound-eyes,True,True,medio
+826,Orbeetle,Bug,Psychic,60,45,110,80,120,90,505,0.4,40.8,swarm|frisk|telepathy,telepathy,8,False,False,swarm,frisk,True,True,alto
+827,Nickit,Dark,Sin segundo tipo,40,28,28,47,52,50,245,0.6,8.9,run-away|unburden|stakeout,stakeout,8,False,False,run-away,unburden,False,True,bajo
+828,Thievul,Dark,Sin segundo tipo,70,58,58,87,92,90,455,1.2,19.9,run-away|unburden|stakeout,stakeout,8,False,False,run-away,unburden,False,True,alto
+829,Gossifleur,Grass,Sin segundo tipo,40,40,60,40,60,10,250,0.4,2.2,cotton-down|regenerator|effect-spore,effect-spore,8,False,False,cotton-down,regenerator,False,True,bajo
+830,Eldegoss,Grass,Sin segundo tipo,60,50,90,80,120,60,460,0.5,2.5,cotton-down|regenerator|effect-spore,effect-spore,8,False,False,cotton-down,regenerator,False,True,alto
+831,Wooloo,Normal,Sin segundo tipo,42,40,55,40,45,48,270,0.6,6.0,fluffy|run-away|bulletproof,bulletproof,8,False,False,fluffy,run-away,False,True,bajo
+832,Dubwool,Normal,Sin segundo tipo,72,80,100,60,90,88,490,1.3,43.0,fluffy|steadfast|bulletproof,bulletproof,8,False,False,fluffy,steadfast,False,True,alto
+833,Chewtle,Water,Sin segundo tipo,50,64,50,38,38,44,284,0.3,8.5,strong-jaw|shell-armor|swift-swim,swift-swim,8,False,False,strong-jaw,shell-armor,False,True,bajo
+834,Drednaw,Water,Rock,90,115,90,48,68,74,485,1.0,115.5,strong-jaw|shell-armor|swift-swim,swift-swim,8,False,False,strong-jaw,shell-armor,True,True,alto
+835,Yamper,Electric,Sin segundo tipo,59,45,50,40,50,26,270,0.3,13.5,ball-fetch|rattled,rattled,8,False,False,ball-fetch,,False,True,bajo
+836,Boltund,Electric,Sin segundo tipo,69,90,60,90,60,121,490,1.0,34.0,strong-jaw|competitive,competitive,8,False,False,strong-jaw,,False,True,alto
+837,Rolycoly,Rock,Sin segundo tipo,30,40,50,40,50,30,240,0.3,12.0,steam-engine|heatproof|flash-fire,flash-fire,8,False,False,steam-engine,heatproof,False,True,bajo
+838,Carkol,Rock,Fire,80,60,90,60,70,50,410,1.1,78.0,steam-engine|flame-body|flash-fire,flash-fire,8,False,False,steam-engine,flame-body,True,True,medio
+839,Coalossal,Rock,Fire,110,80,120,80,90,30,510,2.8,310.5,steam-engine|flame-body|flash-fire,flash-fire,8,False,False,steam-engine,flame-body,True,True,alto
+840,Applin,Grass,Dragon,40,40,80,40,40,20,260,0.2,0.5,ripen|gluttony|bulletproof,bulletproof,8,False,False,ripen,gluttony,True,True,bajo
+841,Flapple,Grass,Dragon,70,110,80,95,60,70,485,0.3,1.0,ripen|gluttony|hustle,hustle,8,False,False,ripen,gluttony,True,True,alto
+842,Appletun,Grass,Dragon,110,85,80,100,80,30,485,0.4,13.0,ripen|gluttony|thick-fat,thick-fat,8,False,False,ripen,gluttony,True,True,alto
+843,Silicobra,Ground,Sin segundo tipo,52,57,75,35,50,46,315,2.2,7.6,sand-spit|shed-skin|sand-veil,sand-veil,8,False,False,sand-spit,shed-skin,False,True,bajo
+844,Sandaconda,Ground,Sin segundo tipo,72,107,125,65,70,71,510,3.8,65.5,sand-spit|shed-skin|sand-veil,sand-veil,8,False,False,sand-spit,shed-skin,False,True,alto
+845,Cramorant,Flying,Water,70,85,55,85,95,85,475,0.8,18.0,gulp-missile,,8,False,False,gulp-missile,,True,False,alto
+846,Arrokuda,Water,Sin segundo tipo,41,63,40,40,30,66,280,0.5,1.0,swift-swim|propeller-tail,propeller-tail,8,False,False,swift-swim,,False,True,bajo
+847,Barraskewda,Water,Sin segundo tipo,61,123,60,60,50,136,490,1.3,30.0,swift-swim|propeller-tail,propeller-tail,8,False,False,swift-swim,,False,True,alto
+848,Toxel,Electric,Poison,40,38,35,54,35,40,242,0.4,11.0,rattled|static|klutz,klutz,8,False,True,rattled,static,True,True,bajo
+849,Toxtricity-Amped,Electric,Poison,75,98,70,114,70,75,502,1.6,40.0,punk-rock|plus|technician,technician,8,False,False,punk-rock,plus,True,True,alto
+850,Sizzlipede,Fire,Bug,50,65,45,50,50,45,305,0.7,1.0,flash-fire|white-smoke|flame-body,flame-body,8,False,False,flash-fire,white-smoke,True,True,bajo
+851,Centiskorch,Fire,Bug,100,115,65,90,90,65,525,3.0,120.0,flash-fire|white-smoke|flame-body,flame-body,8,False,False,flash-fire,white-smoke,True,True,alto
+852,Clobbopus,Fighting,Sin segundo tipo,50,68,60,50,50,32,310,0.6,4.0,limber|technician,technician,8,False,False,limber,,False,True,bajo
+853,Grapploct,Fighting,Sin segundo tipo,80,118,90,70,80,42,480,1.6,39.0,limber|technician,technician,8,False,False,limber,,False,True,alto
+854,Sinistea,Ghost,Sin segundo tipo,40,45,45,74,54,50,308,0.1,0.2,weak-armor|cursed-body,cursed-body,8,False,False,weak-armor,,False,True,bajo
+855,Polteageist,Ghost,Sin segundo tipo,60,65,65,134,114,70,508,0.2,0.4,weak-armor|cursed-body,cursed-body,8,False,False,weak-armor,,False,True,alto
+856,Hatenna,Psychic,Sin segundo tipo,42,30,45,56,53,39,265,0.4,3.4,healer|anticipation|magic-bounce,magic-bounce,8,False,False,healer,anticipation,False,True,bajo
+857,Hattrem,Psychic,Sin segundo tipo,57,40,65,86,73,49,370,0.6,4.8,healer|anticipation|magic-bounce,magic-bounce,8,False,False,healer,anticipation,False,True,medio
+858,Hatterene,Psychic,Fairy,57,90,95,136,103,29,510,2.1,5.1,healer|anticipation|magic-bounce,magic-bounce,8,False,False,healer,anticipation,True,True,alto
+859,Impidimp,Dark,Fairy,45,45,30,55,40,50,265,0.4,5.5,prankster|frisk|pickpocket,pickpocket,8,False,False,prankster,frisk,True,True,bajo
+860,Morgrem,Dark,Fairy,65,60,45,75,55,70,370,0.8,12.5,prankster|frisk|pickpocket,pickpocket,8,False,False,prankster,frisk,True,True,medio
+861,Grimmsnarl,Dark,Fairy,95,120,65,95,75,60,510,1.5,61.0,prankster|frisk|pickpocket,pickpocket,8,False,False,prankster,frisk,True,True,alto
+862,Obstagoon,Dark,Normal,93,90,101,60,81,95,520,1.6,46.0,reckless|guts|defiant,defiant,8,False,False,reckless,guts,True,True,alto
+863,Perrserker,Steel,Sin segundo tipo,70,110,100,50,60,50,440,0.8,28.0,battle-armor|tough-claws|steely-spirit,steely-spirit,8,False,False,battle-armor,tough-claws,False,True,medio
+864,Cursola,Ghost,Sin segundo tipo,60,95,50,145,130,30,510,1.0,0.4,weak-armor|perish-body,perish-body,8,False,False,weak-armor,,False,True,alto
+865,Sirfetchd,Fighting,Sin segundo tipo,62,135,95,68,82,65,507,0.8,117.0,steadfast|scrappy,scrappy,8,False,False,steadfast,,False,True,alto
+866,Mr-Rime,Ice,Psychic,80,85,75,110,100,70,520,1.5,58.2,tangled-feet|screen-cleaner|ice-body,ice-body,8,False,False,tangled-feet,screen-cleaner,True,True,alto
+867,Runerigus,Ground,Ghost,58,95,145,50,105,30,483,1.6,66.6,wandering-spirit,,8,False,False,wandering-spirit,,True,False,alto
+868,Milcery,Fairy,Sin segundo tipo,45,40,40,50,61,34,270,0.2,0.3,sweet-veil|aroma-veil,aroma-veil,8,False,False,sweet-veil,,False,True,bajo
+869,Alcremie,Fairy,Sin segundo tipo,65,60,75,110,121,64,495,0.3,0.5,sweet-veil|aroma-veil,aroma-veil,8,False,False,sweet-veil,,False,True,alto
+870,Falinks,Fighting,Sin segundo tipo,65,100,100,70,60,75,470,3.0,62.0,battle-armor|defiant,defiant,8,False,False,battle-armor,,False,True,alto
+871,Pincurchin,Electric,Sin segundo tipo,48,101,95,91,85,15,435,0.3,1.0,lightning-rod|electric-surge,electric-surge,8,False,False,lightning-rod,,False,True,medio
+872,Snom,Ice,Bug,30,25,35,45,30,20,185,0.3,3.8,shield-dust|ice-scales,ice-scales,8,False,False,shield-dust,,True,True,bajo
+873,Frosmoth,Ice,Bug,70,65,60,125,90,65,475,1.3,42.0,shield-dust|ice-scales,ice-scales,8,False,False,shield-dust,,True,True,alto
+874,Stonjourner,Rock,Sin segundo tipo,100,125,135,20,20,70,470,2.5,520.0,power-spot,,8,False,False,power-spot,,False,False,alto
+875,Eiscue-Ice,Ice,Sin segundo tipo,75,80,110,65,90,50,470,1.4,89.0,ice-face,,8,False,False,ice-face,,False,False,alto
+876,Indeedee-Male,Psychic,Normal,60,65,55,105,95,95,475,0.9,28.0,inner-focus|synchronize|psychic-surge,psychic-surge,8,False,False,inner-focus,synchronize,True,True,alto
+877,Morpeko-Full-Belly,Electric,Dark,58,95,58,70,58,97,436,0.3,3.0,hunger-switch,,8,False,False,hunger-switch,,True,False,medio
+878,Cufant,Steel,Sin segundo tipo,72,80,49,40,49,40,330,1.2,100.0,sheer-force|heavy-metal,heavy-metal,8,False,False,sheer-force,,False,True,bajo
+879,Copperajah,Steel,Sin segundo tipo,122,130,69,80,69,30,500,3.0,650.0,sheer-force|heavy-metal,heavy-metal,8,False,False,sheer-force,,False,True,alto
+880,Dracozolt,Electric,Dragon,90,100,90,80,70,75,505,1.8,190.0,volt-absorb|hustle|sand-rush,sand-rush,8,False,False,volt-absorb,hustle,True,True,alto
+881,Arctozolt,Electric,Ice,90,100,90,90,80,55,505,2.3,150.0,volt-absorb|static|slush-rush,slush-rush,8,False,False,volt-absorb,static,True,True,alto
+882,Dracovish,Water,Dragon,90,90,100,70,80,75,505,2.3,215.0,water-absorb|strong-jaw|sand-rush,sand-rush,8,False,False,water-absorb,strong-jaw,True,True,alto
+883,Arctovish,Water,Ice,90,90,100,80,90,55,505,2.0,175.0,water-absorb|ice-body|slush-rush,slush-rush,8,False,False,water-absorb,ice-body,True,True,alto
+884,Duraludon,Steel,Dragon,70,95,115,120,50,85,535,1.8,40.0,light-metal|heavy-metal|stalwart,stalwart,8,False,False,light-metal,heavy-metal,True,True,alto
+885,Dreepy,Dragon,Ghost,28,60,30,40,30,82,270,0.5,2.0,clear-body|infiltrator|cursed-body,cursed-body,8,False,False,clear-body,infiltrator,True,True,bajo
+886,Drakloak,Dragon,Ghost,68,80,50,60,50,102,410,1.4,11.0,clear-body|infiltrator|cursed-body,cursed-body,8,False,False,clear-body,infiltrator,True,True,medio
+887,Dragapult,Dragon,Ghost,88,120,75,100,75,142,600,3.0,50.0,clear-body|infiltrator|cursed-body,cursed-body,8,False,False,clear-body,infiltrator,True,True,muy alto
+888,Zacian,Fairy,Sin segundo tipo,92,120,115,80,115,138,660,2.8,110.0,intrepid-sword,,8,True,False,intrepid-sword,,False,False,muy alto
+889,Zamazenta,Fighting,Sin segundo tipo,92,120,115,80,115,138,660,2.9,210.0,dauntless-shield,,8,True,False,dauntless-shield,,False,False,muy alto
+890,Eternatus,Poison,Dragon,140,85,95,145,95,130,690,20.0,950.0,pressure,,8,True,False,pressure,,True,False,muy alto
+891,Kubfu,Fighting,Sin segundo tipo,60,90,60,53,50,72,385,0.6,12.0,inner-focus,,8,True,False,inner-focus,,False,False,medio
+892,Urshifu-Single-Strike,Fighting,Dark,100,130,100,63,60,97,550,1.9,105.0,unseen-fist,,8,True,False,unseen-fist,,True,False,alto
+893,Zarude,Dark,Grass,105,120,105,70,95,105,600,1.8,70.0,leaf-guard,,8,False,False,leaf-guard,,True,False,muy alto
+894,Regieleki,Electric,Sin segundo tipo,80,100,50,100,50,200,580,1.2,145.0,transistor,,8,True,False,transistor,,False,False,alto
+895,Regidrago,Dragon,Sin segundo tipo,200,100,50,100,50,80,580,2.1,200.0,dragons-maw,,8,True,False,dragons-maw,,False,False,alto
+896,Glastrier,Ice,Sin segundo tipo,100,145,130,65,110,30,580,2.2,800.0,chilling-neigh,,8,True,False,chilling-neigh,,False,False,alto
+897,Spectrier,Ghost,Sin segundo tipo,100,65,60,145,80,130,580,2.0,44.5,grim-neigh,,8,True,False,grim-neigh,,False,False,alto
+898,Calyrex,Psychic,Grass,100,80,80,80,80,80,500,1.1,7.7,unnerve,,8,True,False,unnerve,,True,False,alto
+899,Wyrdeer,Normal,Psychic,103,105,72,105,75,65,525,1.8,95.1,intimidate|frisk|sap-sipper,sap-sipper,8,False,False,intimidate,frisk,True,True,alto
+900,Kleavor,Bug,Rock,70,135,95,45,70,85,500,1.8,89.0,swarm|sheer-force|sharpness,sharpness,8,False,False,swarm,sheer-force,True,True,alto
+901,Ursaluna,Ground,Normal,130,140,105,45,80,50,550,2.4,290.0,guts|bulletproof|unnerve,unnerve,8,False,False,guts,bulletproof,True,True,alto
+902,Basculegion-Male,Water,Ghost,120,112,65,80,75,78,530,3.0,110.0,swift-swim|adaptability|mold-breaker,mold-breaker,8,False,False,swift-swim,adaptability,True,True,alto
+903,Sneasler,Fighting,Poison,80,130,60,40,80,120,510,1.3,43.0,pressure|unburden|poison-touch,poison-touch,8,False,False,pressure,unburden,True,True,alto
+904,Overqwil,Dark,Poison,85,115,95,65,65,85,510,2.5,60.5,poison-point|swift-swim|intimidate,intimidate,8,False,False,poison-point,swift-swim,True,True,alto
+905,Enamorus-Incarnate,Fairy,Flying,74,115,70,135,80,106,580,1.6,48.0,cute-charm|contrary,contrary,8,True,False,cute-charm,,True,True,alto
+906,Sprigatito,Grass,Sin segundo tipo,40,61,54,45,45,65,310,0.4,4.1,overgrow|protean,protean,9,False,False,overgrow,,False,True,bajo
+907,Floragato,Grass,Sin segundo tipo,61,80,63,60,63,83,410,0.9,12.2,overgrow|protean,protean,9,False,False,overgrow,,False,True,medio
+908,Meowscarada,Grass,Dark,76,110,70,81,70,123,530,1.5,31.2,overgrow|protean,protean,9,False,False,overgrow,,True,True,alto
+909,Fuecoco,Fire,Sin segundo tipo,67,45,59,63,40,36,310,0.4,9.8,blaze|unaware,unaware,9,False,False,blaze,,False,True,bajo
+910,Crocalor,Fire,Sin segundo tipo,81,55,78,90,58,49,411,1.0,30.7,blaze|unaware,unaware,9,False,False,blaze,,False,True,medio
+911,Skeledirge,Fire,Ghost,104,75,100,110,75,66,530,1.6,326.5,blaze|unaware,unaware,9,False,False,blaze,,True,True,alto
+912,Quaxly,Water,Sin segundo tipo,55,65,45,50,45,50,310,0.5,6.1,torrent|moxie,moxie,9,False,False,torrent,,False,True,bajo
+913,Quaxwell,Water,Sin segundo tipo,70,85,65,65,60,65,410,1.2,21.5,torrent|moxie,moxie,9,False,False,torrent,,False,True,medio
+914,Quaquaval,Water,Fighting,85,120,80,85,75,85,530,1.8,61.9,torrent|moxie,moxie,9,False,False,torrent,,True,True,alto
+915,Lechonk,Normal,Sin segundo tipo,54,45,40,35,45,35,254,0.5,10.2,aroma-veil|gluttony|thick-fat,thick-fat,9,False,False,aroma-veil,gluttony,False,True,bajo
+916,Oinkologne-Male,Normal,Sin segundo tipo,110,100,75,59,80,65,489,1.0,120.0,lingering-aroma|gluttony|thick-fat,thick-fat,9,False,False,lingering-aroma,gluttony,False,True,alto
+917,Tarountula,Bug,Sin segundo tipo,35,41,45,29,40,20,210,0.3,4.0,insomnia|stakeout,stakeout,9,False,False,insomnia,,False,True,bajo
+918,Spidops,Bug,Sin segundo tipo,60,79,92,52,86,35,404,1.0,16.5,insomnia|stakeout,stakeout,9,False,False,insomnia,,False,True,medio
+919,Nymble,Bug,Sin segundo tipo,33,46,40,21,25,45,210,0.2,1.0,swarm|tinted-lens,tinted-lens,9,False,False,swarm,,False,True,bajo
+920,Lokix,Bug,Dark,71,102,78,52,55,92,450,1.0,17.5,swarm|tinted-lens,tinted-lens,9,False,False,swarm,,True,True,medio
+921,Pawmi,Electric,Sin segundo tipo,45,50,20,40,25,60,240,0.3,2.5,static|natural-cure|iron-fist,iron-fist,9,False,False,static,natural-cure,False,True,bajo
+922,Pawmo,Electric,Fighting,60,75,40,50,40,85,350,0.4,6.5,volt-absorb|natural-cure|iron-fist,iron-fist,9,False,False,volt-absorb,natural-cure,True,True,medio
+923,Pawmot,Electric,Fighting,70,115,70,70,60,105,490,0.9,41.0,volt-absorb|natural-cure|iron-fist,iron-fist,9,False,False,volt-absorb,natural-cure,True,True,alto
+924,Tandemaus,Normal,Sin segundo tipo,50,50,45,40,45,75,305,0.3,1.8,run-away|pickup|own-tempo,own-tempo,9,False,False,run-away,pickup,False,True,bajo
+925,Maushold-Family-Of-Four,Normal,Sin segundo tipo,74,75,70,65,75,111,470,0.3,2.3,friend-guard|cheek-pouch|technician,technician,9,False,False,friend-guard,cheek-pouch,False,True,alto
+926,Fidough,Fairy,Sin segundo tipo,37,55,70,30,55,65,312,0.3,10.9,own-tempo|klutz,klutz,9,False,False,own-tempo,,False,True,bajo
+927,Dachsbun,Fairy,Sin segundo tipo,57,80,115,50,80,95,477,0.5,14.9,well-baked-body|aroma-veil,aroma-veil,9,False,False,well-baked-body,,False,True,alto
+928,Smoliv,Grass,Normal,41,35,45,58,51,30,260,0.3,6.5,early-bird|harvest,harvest,9,False,False,early-bird,,True,True,bajo
+929,Dolliv,Grass,Normal,52,53,60,78,78,33,354,0.6,11.9,early-bird|harvest,harvest,9,False,False,early-bird,,True,True,medio
+930,Arboliva,Grass,Normal,78,69,90,125,109,39,510,1.4,48.2,seed-sower|harvest,harvest,9,False,False,seed-sower,,True,True,alto
+931,Squawkabilly-Green-Plumage,Normal,Flying,82,96,51,45,51,92,417,0.6,2.4,intimidate|hustle|guts,guts,9,False,False,intimidate,hustle,True,True,medio
+932,Nacli,Rock,Sin segundo tipo,55,55,75,35,35,25,280,0.4,16.0,purifying-salt|sturdy|clear-body,clear-body,9,False,False,purifying-salt,sturdy,False,True,bajo
+933,Naclstack,Rock,Sin segundo tipo,60,60,100,35,65,35,355,0.6,105.0,purifying-salt|sturdy|clear-body,clear-body,9,False,False,purifying-salt,sturdy,False,True,medio
+934,Garganacl,Rock,Sin segundo tipo,100,100,130,45,90,35,500,2.3,240.0,purifying-salt|sturdy|clear-body,clear-body,9,False,False,purifying-salt,sturdy,False,True,alto
+935,Charcadet,Fire,Sin segundo tipo,40,50,40,50,40,35,255,0.6,10.5,flash-fire|flame-body,flame-body,9,False,False,flash-fire,,False,True,bajo
+936,Armarouge,Fire,Psychic,85,60,100,125,80,75,525,1.5,85.0,flash-fire|weak-armor,weak-armor,9,False,False,flash-fire,,True,True,alto
+937,Ceruledge,Fire,Ghost,75,125,80,60,100,85,525,1.6,62.0,flash-fire|weak-armor,weak-armor,9,False,False,flash-fire,,True,True,alto
+938,Tadbulb,Electric,Sin segundo tipo,61,31,41,59,35,45,272,0.3,0.4,own-tempo|static|damp,damp,9,False,False,own-tempo,static,False,True,bajo
+939,Bellibolt,Electric,Sin segundo tipo,109,64,91,103,83,45,495,1.2,113.0,electromorphosis|static|damp,damp,9,False,False,electromorphosis,static,False,True,alto
+940,Wattrel,Electric,Flying,40,40,35,55,40,70,280,0.4,3.6,wind-power|volt-absorb|competitive,competitive,9,False,False,wind-power,volt-absorb,True,True,bajo
+941,Kilowattrel,Electric,Flying,70,70,60,105,60,125,490,1.4,38.6,wind-power|volt-absorb|competitive,competitive,9,False,False,wind-power,volt-absorb,True,True,alto
+942,Maschiff,Dark,Sin segundo tipo,60,78,60,40,51,51,340,0.5,16.0,intimidate|run-away|stakeout,stakeout,9,False,False,intimidate,run-away,False,True,medio
+943,Mabosstiff,Dark,Sin segundo tipo,80,120,90,60,70,85,505,1.1,61.0,intimidate|guard-dog|stakeout,stakeout,9,False,False,intimidate,guard-dog,False,True,alto
+944,Shroodle,Poison,Normal,40,65,35,40,35,75,290,0.2,0.7,unburden|pickpocket|prankster,prankster,9,False,False,unburden,pickpocket,True,True,bajo
+945,Grafaiai,Poison,Normal,63,95,65,80,72,110,485,0.7,27.2,unburden|poison-touch|prankster,prankster,9,False,False,unburden,poison-touch,True,True,alto
+946,Bramblin,Grass,Ghost,40,65,30,45,35,60,275,0.6,0.6,wind-rider|infiltrator,infiltrator,9,False,False,wind-rider,,True,True,bajo
+947,Brambleghast,Grass,Ghost,55,115,70,80,70,90,480,1.2,6.0,wind-rider|infiltrator,infiltrator,9,False,False,wind-rider,,True,True,alto
+948,Toedscool,Ground,Grass,40,40,35,50,100,70,335,0.9,33.0,mycelium-might,,9,False,False,mycelium-might,,True,False,medio
+949,Toedscruel,Ground,Grass,80,70,65,80,120,100,515,1.9,58.0,mycelium-might,,9,False,False,mycelium-might,,True,False,alto
+950,Klawf,Rock,Sin segundo tipo,70,100,115,35,55,75,450,1.3,79.0,anger-shell|shell-armor|regenerator,regenerator,9,False,False,anger-shell,shell-armor,False,True,medio
+951,Capsakid,Grass,Sin segundo tipo,50,62,40,62,40,50,304,0.3,3.0,chlorophyll|insomnia|klutz,klutz,9,False,False,chlorophyll,insomnia,False,True,bajo
+952,Scovillain,Grass,Fire,65,108,65,108,65,75,486,0.9,15.0,chlorophyll|insomnia|moody,moody,9,False,False,chlorophyll,insomnia,True,True,alto
+953,Rellor,Bug,Sin segundo tipo,41,50,60,31,58,30,270,0.2,1.0,compound-eyes|shed-skin,shed-skin,9,False,False,compound-eyes,,False,True,bajo
+954,Rabsca,Bug,Psychic,75,50,85,115,100,45,470,0.3,3.5,synchronize|telepathy,telepathy,9,False,False,synchronize,,True,True,alto
+955,Flittle,Psychic,Sin segundo tipo,30,35,30,55,30,75,255,0.2,1.5,anticipation|frisk|speed-boost,speed-boost,9,False,False,anticipation,frisk,False,True,bajo
+956,Espathra,Psychic,Sin segundo tipo,95,60,60,101,60,105,481,1.9,90.0,opportunist|frisk|speed-boost,speed-boost,9,False,False,opportunist,frisk,False,True,alto
+957,Tinkatink,Fairy,Steel,50,45,45,35,64,58,297,0.4,8.9,mold-breaker|own-tempo|pickpocket,pickpocket,9,False,False,mold-breaker,own-tempo,True,True,bajo
+958,Tinkatuff,Fairy,Steel,65,55,55,45,82,78,380,0.7,59.1,mold-breaker|own-tempo|pickpocket,pickpocket,9,False,False,mold-breaker,own-tempo,True,True,medio
+959,Tinkaton,Fairy,Steel,85,75,77,70,105,94,506,0.7,112.8,mold-breaker|own-tempo|pickpocket,pickpocket,9,False,False,mold-breaker,own-tempo,True,True,alto
+960,Wiglett,Water,Sin segundo tipo,10,55,25,35,25,95,245,1.2,1.8,gooey|rattled|sand-veil,sand-veil,9,False,False,gooey,rattled,False,True,bajo
+961,Wugtrio,Water,Sin segundo tipo,35,100,50,50,70,120,425,1.2,5.4,gooey|rattled|sand-veil,sand-veil,9,False,False,gooey,rattled,False,True,medio
+962,Bombirdier,Flying,Dark,70,103,85,60,85,82,485,1.5,42.9,big-pecks|keen-eye|rocky-payload,rocky-payload,9,False,False,big-pecks,keen-eye,True,True,alto
+963,Finizen,Water,Sin segundo tipo,70,45,40,45,40,75,315,1.3,60.2,water-veil,,9,False,False,water-veil,,False,False,bajo
+964,Palafin-Zero,Water,Sin segundo tipo,100,70,72,53,62,100,457,1.3,60.2,zero-to-hero,,9,False,False,zero-to-hero,,False,False,alto
+965,Varoom,Steel,Poison,45,70,63,30,45,47,300,1.0,35.0,overcoat|slow-start,slow-start,9,False,False,overcoat,,True,True,bajo
+966,Revavroom,Steel,Poison,80,119,90,54,67,90,500,1.8,120.0,overcoat|filter,filter,9,False,False,overcoat,,True,True,alto
+967,Cyclizar,Dragon,Normal,70,95,65,85,65,121,501,1.6,63.0,shed-skin|regenerator,regenerator,9,False,False,shed-skin,,True,True,alto
+968,Orthworm,Steel,Sin segundo tipo,70,85,145,60,55,65,480,2.5,310.0,earth-eater|sand-veil,sand-veil,9,False,False,earth-eater,,False,True,alto
+969,Glimmet,Rock,Poison,48,35,42,105,60,60,350,0.7,8.0,toxic-debris|corrosion,corrosion,9,False,False,toxic-debris,,True,True,medio
+970,Glimmora,Rock,Poison,83,55,90,130,81,86,525,1.5,45.0,toxic-debris|corrosion,corrosion,9,False,False,toxic-debris,,True,True,alto
+971,Greavard,Ghost,Sin segundo tipo,50,61,60,30,55,34,290,0.6,35.0,pickup|fluffy,fluffy,9,False,False,pickup,,False,True,bajo
+972,Houndstone,Ghost,Sin segundo tipo,72,101,100,50,97,68,488,2.0,15.0,sand-rush|fluffy,fluffy,9,False,False,sand-rush,,False,True,alto
+973,Flamigo,Flying,Fighting,82,115,74,75,64,90,500,1.6,37.0,scrappy|tangled-feet|costar,costar,9,False,False,scrappy,tangled-feet,True,True,alto
+974,Cetoddle,Ice,Sin segundo tipo,108,68,45,30,40,43,334,1.2,45.0,thick-fat|snow-cloak|sheer-force,sheer-force,9,False,False,thick-fat,snow-cloak,False,True,medio
+975,Cetitan,Ice,Sin segundo tipo,170,113,65,45,55,73,521,4.5,700.0,thick-fat|slush-rush|sheer-force,sheer-force,9,False,False,thick-fat,slush-rush,False,True,alto
+976,Veluza,Water,Psychic,90,102,73,78,65,70,478,2.5,90.0,mold-breaker|sharpness,sharpness,9,False,False,mold-breaker,,True,True,alto
+977,Dondozo,Water,Sin segundo tipo,150,100,115,65,65,35,530,12.0,220.0,unaware|oblivious|water-veil,water-veil,9,False,False,unaware,oblivious,False,True,alto
+978,Tatsugiri-Curly,Dragon,Water,68,50,60,120,95,82,475,0.3,8.0,commander|storm-drain,storm-drain,9,False,False,commander,,True,True,alto
+979,Annihilape,Fighting,Ghost,110,115,80,50,90,90,535,1.2,56.0,vital-spirit|inner-focus|defiant,defiant,9,False,False,vital-spirit,inner-focus,True,True,alto
+980,Clodsire,Poison,Ground,130,75,60,45,100,20,430,1.8,223.0,poison-point|water-absorb|unaware,unaware,9,False,False,poison-point,water-absorb,True,True,medio
+981,Farigiraf,Normal,Psychic,120,90,70,110,70,60,520,3.2,160.0,cud-chew|armor-tail|sap-sipper,sap-sipper,9,False,False,cud-chew,armor-tail,True,True,alto
+982,Dudunsparce-Two-Segment,Normal,Sin segundo tipo,125,100,80,85,75,55,520,3.6,39.2,serene-grace|run-away|rattled,rattled,9,False,False,serene-grace,run-away,False,True,alto
+983,Kingambit,Dark,Steel,100,135,120,60,85,50,550,2.0,120.0,defiant|supreme-overlord|pressure,pressure,9,False,False,defiant,supreme-overlord,True,True,alto
+984,Great-Tusk,Ground,Fighting,115,131,131,53,53,87,570,2.2,320.0,protosynthesis,,9,False,False,protosynthesis,,True,False,alto
+985,Scream-Tail,Fairy,Psychic,115,65,99,65,115,111,570,1.2,8.0,protosynthesis,,9,False,False,protosynthesis,,True,False,alto
+986,Brute-Bonnet,Grass,Dark,111,127,99,79,99,55,570,1.2,21.0,protosynthesis,,9,False,False,protosynthesis,,True,False,alto
+987,Flutter-Mane,Ghost,Fairy,55,55,55,135,135,135,570,1.4,4.0,protosynthesis,,9,False,False,protosynthesis,,True,False,alto
+988,Slither-Wing,Bug,Fighting,85,135,79,85,105,81,570,3.2,92.0,protosynthesis,,9,False,False,protosynthesis,,True,False,alto
+989,Sandy-Shocks,Electric,Ground,85,81,97,121,85,101,570,2.3,60.0,protosynthesis,,9,False,False,protosynthesis,,True,False,alto
+990,Iron-Treads,Ground,Steel,90,112,120,72,70,106,570,0.9,240.0,quark-drive,,9,False,False,quark-drive,,True,False,alto
+991,Iron-Bundle,Ice,Water,56,80,114,124,60,136,570,0.6,11.0,quark-drive,,9,False,False,quark-drive,,True,False,alto
+992,Iron-Hands,Fighting,Electric,154,140,108,50,68,50,570,1.8,380.7,quark-drive,,9,False,False,quark-drive,,True,False,alto
+993,Iron-Jugulis,Dark,Flying,94,80,86,122,80,108,570,1.3,111.0,quark-drive,,9,False,False,quark-drive,,True,False,alto
+994,Iron-Moth,Fire,Poison,80,70,60,140,110,110,570,1.2,36.0,quark-drive,,9,False,False,quark-drive,,True,False,alto
+995,Iron-Thorns,Rock,Electric,100,134,110,70,84,72,570,1.6,303.0,quark-drive,,9,False,False,quark-drive,,True,False,alto
+996,Frigibax,Dragon,Ice,65,75,45,35,45,55,320,0.5,17.0,thermal-exchange|ice-body,ice-body,9,False,False,thermal-exchange,,True,True,bajo
+997,Arctibax,Dragon,Ice,90,95,66,45,65,62,423,0.8,30.0,thermal-exchange|ice-body,ice-body,9,False,False,thermal-exchange,,True,True,medio
+998,Baxcalibur,Dragon,Ice,115,145,92,75,86,87,600,2.1,210.0,thermal-exchange|ice-body,ice-body,9,False,False,thermal-exchange,,True,True,muy alto
+999,Gimmighoul,Ghost,Sin segundo tipo,45,30,70,75,70,10,300,0.3,5.0,rattled,,9,False,False,rattled,,False,False,bajo
+1000,Gholdengo,Steel,Ghost,87,60,95,133,91,84,550,1.2,30.0,good-as-gold,,9,False,False,good-as-gold,,True,False,alto
+1001,Wo-Chien,Dark,Grass,85,85,100,95,135,70,570,1.5,74.2,tablets-of-ruin,,9,True,False,tablets-of-ruin,,True,False,alto
+1002,Chien-Pao,Dark,Ice,80,120,80,90,65,135,570,1.9,152.2,sword-of-ruin,,9,True,False,sword-of-ruin,,True,False,alto
+1003,Ting-Lu,Dark,Ground,155,110,125,55,80,45,570,2.7,699.7,vessel-of-ruin,,9,True,False,vessel-of-ruin,,True,False,alto
+1004,Chi-Yu,Dark,Fire,55,80,80,135,120,100,570,0.4,4.9,beads-of-ruin,,9,True,False,beads-of-ruin,,True,False,alto
+1005,Roaring-Moon,Dragon,Dark,105,139,71,55,101,119,590,2.0,380.0,protosynthesis,,9,False,False,protosynthesis,,True,False,muy alto
+1006,Iron-Valiant,Fairy,Fighting,74,130,90,120,60,116,590,1.4,35.0,quark-drive,,9,False,False,quark-drive,,True,False,muy alto
+1007,Koraidon,Fighting,Dragon,100,135,115,85,100,135,670,2.5,303.0,orichalcum-pulse,,9,True,False,orichalcum-pulse,,True,False,muy alto
+1008,Miraidon,Electric,Dragon,100,85,100,135,115,135,670,3.5,240.0,hadron-engine,,9,True,False,hadron-engine,,True,False,muy alto
+1009,Walking-Wake,Water,Dragon,99,83,91,125,83,109,590,3.5,280.0,protosynthesis,,9,False,False,protosynthesis,,True,False,muy alto
+1010,Iron-Leaves,Grass,Psychic,90,130,88,70,108,104,590,1.5,125.0,quark-drive,,9,False,False,quark-drive,,True,False,muy alto
+1011,Dipplin,Grass,Dragon,80,80,110,95,80,40,485,0.4,9.7,supersweet-syrup|gluttony|sticky-hold,sticky-hold,9,False,False,supersweet-syrup,gluttony,True,True,alto
+1012,Poltchageist,Grass,Ghost,40,45,45,74,54,50,308,0.1,1.1,hospitality|heatproof,heatproof,9,False,False,hospitality,,True,True,bajo
+1013,Sinistcha,Grass,Ghost,71,60,106,121,80,70,508,0.2,2.2,hospitality|heatproof,heatproof,9,False,False,hospitality,,True,True,alto
+1014,Okidogi,Poison,Fighting,88,128,115,58,86,80,555,1.8,92.2,toxic-chain|guard-dog,guard-dog,9,True,False,toxic-chain,,True,True,alto
+1015,Munkidori,Poison,Psychic,88,75,66,130,90,106,555,1.0,12.2,toxic-chain|frisk,frisk,9,True,False,toxic-chain,,True,True,alto
+1016,Fezandipiti,Poison,Fairy,88,91,82,70,125,99,555,1.4,30.1,toxic-chain|technician,technician,9,True,False,toxic-chain,,True,True,alto
+1017,Ogerpon,Grass,Sin segundo tipo,80,120,84,60,96,110,550,1.2,39.8,defiant,,9,True,False,defiant,,False,False,alto
+1018,Archaludon,Steel,Dragon,90,105,130,125,65,85,600,2.0,60.0,stamina|sturdy|stalwart,stalwart,9,False,False,stamina,sturdy,True,True,muy alto
+1019,Hydrapple,Grass,Dragon,106,80,110,120,80,44,540,1.8,93.0,supersweet-syrup|regenerator|sticky-hold,sticky-hold,9,False,False,supersweet-syrup,regenerator,True,True,alto
+1020,Gouging-Fire,Fire,Dragon,105,115,121,65,93,91,590,3.5,590.0,protosynthesis,,9,False,False,protosynthesis,,True,False,muy alto
+1021,Raging-Bolt,Electric,Dragon,125,73,91,137,89,75,590,5.2,480.0,protosynthesis,,9,False,False,protosynthesis,,True,False,muy alto
+1022,Iron-Boulder,Rock,Psychic,90,120,80,68,108,124,590,1.5,162.5,quark-drive,,9,False,False,quark-drive,,True,False,muy alto
+1023,Iron-Crown,Steel,Psychic,90,72,100,122,108,98,590,1.6,156.0,quark-drive,,9,False,False,quark-drive,,True,False,muy alto
+1024,Terapagos,Normal,Sin segundo tipo,90,65,85,65,85,60,450,0.2,6.5,tera-shift,,9,True,False,tera-shift,,False,False,medio
+1025,Pecharunt,Poison,Ghost,88,88,160,88,88,88,600,0.3,0.3,poison-puppeteer,,9,False,False,poison-puppeteer,,True,False,muy alto
+10001,Deoxys-Attack,Psychic,Sin segundo tipo,50,180,20,180,20,150,600,1.7,60.8,pressure,,3,False,False,pressure,,False,False,muy alto
+10002,Deoxys-Defense,Psychic,Sin segundo tipo,50,70,160,70,160,90,600,1.7,60.8,pressure,,3,False,False,pressure,,False,False,muy alto
+10003,Deoxys-Speed,Psychic,Sin segundo tipo,50,95,90,95,90,180,600,1.7,60.8,pressure,,3,False,False,pressure,,False,False,muy alto
+10004,Wormadam-Sandy,Bug,Ground,60,79,105,59,85,36,424,0.5,6.5,anticipation|overcoat,overcoat,4,False,False,anticipation,,True,True,medio
+10005,Wormadam-Trash,Bug,Steel,60,69,95,69,95,36,424,0.5,6.5,anticipation|overcoat,overcoat,4,False,False,anticipation,,True,True,medio
+10006,Shaymin-Sky,Grass,Flying,100,103,75,120,75,127,600,0.4,5.2,serene-grace,,4,False,False,serene-grace,,True,False,muy alto
+10007,Giratina-Origin,Ghost,Dragon,150,120,100,120,100,90,680,6.9,650.0,levitate,,4,True,False,levitate,,True,False,muy alto
+10008,Rotom-Heat,Electric,Fire,50,65,107,105,107,86,520,0.3,0.3,levitate,,4,False,False,levitate,,True,False,alto
+10009,Rotom-Wash,Electric,Water,50,65,107,105,107,86,520,0.3,0.3,levitate,,4,False,False,levitate,,True,False,alto
+10010,Rotom-Frost,Electric,Ice,50,65,107,105,107,86,520,0.3,0.3,levitate,,4,False,False,levitate,,True,False,alto
+10011,Rotom-Fan,Electric,Flying,50,65,107,105,107,86,520,0.3,0.3,levitate,,4,False,False,levitate,,True,False,alto
+10012,Rotom-Mow,Electric,Grass,50,65,107,105,107,86,520,0.3,0.3,levitate,,4,False,False,levitate,,True,False,alto
+10013,Castform-Sunny,Fire,Sin segundo tipo,70,70,70,70,70,70,420,0.3,0.8,forecast,,3,False,False,forecast,,False,False,medio
+10014,Castform-Rainy,Water,Sin segundo tipo,70,70,70,70,70,70,420,0.3,0.8,forecast,,3,False,False,forecast,,False,False,medio
+10015,Castform-Snowy,Ice,Sin segundo tipo,70,70,70,70,70,70,420,0.3,0.8,forecast,,3,False,False,forecast,,False,False,medio
+10016,Basculin-Blue-Striped,Water,Sin segundo tipo,70,92,65,80,55,98,460,1.0,18.0,rock-head|adaptability|mold-breaker,mold-breaker,5,False,False,rock-head,adaptability,False,True,alto
+10017,Darmanitan-Zen,Fire,Psychic,105,30,105,140,105,55,540,1.3,92.9,sheer-force|zen-mode,zen-mode,5,False,False,sheer-force,,True,True,alto
+10018,Meloetta-Pirouette,Normal,Fighting,100,128,90,77,77,128,600,0.6,6.5,serene-grace,,5,False,False,serene-grace,,True,False,muy alto
+10019,Tornadus-Therian,Flying,Sin segundo tipo,79,100,80,110,90,121,580,1.4,63.0,regenerator,,5,True,False,regenerator,,False,False,alto
+10020,Thundurus-Therian,Electric,Flying,79,105,70,145,80,101,580,3.0,61.0,volt-absorb,,5,True,False,volt-absorb,,True,False,alto
+10021,Landorus-Therian,Ground,Flying,89,145,90,105,80,91,600,1.3,68.0,intimidate,,5,True,False,intimidate,,True,False,muy alto
+10022,Kyurem-Black,Dragon,Ice,125,170,100,120,90,95,700,3.3,325.0,teravolt,,5,True,False,teravolt,,True,False,muy alto
+10023,Kyurem-White,Dragon,Ice,125,120,90,170,100,95,700,3.6,325.0,turboblaze,,5,True,False,turboblaze,,True,False,muy alto
+10024,Keldeo-Resolute,Water,Fighting,91,72,90,129,90,108,580,1.4,48.5,justified,,5,False,False,justified,,True,False,alto
+10025,Meowstic-Female,Psychic,Sin segundo tipo,74,48,76,83,81,104,466,0.6,8.5,keen-eye|infiltrator|competitive,competitive,6,False,False,keen-eye,infiltrator,False,True,alto
+10026,Aegislash-Blade,Steel,Ghost,60,140,50,140,50,60,500,1.7,53.0,stance-change,,6,False,False,stance-change,,True,False,alto
+10027,Pumpkaboo-Small,Ghost,Grass,44,66,70,44,55,56,335,0.3,3.5,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,medio
+10028,Pumpkaboo-Large,Ghost,Grass,54,66,70,44,55,46,335,0.5,7.5,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,medio
+10029,Pumpkaboo-Super,Ghost,Grass,59,66,70,44,55,41,335,0.8,15.0,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,medio
+10030,Gourgeist-Small,Ghost,Grass,55,85,122,58,75,99,494,0.7,9.5,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,alto
+10031,Gourgeist-Large,Ghost,Grass,75,95,122,58,75,69,494,1.1,14.0,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,alto
+10032,Gourgeist-Super,Ghost,Grass,85,100,122,58,75,54,494,1.7,39.0,pickup|frisk|insomnia,insomnia,6,False,False,pickup,frisk,True,True,alto
+10033,Venusaur-Mega,Grass,Poison,80,100,123,122,120,80,625,2.4,155.5,thick-fat,,1,False,False,thick-fat,,True,False,muy alto
+10034,Charizard-Mega-X,Fire,Dragon,78,130,111,130,85,100,634,1.7,110.5,tough-claws,,1,False,False,tough-claws,,True,False,muy alto
+10035,Charizard-Mega-Y,Fire,Flying,78,104,78,159,115,100,634,1.7,100.5,drought,,1,False,False,drought,,True,False,muy alto
+10036,Blastoise-Mega,Water,Sin segundo tipo,79,103,120,135,115,78,630,1.6,101.1,mega-launcher,,1,False,False,mega-launcher,,False,False,muy alto
+10037,Alakazam-Mega,Psychic,Sin segundo tipo,55,50,65,175,105,150,600,1.2,48.0,trace,,1,False,False,trace,,False,False,muy alto
+10038,Gengar-Mega,Ghost,Poison,60,65,80,170,95,130,600,1.4,40.5,shadow-tag,,1,False,False,shadow-tag,,True,False,muy alto
+10039,Kangaskhan-Mega,Normal,Sin segundo tipo,105,125,100,60,100,100,590,2.2,100.0,parental-bond,,1,False,False,parental-bond,,False,False,muy alto
+10040,Pinsir-Mega,Bug,Flying,65,155,120,65,90,105,600,1.7,59.0,aerilate,,1,False,False,aerilate,,True,False,muy alto
+10041,Gyarados-Mega,Water,Dark,95,155,109,70,130,81,640,6.5,305.0,mold-breaker,,1,False,False,mold-breaker,,True,False,muy alto
+10042,Aerodactyl-Mega,Rock,Flying,80,135,85,70,95,150,615,2.1,79.0,tough-claws,,1,False,False,tough-claws,,True,False,muy alto
+10043,Mewtwo-Mega-X,Psychic,Fighting,106,190,100,154,100,130,780,2.3,127.0,steadfast,,1,True,False,steadfast,,True,False,muy alto
+10044,Mewtwo-Mega-Y,Psychic,Sin segundo tipo,106,150,70,194,120,140,780,1.5,33.0,insomnia,,1,True,False,insomnia,,False,False,muy alto
+10045,Ampharos-Mega,Electric,Dragon,90,95,105,165,110,45,610,1.4,61.5,mold-breaker,,2,False,False,mold-breaker,,True,False,muy alto
+10046,Scizor-Mega,Bug,Steel,70,150,140,65,100,75,600,2.0,125.0,technician,,2,False,False,technician,,True,False,muy alto
+10047,Heracross-Mega,Bug,Fighting,80,185,115,40,105,75,600,1.7,62.5,skill-link,,2,False,False,skill-link,,True,False,muy alto
+10048,Houndoom-Mega,Dark,Fire,75,90,90,140,90,115,600,1.9,49.5,solar-power,,2,False,False,solar-power,,True,False,muy alto
+10049,Tyranitar-Mega,Rock,Dark,100,164,150,95,120,71,700,2.5,255.0,sand-stream,,2,False,False,sand-stream,,True,False,muy alto
+10050,Blaziken-Mega,Fire,Fighting,80,160,80,130,80,100,630,1.9,52.0,speed-boost,,3,False,False,speed-boost,,True,False,muy alto
+10051,Gardevoir-Mega,Psychic,Fairy,68,85,65,165,135,100,618,1.6,48.4,pixilate,,3,False,False,pixilate,,True,False,muy alto
+10052,Mawile-Mega,Steel,Fairy,50,105,125,55,95,50,480,1.0,23.5,huge-power,,3,False,False,huge-power,,True,False,alto
+10053,Aggron-Mega,Steel,Sin segundo tipo,70,140,230,60,80,50,630,2.2,395.0,filter,,3,False,False,filter,,False,False,muy alto
+10054,Medicham-Mega,Fighting,Psychic,60,100,85,80,85,100,510,1.3,31.5,pure-power,,3,False,False,pure-power,,True,False,alto
+10055,Manectric-Mega,Electric,Sin segundo tipo,70,75,80,135,80,135,575,1.8,44.0,intimidate,,3,False,False,intimidate,,False,False,alto
+10056,Banette-Mega,Ghost,Sin segundo tipo,64,165,75,93,83,75,555,1.2,13.0,prankster,,3,False,False,prankster,,False,False,alto
+10057,Absol-Mega,Dark,Sin segundo tipo,65,150,60,115,60,115,565,1.2,49.0,magic-bounce,,3,False,False,magic-bounce,,False,False,alto
+10058,Garchomp-Mega,Dragon,Ground,108,170,115,120,95,92,700,1.9,95.0,sand-force,,4,False,False,sand-force,,True,False,muy alto
+10059,Lucario-Mega,Fighting,Steel,70,145,88,140,70,112,625,1.3,57.5,adaptability,,4,False,False,adaptability,,True,False,muy alto
+10060,Abomasnow-Mega,Grass,Ice,90,132,105,132,105,30,594,2.7,185.0,snow-warning,,4,False,False,snow-warning,,True,False,muy alto
+10061,Floette-Eternal,Fairy,Sin segundo tipo,74,65,67,125,128,92,551,0.2,0.9,flower-veil|symbiosis,symbiosis,6,False,False,flower-veil,,False,True,alto
+10062,Latias-Mega,Dragon,Psychic,80,100,120,140,150,110,700,1.8,52.0,levitate,,3,True,False,levitate,,True,False,muy alto
+10063,Latios-Mega,Dragon,Psychic,80,130,100,160,120,110,700,2.3,70.0,levitate,,3,True,False,levitate,,True,False,muy alto
+10064,Swampert-Mega,Water,Ground,100,150,110,95,110,70,635,1.9,102.0,swift-swim,,3,False,False,swift-swim,,True,False,muy alto
+10065,Sceptile-Mega,Grass,Dragon,70,110,75,145,85,145,630,1.9,55.2,lightning-rod,,3,False,False,lightning-rod,,True,False,muy alto
+10066,Sableye-Mega,Dark,Ghost,50,85,125,85,115,20,480,0.5,161.0,magic-bounce,,3,False,False,magic-bounce,,True,False,alto
+10067,Altaria-Mega,Dragon,Fairy,75,110,110,110,105,80,590,1.5,20.6,pixilate,,3,False,False,pixilate,,True,False,muy alto
+10068,Gallade-Mega,Psychic,Fighting,68,165,95,65,115,110,618,1.6,56.4,inner-focus,,4,False,False,inner-focus,,True,False,muy alto
+10069,Audino-Mega,Normal,Fairy,103,60,126,80,126,50,545,1.5,32.0,healer,,5,False,False,healer,,True,False,alto
+10070,Sharpedo-Mega,Water,Dark,70,140,70,110,65,105,560,2.5,130.3,strong-jaw,,3,False,False,strong-jaw,,True,False,alto
+10071,Slowbro-Mega,Water,Psychic,95,75,180,130,80,30,590,2.0,120.0,shell-armor,,1,False,False,shell-armor,,True,False,muy alto
+10072,Steelix-Mega,Steel,Ground,75,125,230,55,95,30,610,10.5,740.0,sand-force,,2,False,False,sand-force,,True,False,muy alto
+10073,Pidgeot-Mega,Normal,Flying,83,80,80,135,80,121,579,2.2,50.5,no-guard,,1,False,False,no-guard,,True,False,alto
+10074,Glalie-Mega,Ice,Sin segundo tipo,80,120,80,120,80,100,580,2.1,350.2,refrigerate,,3,False,False,refrigerate,,False,False,alto
+10075,Diancie-Mega,Rock,Fairy,50,160,110,160,110,110,700,1.1,27.8,magic-bounce,,6,False,False,magic-bounce,,True,False,muy alto
+10076,Metagross-Mega,Steel,Psychic,80,145,150,105,110,110,700,2.5,942.9,tough-claws,,3,False,False,tough-claws,,True,False,muy alto
+10077,Kyogre-Primal,Water,Sin segundo tipo,100,150,90,180,160,90,770,9.8,430.0,primordial-sea,,3,True,False,primordial-sea,,False,False,muy alto
+10078,Groudon-Primal,Ground,Fire,100,180,160,150,90,90,770,5.0,999.7,desolate-land,,3,True,False,desolate-land,,True,False,muy alto
+10079,Rayquaza-Mega,Dragon,Flying,105,180,100,180,100,115,780,10.8,392.0,delta-stream,,3,True,False,delta-stream,,True,False,muy alto
+10080,Pikachu-Rock-Star,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10081,Pikachu-Belle,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10082,Pikachu-Pop-Star,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10083,Pikachu-Phd,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10084,Pikachu-Libre,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10085,Pikachu-Cosplay,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10086,Hoopa-Unbound,Psychic,Dark,80,160,60,170,130,80,680,6.5,490.0,magician,,6,False,False,magician,,True,False,muy alto
+10087,Camerupt-Mega,Fire,Ground,70,120,100,145,105,20,560,2.5,320.5,sheer-force,,3,False,False,sheer-force,,True,False,alto
+10088,Lopunny-Mega,Normal,Fighting,65,136,94,54,96,135,580,1.3,28.3,scrappy,,4,False,False,scrappy,,True,False,alto
+10089,Salamence-Mega,Dragon,Flying,95,145,130,120,90,120,700,1.8,112.6,aerilate,,3,False,False,aerilate,,True,False,muy alto
+10090,Beedrill-Mega,Bug,Poison,65,150,40,15,80,145,495,1.4,40.5,adaptability,,1,False,False,adaptability,,True,False,alto
+10091,Rattata-Alola,Dark,Normal,30,56,35,25,35,72,253,0.3,3.8,gluttony|hustle|thick-fat,thick-fat,1,False,False,gluttony,hustle,True,True,bajo
+10092,Raticate-Alola,Dark,Normal,75,71,70,40,80,77,413,0.7,25.5,gluttony|hustle|thick-fat,thick-fat,1,False,False,gluttony,hustle,True,True,medio
+10093,Raticate-Totem-Alola,Dark,Normal,75,71,70,40,80,77,413,1.4,105.0,gluttony|hustle|thick-fat,thick-fat,1,False,False,gluttony,hustle,True,True,medio
+10094,Pikachu-Original-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10095,Pikachu-Hoenn-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10096,Pikachu-Sinnoh-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10097,Pikachu-Unova-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10098,Pikachu-Kalos-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10099,Pikachu-Alola-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10100,Raichu-Alola,Electric,Psychic,60,85,50,95,85,110,485,0.7,21.0,surge-surfer,,1,False,False,surge-surfer,,True,False,alto
+10101,Sandshrew-Alola,Ice,Steel,50,75,90,10,35,40,300,0.7,40.0,snow-cloak|slush-rush,slush-rush,1,False,False,snow-cloak,,True,True,bajo
+10102,Sandslash-Alola,Ice,Steel,75,100,120,25,65,65,450,1.2,55.0,snow-cloak|slush-rush,slush-rush,1,False,False,snow-cloak,,True,True,medio
+10103,Vulpix-Alola,Ice,Sin segundo tipo,38,41,40,50,65,65,299,0.6,9.9,snow-cloak|snow-warning,snow-warning,1,False,False,snow-cloak,,False,True,bajo
+10104,Ninetales-Alola,Ice,Fairy,73,67,75,81,100,109,505,1.1,19.9,snow-cloak|snow-warning,snow-warning,1,False,False,snow-cloak,,True,True,alto
+10105,Diglett-Alola,Ground,Steel,10,55,30,35,45,90,265,0.2,1.0,sand-veil|tangling-hair|sand-force,sand-force,1,False,False,sand-veil,tangling-hair,True,True,bajo
+10106,Dugtrio-Alola,Ground,Steel,35,100,60,50,70,110,425,0.7,66.6,sand-veil|tangling-hair|sand-force,sand-force,1,False,False,sand-veil,tangling-hair,True,True,medio
+10107,Meowth-Alola,Dark,Sin segundo tipo,40,35,35,50,40,90,290,0.4,4.2,pickup|technician|rattled,rattled,1,False,False,pickup,technician,False,True,bajo
+10108,Persian-Alola,Dark,Sin segundo tipo,65,60,60,75,65,115,440,1.1,33.0,fur-coat|technician|rattled,rattled,1,False,False,fur-coat,technician,False,True,medio
+10109,Geodude-Alola,Rock,Electric,40,80,100,30,30,20,300,0.4,20.3,magnet-pull|sturdy|galvanize,galvanize,1,False,False,magnet-pull,sturdy,True,True,bajo
+10110,Graveler-Alola,Rock,Electric,55,95,115,45,45,35,390,1.0,110.0,magnet-pull|sturdy|galvanize,galvanize,1,False,False,magnet-pull,sturdy,True,True,medio
+10111,Golem-Alola,Rock,Electric,80,120,130,55,65,45,495,1.7,316.0,magnet-pull|sturdy|galvanize,galvanize,1,False,False,magnet-pull,sturdy,True,True,alto
+10112,Grimer-Alola,Poison,Dark,80,80,50,40,50,25,325,0.7,42.0,poison-touch|gluttony|power-of-alchemy,power-of-alchemy,1,False,False,poison-touch,gluttony,True,True,bajo
+10113,Muk-Alola,Poison,Dark,105,105,75,65,100,50,500,1.0,52.0,poison-touch|gluttony|power-of-alchemy,power-of-alchemy,1,False,False,poison-touch,gluttony,True,True,alto
+10114,Exeggutor-Alola,Grass,Dragon,95,105,85,125,75,45,530,10.9,415.6,frisk|harvest,harvest,1,False,False,frisk,,True,True,alto
+10115,Marowak-Alola,Fire,Ghost,60,80,110,50,80,45,425,1.0,34.0,cursed-body|lightning-rod|rock-head,rock-head,1,False,False,cursed-body,lightning-rod,True,True,medio
+10116,Greninja-Battle-Bond,Water,Dark,72,95,67,103,71,122,530,1.5,40.0,battle-bond,,6,False,False,battle-bond,,True,False,alto
+10117,Greninja-Ash,Water,Dark,72,145,67,153,71,132,640,1.5,40.0,battle-bond,,6,False,False,battle-bond,,True,False,muy alto
+10118,Zygarde-10-Power-Construct,Dragon,Ground,54,100,71,61,85,115,486,1.2,33.5,power-construct,,6,True,False,power-construct,,True,False,alto
+10119,Zygarde-50-Power-Construct,Dragon,Ground,108,100,121,81,95,95,600,5.0,305.0,power-construct,,6,True,False,power-construct,,True,False,muy alto
+10120,Zygarde-Complete,Dragon,Ground,216,100,121,91,95,85,708,4.5,610.0,power-construct,,6,True,False,power-construct,,True,False,muy alto
+10121,Gumshoos-Totem,Normal,Sin segundo tipo,88,110,60,55,60,45,418,1.4,60.0,stakeout|strong-jaw|adaptability,adaptability,7,False,False,stakeout,strong-jaw,False,True,medio
+10122,Vikavolt-Totem,Bug,Electric,77,70,90,145,75,43,500,2.6,147.5,levitate,,7,False,False,levitate,,True,False,alto
+10123,Oricorio-Pom-Pom,Electric,Flying,75,70,70,98,70,93,476,0.6,3.4,dancer,,7,False,False,dancer,,True,False,alto
+10124,Oricorio-Pau,Psychic,Flying,75,70,70,98,70,93,476,0.6,3.4,dancer,,7,False,False,dancer,,True,False,alto
+10125,Oricorio-Sensu,Ghost,Flying,75,70,70,98,70,93,476,0.6,3.4,dancer,,7,False,False,dancer,,True,False,alto
+10126,Lycanroc-Midnight,Rock,Sin segundo tipo,85,115,75,55,75,82,487,1.1,25.0,keen-eye|vital-spirit|no-guard,no-guard,7,False,False,keen-eye,vital-spirit,False,True,alto
+10127,Wishiwashi-School,Water,Sin segundo tipo,45,140,130,140,135,30,620,8.2,78.6,schooling,,7,False,False,schooling,,False,False,muy alto
+10128,Lurantis-Totem,Grass,Sin segundo tipo,70,105,90,80,90,45,480,1.5,58.0,leaf-guard|contrary,contrary,7,False,False,leaf-guard,,False,True,alto
+10129,Salazzle-Totem,Poison,Fire,68,64,60,111,60,117,480,2.1,81.0,corrosion|oblivious,oblivious,7,False,False,corrosion,,True,True,alto
+10130,Minior-Orange-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+10131,Minior-Yellow-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+10132,Minior-Green-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+10133,Minior-Blue-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+10134,Minior-Indigo-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+10135,Minior-Violet-Meteor,Rock,Flying,60,60,100,60,100,60,440,0.3,40.0,shields-down,,7,False,False,shields-down,,True,False,medio
+10136,Minior-Red,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10137,Minior-Orange,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10138,Minior-Yellow,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10139,Minior-Green,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10140,Minior-Blue,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10141,Minior-Indigo,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10142,Minior-Violet,Rock,Flying,60,100,60,100,60,120,500,0.3,0.3,shields-down,,7,False,False,shields-down,,True,False,alto
+10143,Mimikyu-Busted,Ghost,Fairy,55,90,80,50,105,96,476,0.2,0.7,disguise,,7,False,False,disguise,,True,False,alto
+10144,Mimikyu-Totem-Disguised,Ghost,Fairy,55,90,80,50,105,96,476,0.4,2.8,disguise,,7,False,False,disguise,,True,False,alto
+10145,Mimikyu-Totem-Busted,Ghost,Fairy,55,90,80,50,105,96,476,0.4,2.8,disguise,,7,False,False,disguise,,True,False,alto
+10146,Kommo-O-Totem,Dragon,Fighting,75,110,125,100,105,85,600,2.4,207.5,bulletproof|soundproof|overcoat,overcoat,7,False,False,bulletproof,soundproof,True,True,muy alto
+10147,Magearna-Original,Steel,Fairy,80,95,115,130,115,65,600,1.0,80.5,soul-heart,,7,False,False,soul-heart,,True,False,muy alto
+10148,Pikachu-Partner-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10149,Marowak-Totem,Fire,Ghost,60,80,110,50,80,45,425,1.7,98.0,cursed-body|lightning-rod|rock-head,rock-head,1,False,False,cursed-body,lightning-rod,True,True,medio
+10150,Ribombee-Totem,Bug,Fairy,60,55,60,95,70,124,464,0.4,2.0,honey-gather|shield-dust|sweet-veil,sweet-veil,7,False,False,honey-gather,shield-dust,True,True,alto
+10151,Rockruff-Own-Tempo,Rock,Sin segundo tipo,45,65,40,30,40,60,280,0.5,9.2,own-tempo,,7,False,False,own-tempo,,False,False,bajo
+10152,Lycanroc-Dusk,Rock,Sin segundo tipo,75,117,65,55,65,110,487,0.8,25.0,tough-claws,,7,False,False,tough-claws,,False,False,alto
+10153,Araquanid-Totem,Water,Bug,68,70,92,50,132,42,454,3.1,217.5,water-bubble|water-absorb,water-absorb,7,False,False,water-bubble,,True,True,alto
+10154,Togedemaru-Totem,Electric,Steel,65,98,63,40,73,96,435,0.6,13.0,iron-barbs|lightning-rod|sturdy,sturdy,7,False,False,iron-barbs,lightning-rod,True,True,medio
+10155,Necrozma-Dusk,Psychic,Steel,97,157,127,113,109,77,680,3.8,460.0,prism-armor,,7,True,False,prism-armor,,True,False,muy alto
+10156,Necrozma-Dawn,Psychic,Ghost,97,113,109,157,127,77,680,4.2,350.0,prism-armor,,7,True,False,prism-armor,,True,False,muy alto
+10157,Necrozma-Ultra,Psychic,Dragon,97,167,97,167,97,129,754,7.5,230.0,neuroforce,,7,True,False,neuroforce,,True,False,muy alto
+10158,Pikachu-Starter,Electric,Sin segundo tipo,45,80,50,75,60,120,430,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,medio
+10159,Eevee-Starter,Normal,Sin segundo tipo,65,75,70,65,85,75,435,0.3,6.5,run-away|adaptability|anticipation,anticipation,1,False,False,run-away,adaptability,False,True,medio
+10160,Pikachu-World-Cap,Electric,Sin segundo tipo,35,55,40,50,50,90,320,0.4,6.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10161,Meowth-Galar,Steel,Sin segundo tipo,50,65,55,40,40,40,290,0.4,7.5,pickup|tough-claws|unnerve,unnerve,1,False,False,pickup,tough-claws,False,True,bajo
+10162,Ponyta-Galar,Psychic,Sin segundo tipo,50,85,55,65,65,90,410,0.8,24.0,run-away|pastel-veil|anticipation,anticipation,1,False,False,run-away,pastel-veil,False,True,medio
+10163,Rapidash-Galar,Psychic,Fairy,65,100,70,80,80,105,500,1.7,80.0,run-away|pastel-veil|anticipation,anticipation,1,False,False,run-away,pastel-veil,True,True,alto
+10164,Slowpoke-Galar,Psychic,Sin segundo tipo,90,65,65,40,40,15,315,1.2,36.0,gluttony|own-tempo|regenerator,regenerator,1,False,False,gluttony,own-tempo,False,True,bajo
+10165,Slowbro-Galar,Poison,Psychic,95,100,95,100,70,30,490,1.6,70.5,quick-draw|own-tempo|regenerator,regenerator,1,False,False,quick-draw,own-tempo,True,True,alto
+10166,Farfetchd-Galar,Fighting,Sin segundo tipo,52,95,55,58,62,55,377,0.8,42.0,steadfast|scrappy,scrappy,1,False,False,steadfast,,False,True,medio
+10167,Weezing-Galar,Poison,Fairy,65,90,120,85,70,60,490,3.0,16.0,levitate|neutralizing-gas|misty-surge,misty-surge,1,False,False,levitate,neutralizing-gas,True,True,alto
+10168,Mr-Mime-Galar,Ice,Psychic,50,65,65,90,90,100,460,1.4,56.8,vital-spirit|screen-cleaner|ice-body,ice-body,1,False,False,vital-spirit,screen-cleaner,True,True,alto
+10169,Articuno-Galar,Psychic,Flying,90,85,85,125,100,95,580,1.7,50.9,competitive,,1,True,False,competitive,,True,False,alto
+10170,Zapdos-Galar,Fighting,Flying,90,125,90,85,90,100,580,1.6,58.2,defiant,,1,True,False,defiant,,True,False,alto
+10171,Moltres-Galar,Dark,Flying,90,85,90,100,125,90,580,2.0,66.0,berserk,,1,True,False,berserk,,True,False,alto
+10172,Slowking-Galar,Poison,Psychic,95,65,80,110,110,30,490,1.8,79.5,curious-medicine|own-tempo|regenerator,regenerator,2,False,False,curious-medicine,own-tempo,True,True,alto
+10173,Corsola-Galar,Ghost,Sin segundo tipo,60,55,100,65,100,30,410,0.6,0.5,weak-armor|cursed-body,cursed-body,2,False,False,weak-armor,,False,True,medio
+10174,Zigzagoon-Galar,Dark,Normal,38,30,41,30,41,60,240,0.4,17.5,pickup|gluttony|quick-feet,quick-feet,3,False,False,pickup,gluttony,True,True,bajo
+10175,Linoone-Galar,Dark,Normal,78,70,61,50,61,100,420,0.5,32.5,pickup|gluttony|quick-feet,quick-feet,3,False,False,pickup,gluttony,True,True,medio
+10176,Darumaka-Galar,Ice,Sin segundo tipo,70,90,45,15,45,50,315,0.7,40.0,hustle|inner-focus,inner-focus,5,False,False,hustle,,False,True,bajo
+10177,Darmanitan-Galar-Standard,Ice,Sin segundo tipo,105,140,55,30,55,95,480,1.7,120.0,gorilla-tactics|zen-mode,zen-mode,5,False,False,gorilla-tactics,,False,True,alto
+10178,Darmanitan-Galar-Zen,Ice,Fire,105,160,55,30,55,135,540,1.7,120.0,gorilla-tactics|zen-mode,zen-mode,5,False,False,gorilla-tactics,,True,True,alto
+10179,Yamask-Galar,Ground,Ghost,38,55,85,30,65,30,303,0.5,1.5,wandering-spirit,,5,False,False,wandering-spirit,,True,False,bajo
+10180,Stunfisk-Galar,Ground,Steel,109,81,99,66,84,32,471,0.7,20.5,mimicry,,5,False,False,mimicry,,True,False,alto
+10181,Zygarde-10,Dragon,Ground,54,100,71,61,85,115,486,1.2,33.5,aura-break,,6,True,False,aura-break,,True,False,alto
+10182,Cramorant-Gulping,Flying,Water,70,85,55,85,95,85,475,0.8,18.0,gulp-missile,,8,False,False,gulp-missile,,True,False,alto
+10183,Cramorant-Gorging,Flying,Water,70,85,55,85,95,85,475,0.8,18.0,gulp-missile,,8,False,False,gulp-missile,,True,False,alto
+10184,Toxtricity-Low-Key,Electric,Poison,75,98,70,114,70,75,502,1.6,40.0,punk-rock|minus|technician,technician,8,False,False,punk-rock,minus,True,True,alto
+10185,Eiscue-Noice,Ice,Sin segundo tipo,75,80,70,65,50,130,470,1.4,89.0,ice-face,,8,False,False,ice-face,,False,False,alto
+10186,Indeedee-Female,Psychic,Normal,70,55,65,95,105,85,475,0.9,28.0,own-tempo|synchronize|psychic-surge,psychic-surge,8,False,False,own-tempo,synchronize,True,True,alto
+10187,Morpeko-Hangry,Electric,Dark,58,95,58,70,58,97,436,0.3,3.0,hunger-switch,,8,False,False,hunger-switch,,True,False,medio
+10188,Zacian-Crowned,Fairy,Steel,92,150,115,80,115,148,700,2.8,355.0,intrepid-sword,,8,True,False,intrepid-sword,,True,False,muy alto
+10189,Zamazenta-Crowned,Fighting,Steel,92,120,140,80,140,128,700,2.9,785.0,dauntless-shield,,8,True,False,dauntless-shield,,True,False,muy alto
+10190,Eternatus-Eternamax,Poison,Dragon,255,115,250,125,250,130,1125,100.0,0.0,pressure,,8,True,False,pressure,,True,False,muy alto
+10191,Urshifu-Rapid-Strike,Fighting,Water,100,130,100,63,60,97,550,1.9,105.0,unseen-fist,,8,True,False,unseen-fist,,True,False,alto
+10192,Zarude-Dada,Dark,Grass,105,120,105,70,95,105,600,1.8,70.0,leaf-guard,,8,False,False,leaf-guard,,True,False,muy alto
+10193,Calyrex-Ice,Psychic,Ice,100,165,150,85,130,50,680,2.4,809.1,as-one-glastrier,,8,True,False,as-one-glastrier,,True,False,muy alto
+10194,Calyrex-Shadow,Psychic,Ghost,100,85,80,165,100,150,680,2.4,53.6,as-one-spectrier,,8,True,False,as-one-spectrier,,True,False,muy alto
+10195,Venusaur-Gmax,Grass,Poison,80,82,83,100,100,80,525,24.0,1000.0,overgrow|chlorophyll,chlorophyll,1,False,False,overgrow,,True,True,alto
+10196,Charizard-Gmax,Fire,Flying,78,84,78,109,85,100,534,28.0,1000.0,blaze|solar-power,solar-power,1,False,False,blaze,,True,True,alto
+10197,Blastoise-Gmax,Water,Sin segundo tipo,79,83,100,85,105,78,530,25.0,1000.0,torrent|rain-dish,rain-dish,1,False,False,torrent,,False,True,alto
+10198,Butterfree-Gmax,Bug,Flying,60,45,50,90,80,70,395,17.0,1000.0,compound-eyes|tinted-lens,tinted-lens,1,False,False,compound-eyes,,True,True,medio
+10199,Pikachu-Gmax,Electric,Sin segundo tipo,35,55,40,50,50,90,320,21.0,1000.0,static|lightning-rod,lightning-rod,1,False,False,static,,False,True,bajo
+10200,Meowth-Gmax,Normal,Sin segundo tipo,40,45,35,40,40,90,290,33.0,1000.0,pickup|technician|unnerve,unnerve,1,False,False,pickup,technician,False,True,bajo
+10201,Machamp-Gmax,Fighting,Sin segundo tipo,90,130,80,65,85,55,505,25.0,1000.0,guts|no-guard|steadfast,steadfast,1,False,False,guts,no-guard,False,True,alto
+10202,Gengar-Gmax,Ghost,Poison,60,65,60,130,75,110,500,20.0,1000.0,cursed-body,,1,False,False,cursed-body,,True,False,alto
+10203,Kingler-Gmax,Water,Sin segundo tipo,55,130,115,50,50,75,475,19.0,1000.0,hyper-cutter|shell-armor|sheer-force,sheer-force,1,False,False,hyper-cutter,shell-armor,False,True,alto
+10204,Lapras-Gmax,Water,Ice,130,85,80,85,95,60,535,24.0,1000.0,water-absorb|shell-armor|hydration,hydration,1,False,False,water-absorb,shell-armor,True,True,alto
+10205,Eevee-Gmax,Normal,Sin segundo tipo,55,55,50,45,65,55,325,18.0,1000.0,run-away|adaptability|anticipation,anticipation,1,False,False,run-away,adaptability,False,True,bajo
+10206,Snorlax-Gmax,Normal,Sin segundo tipo,160,110,65,65,110,30,540,35.0,1000.0,immunity|thick-fat|gluttony,gluttony,1,False,False,immunity,thick-fat,False,True,alto
+10207,Garbodor-Gmax,Poison,Sin segundo tipo,80,95,82,60,82,75,474,21.0,1000.0,stench|weak-armor|aftermath,aftermath,5,False,False,stench,weak-armor,False,True,alto
+10208,Melmetal-Gmax,Steel,Sin segundo tipo,135,143,143,80,65,34,600,25.0,1000.0,iron-fist,,7,False,False,iron-fist,,False,False,muy alto
+10209,Rillaboom-Gmax,Grass,Sin segundo tipo,100,125,90,60,70,85,530,28.0,1000.0,overgrow|grassy-surge,grassy-surge,8,False,False,overgrow,,False,True,alto
+10210,Cinderace-Gmax,Fire,Sin segundo tipo,80,116,75,65,75,119,530,27.0,1000.0,blaze|libero,libero,8,False,False,blaze,,False,True,alto
+10211,Inteleon-Gmax,Water,Sin segundo tipo,70,85,65,125,65,120,530,40.0,1000.0,torrent|sniper,sniper,8,False,False,torrent,,False,True,alto
+10212,Corviknight-Gmax,Flying,Steel,98,87,105,53,85,67,495,14.0,1000.0,pressure|unnerve|mirror-armor,mirror-armor,8,False,False,pressure,unnerve,True,True,alto
+10213,Orbeetle-Gmax,Bug,Psychic,60,45,110,80,120,90,505,14.0,1000.0,swarm|frisk|telepathy,telepathy,8,False,False,swarm,frisk,True,True,alto
+10214,Drednaw-Gmax,Water,Rock,90,115,90,48,68,74,485,24.0,1000.0,strong-jaw|shell-armor|swift-swim,swift-swim,8,False,False,strong-jaw,shell-armor,True,True,alto
+10215,Coalossal-Gmax,Rock,Fire,110,80,120,80,90,30,510,42.0,1000.0,steam-engine|flame-body|flash-fire,flash-fire,8,False,False,steam-engine,flame-body,True,True,alto
+10216,Flapple-Gmax,Grass,Dragon,70,110,80,95,60,70,485,24.0,1000.0,ripen|gluttony|hustle,hustle,8,False,False,ripen,gluttony,True,True,alto
+10217,Appletun-Gmax,Grass,Dragon,110,85,80,100,80,30,485,24.0,1000.0,ripen|gluttony|thick-fat,thick-fat,8,False,False,ripen,gluttony,True,True,alto
+10218,Sandaconda-Gmax,Ground,Sin segundo tipo,72,107,125,65,70,71,510,22.0,1000.0,sand-spit|shed-skin|sand-veil,sand-veil,8,False,False,sand-spit,shed-skin,False,True,alto
+10219,Toxtricity-Amped-Gmax,Electric,Poison,75,98,70,114,70,75,502,24.0,1000.0,punk-rock|plus|technician,technician,8,False,False,punk-rock,plus,True,True,alto
+10220,Centiskorch-Gmax,Fire,Bug,100,115,65,90,90,65,525,75.0,1000.0,flash-fire|white-smoke|flame-body,flame-body,8,False,False,flash-fire,white-smoke,True,True,alto
+10221,Hatterene-Gmax,Psychic,Fairy,57,90,95,136,103,29,510,26.0,1000.0,healer|anticipation|magic-bounce,magic-bounce,8,False,False,healer,anticipation,True,True,alto
+10222,Grimmsnarl-Gmax,Dark,Fairy,95,120,65,95,75,60,510,32.0,1000.0,prankster|frisk|pickpocket,pickpocket,8,False,False,prankster,frisk,True,True,alto
+10223,Alcremie-Gmax,Fairy,Sin segundo tipo,65,60,75,110,121,64,495,30.0,1000.0,sweet-veil|aroma-veil,aroma-veil,8,False,False,sweet-veil,,False,True,alto
+10224,Copperajah-Gmax,Steel,Sin segundo tipo,122,130,69,80,69,30,500,23.0,1000.0,sheer-force|heavy-metal,heavy-metal,8,False,False,sheer-force,,False,True,alto
+10225,Duraludon-Gmax,Steel,Dragon,70,95,115,120,50,85,535,43.0,1000.0,light-metal|heavy-metal|stalwart,stalwart,8,False,False,light-metal,heavy-metal,True,True,alto
+10226,Urshifu-Single-Strike-Gmax,Fighting,Dark,100,130,100,63,60,97,550,29.0,1000.0,unseen-fist,,8,True,False,unseen-fist,,True,False,alto
+10227,Urshifu-Rapid-Strike-Gmax,Fighting,Water,100,130,100,63,60,97,550,26.0,1000.0,unseen-fist,,8,True,False,unseen-fist,,True,False,alto
+10228,Toxtricity-Low-Key-Gmax,Electric,Poison,75,98,70,114,70,75,502,24.0,1000.0,punk-rock|minus|technician,technician,8,False,False,punk-rock,minus,True,True,alto
+10229,Growlithe-Hisui,Fire,Rock,60,75,45,65,50,55,350,0.8,22.7,intimidate|flash-fire|rock-head,rock-head,1,False,False,intimidate,flash-fire,True,True,medio
+10230,Arcanine-Hisui,Fire,Rock,95,115,80,95,80,90,555,2.0,168.0,intimidate|flash-fire|rock-head,rock-head,1,False,False,intimidate,flash-fire,True,True,alto
+10231,Voltorb-Hisui,Electric,Grass,40,30,50,55,55,100,330,0.5,13.0,soundproof|static|aftermath,aftermath,1,False,False,soundproof,static,True,True,bajo
+10232,Electrode-Hisui,Electric,Grass,60,50,70,80,80,150,490,1.2,71.0,soundproof|static|aftermath,aftermath,1,False,False,soundproof,static,True,True,alto
+10233,Typhlosion-Hisui,Fire,Ghost,73,84,78,119,85,95,534,1.6,69.8,blaze|frisk,frisk,2,False,False,blaze,,True,True,alto
+10234,Qwilfish-Hisui,Dark,Poison,65,95,85,55,55,85,440,0.5,3.9,poison-point|swift-swim|intimidate,intimidate,2,False,False,poison-point,swift-swim,True,True,medio
+10235,Sneasel-Hisui,Fighting,Poison,55,95,55,35,75,115,430,0.9,27.0,inner-focus|keen-eye|pickpocket,pickpocket,2,False,False,inner-focus,keen-eye,True,True,medio
+10236,Samurott-Hisui,Water,Dark,90,108,80,100,65,85,528,1.5,58.2,torrent|sharpness,sharpness,5,False,False,torrent,,True,True,alto
+10237,Lilligant-Hisui,Grass,Fighting,70,105,75,50,75,105,480,1.2,19.2,chlorophyll|hustle|leaf-guard,leaf-guard,5,False,False,chlorophyll,hustle,True,True,alto
+10238,Zorua-Hisui,Normal,Ghost,35,60,40,85,40,70,330,0.7,12.5,illusion,,5,False,False,illusion,,True,False,bajo
+10239,Zoroark-Hisui,Normal,Ghost,55,100,60,125,60,110,510,1.6,73.0,illusion,,5,False,False,illusion,,True,False,alto
+10240,Braviary-Hisui,Psychic,Flying,110,83,70,112,70,65,510,1.7,43.4,keen-eye|sheer-force|tinted-lens,tinted-lens,5,False,False,keen-eye,sheer-force,True,True,alto
+10241,Sliggoo-Hisui,Steel,Dragon,58,75,83,83,113,40,452,0.7,68.5,sap-sipper|shell-armor|gooey,gooey,6,False,False,sap-sipper,shell-armor,True,True,alto
+10242,Goodra-Hisui,Steel,Dragon,80,100,100,110,150,60,600,1.7,334.1,sap-sipper|shell-armor|gooey,gooey,6,False,False,sap-sipper,shell-armor,True,True,muy alto
+10243,Avalugg-Hisui,Ice,Rock,95,127,184,34,36,38,514,1.4,262.4,strong-jaw|ice-body|sturdy,sturdy,6,False,False,strong-jaw,ice-body,True,True,alto
+10244,Decidueye-Hisui,Grass,Fighting,88,112,80,95,95,60,530,1.6,37.0,overgrow|scrappy,scrappy,7,False,False,overgrow,,True,True,alto
+10245,Dialga-Origin,Steel,Dragon,100,100,120,150,120,90,680,7.0,848.7,pressure|telepathy,telepathy,4,True,False,pressure,,True,True,muy alto
+10246,Palkia-Origin,Water,Dragon,90,100,100,150,120,120,680,6.3,659.0,pressure|telepathy,telepathy,4,True,False,pressure,,True,True,muy alto
+10247,Basculin-White-Striped,Water,Sin segundo tipo,70,92,65,80,55,98,460,1.0,18.0,rattled|adaptability|mold-breaker,mold-breaker,5,False,False,rattled,adaptability,False,True,alto
+10248,Basculegion-Female,Water,Ghost,120,92,65,100,75,78,530,3.0,110.0,swift-swim|adaptability|mold-breaker,mold-breaker,8,False,False,swift-swim,adaptability,True,True,alto
+10249,Enamorus-Therian,Fairy,Flying,74,115,110,135,100,46,580,1.6,48.0,overcoat,,8,True,False,overcoat,,True,False,alto
+10250,Tauros-Paldea-Combat-Breed,Fighting,Sin segundo tipo,75,110,105,30,70,100,490,1.4,115.0,intimidate|anger-point|cud-chew,cud-chew,1,False,False,intimidate,anger-point,False,True,alto
+10251,Tauros-Paldea-Blaze-Breed,Fighting,Fire,75,110,105,30,70,100,490,1.4,85.0,intimidate|anger-point|cud-chew,cud-chew,1,False,False,intimidate,anger-point,True,True,alto
+10252,Tauros-Paldea-Aqua-Breed,Fighting,Water,75,110,105,30,70,100,490,1.4,110.0,intimidate|anger-point|cud-chew,cud-chew,1,False,False,intimidate,anger-point,True,True,alto
+10253,Wooper-Paldea,Poison,Ground,55,45,45,25,25,15,210,0.4,11.0,poison-point|water-absorb|unaware,unaware,2,False,False,poison-point,water-absorb,True,True,bajo
+10254,Oinkologne-Female,Normal,Sin segundo tipo,115,90,70,59,90,65,489,1.0,120.0,aroma-veil|gluttony|thick-fat,thick-fat,9,False,False,aroma-veil,gluttony,False,True,alto
+10255,Dudunsparce-Three-Segment,Normal,Sin segundo tipo,125,100,80,85,75,55,520,4.5,47.4,serene-grace|run-away|rattled,rattled,9,False,False,serene-grace,run-away,False,True,alto
+10256,Palafin-Hero,Water,Sin segundo tipo,100,160,97,106,87,100,650,1.8,97.4,zero-to-hero,,9,False,False,zero-to-hero,,False,False,muy alto
+10257,Maushold-Family-Of-Three,Normal,Sin segundo tipo,74,75,70,65,75,111,470,0.3,2.8,friend-guard|cheek-pouch|technician,technician,9,False,False,friend-guard,cheek-pouch,False,True,alto
+10258,Tatsugiri-Droopy,Dragon,Water,68,50,60,120,95,82,475,0.3,8.0,commander|storm-drain,storm-drain,9,False,False,commander,,True,True,alto
+10259,Tatsugiri-Stretchy,Dragon,Water,68,50,60,120,95,82,475,0.3,8.0,commander|storm-drain,storm-drain,9,False,False,commander,,True,True,alto
+10260,Squawkabilly-Blue-Plumage,Normal,Flying,82,96,51,45,51,92,417,0.6,2.4,intimidate|hustle|guts,guts,9,False,False,intimidate,hustle,True,True,medio
+10261,Squawkabilly-Yellow-Plumage,Normal,Flying,82,96,51,45,51,92,417,0.6,2.4,intimidate|hustle|sheer-force,sheer-force,9,False,False,intimidate,hustle,True,True,medio
+10262,Squawkabilly-White-Plumage,Normal,Flying,82,96,51,45,51,92,417,0.6,2.4,intimidate|hustle|sheer-force,sheer-force,9,False,False,intimidate,hustle,True,True,medio
+10263,Gimmighoul-Roaming,Ghost,Sin segundo tipo,45,30,25,75,45,80,300,0.1,1.0,run-away,,9,False,False,run-away,,False,False,bajo
+10264,Koraidon-Limited-Build,Fighting,Dragon,100,135,115,85,100,135,670,3.5,303.0,orichalcum-pulse,,9,True,False,orichalcum-pulse,,True,False,muy alto
+10265,Koraidon-Sprinting-Build,Fighting,Dragon,100,135,115,85,100,135,670,3.5,303.0,orichalcum-pulse,,9,True,False,orichalcum-pulse,,True,False,muy alto
+10266,Koraidon-Swimming-Build,Fighting,Dragon,100,135,115,85,100,135,670,3.5,303.0,orichalcum-pulse,,9,True,False,orichalcum-pulse,,True,False,muy alto
+10267,Koraidon-Gliding-Build,Fighting,Dragon,100,135,115,85,100,135,670,3.5,303.0,orichalcum-pulse,,9,True,False,orichalcum-pulse,,True,False,muy alto
+10268,Miraidon-Low-Power-Mode,Electric,Dragon,100,85,100,135,115,135,670,2.8,240.0,hadron-engine,,9,True,False,hadron-engine,,True,False,muy alto
+10269,Miraidon-Drive-Mode,Electric,Dragon,100,85,100,135,115,135,670,2.8,240.0,hadron-engine,,9,True,False,hadron-engine,,True,False,muy alto
+10270,Miraidon-Aquatic-Mode,Electric,Dragon,100,85,100,135,115,135,670,2.8,240.0,hadron-engine,,9,True,False,hadron-engine,,True,False,muy alto
+10271,Miraidon-Glide-Mode,Electric,Dragon,100,85,100,135,115,135,670,2.8,240.0,hadron-engine,,9,True,False,hadron-engine,,True,False,muy alto
+10272,Ursaluna-Bloodmoon,Ground,Normal,113,70,120,135,65,52,555,2.4,290.0,minds-eye,,8,False,False,minds-eye,,True,False,alto
+10273,Ogerpon-Wellspring-Mask,Grass,Water,80,120,84,60,96,110,550,1.2,39.8,water-absorb,,9,True,False,water-absorb,,True,False,alto
+10274,Ogerpon-Hearthflame-Mask,Grass,Fire,80,120,84,60,96,110,550,1.2,39.8,mold-breaker,,9,True,False,mold-breaker,,True,False,alto
+10275,Ogerpon-Cornerstone-Mask,Grass,Rock,80,120,84,60,96,110,550,1.2,39.8,sturdy,,9,True,False,sturdy,,True,False,alto
+10276,Terapagos-Terastal,Normal,Sin segundo tipo,95,95,110,105,110,85,600,0.3,16.0,tera-shell,,9,True,False,tera-shell,,False,False,muy alto
+10277,Terapagos-Stellar,Normal,Sin segundo tipo,160,105,110,130,110,85,700,1.7,77.0,teraform-zero,,9,True,False,teraform-zero,,False,False,muy alto
+10278,Clefable-Mega,Fairy,Flying,95,80,93,135,110,70,583,1.7,42.3,magic-bounce,,1,False,False,magic-bounce,,True,False,muy alto
+10279,Victreebel-Mega,Grass,Poison,80,125,85,135,95,70,590,4.5,125.5,innards-out,,1,False,False,innards-out,,True,False,muy alto
+10280,Starmie-Mega,Water,Psychic,60,100,105,130,105,120,620,2.3,80.0,huge-power,,1,False,False,huge-power,,True,False,muy alto
+10281,Dragonite-Mega,Dragon,Flying,91,124,115,145,125,100,700,2.2,290.0,multiscale,,1,False,False,multiscale,,True,False,muy alto
+10282,Meganium-Mega,Grass,Fairy,80,92,115,143,115,80,625,2.4,201.0,mega-sol,,2,False,False,mega-sol,,True,False,muy alto
+10283,Feraligatr-Mega,Water,Dragon,85,160,125,89,93,78,630,2.3,108.8,dragonize,,2,False,False,dragonize,,True,False,muy alto
+10284,Skarmory-Mega,Steel,Flying,65,140,110,40,100,110,565,1.7,40.4,stalwart,,2,False,False,stalwart,,True,False,alto
+10285,Froslass-Mega,Ice,Ghost,70,80,70,140,100,120,580,2.6,29.6,snow-warning,,4,False,False,snow-warning,,True,False,alto
+10286,Emboar-Mega,Fire,Fighting,110,148,75,110,110,75,628,1.8,180.3,mold-breaker,,5,False,False,mold-breaker,,True,False,muy alto
+10287,Excadrill-Mega,Ground,Steel,110,165,100,65,65,103,608,0.9,60.0,piercing-drill,,5,False,False,piercing-drill,,True,False,muy alto
+10288,Scolipede-Mega,Bug,Poison,60,140,149,75,99,62,585,3.2,230.5,,,5,False,False,,,True,False,muy alto
+10289,Scrafty-Mega,Dark,Fighting,65,130,135,55,135,68,588,1.1,31.0,,,5,False,False,,,True,False,muy alto
+10290,Eelektross-Mega,Electric,Sin segundo tipo,85,145,80,135,90,80,615,3.0,180.0,,,5,False,False,,,False,False,muy alto
+10291,Chandelure-Mega,Ghost,Fire,60,75,110,175,110,90,620,2.5,69.6,infiltrator,,5,False,False,infiltrator,,True,False,muy alto
+10292,Chesnaught-Mega,Grass,Fighting,88,137,172,74,115,44,630,1.6,90.0,bulletproof,,6,False,False,bulletproof,,True,False,muy alto
+10293,Delphox-Mega,Fire,Psychic,75,69,72,159,125,134,634,1.5,39.0,levitate,,6,False,False,levitate,,True,False,muy alto
+10294,Greninja-Mega,Water,Dark,72,125,77,133,81,142,630,1.5,40.0,protean,,6,False,False,protean,,True,False,muy alto
+10295,Pyroar-Mega,Fire,Normal,86,88,92,129,86,126,607,1.5,93.3,,,6,False,False,,,True,False,muy alto
+10296,Floette-Mega,Fairy,Sin segundo tipo,74,85,87,155,148,102,651,0.2,100.8,fairy-aura,,6,False,False,fairy-aura,,False,False,muy alto
+10297,Malamar-Mega,Dark,Psychic,86,102,88,98,120,88,582,2.9,69.8,,,6,False,False,,,True,False,muy alto
+10298,Barbaracle-Mega,Rock,Fighting,72,140,130,64,106,88,600,2.2,100.0,,,6,False,False,,,True,False,muy alto
+10299,Dragalge-Mega,Poison,Dragon,65,85,105,132,163,44,594,2.1,100.3,,,6,False,False,,,True,False,muy alto
+10300,Hawlucha-Mega,Fighting,Flying,78,137,100,74,93,118,600,1.0,25.0,no-guard,,6,False,False,no-guard,,True,False,muy alto
+10301,Zygarde-Mega,Dragon,Ground,216,70,91,216,85,100,778,7.7,610.0,,,6,True,False,,,True,False,muy alto
+10302,Drampa-Mega,Normal,Dragon,78,85,110,160,116,36,585,3.0,240.5,berserk,,7,False,False,berserk,,True,False,muy alto
+10303,Falinks-Mega,Fighting,Sin segundo tipo,65,135,135,70,65,100,570,1.6,99.0,,,8,False,False,,,False,False,alto
+10304,Raichu-Mega-X,Electric,Sin segundo tipo,60,135,95,90,95,110,585,1.2,38.0,,,1,False,False,,,False,False,muy alto
+10305,Raichu-Mega-Y,Electric,Sin segundo tipo,60,100,55,160,80,130,585,1.0,26.0,,,1,False,False,,,False,False,muy alto
+10306,Chimecho-Mega,Psychic,Steel,75,50,110,135,120,65,555,1.2,8.0,levitate,,3,False,False,levitate,,True,False,alto
+10307,Absol-Mega-Z,Dark,Ghost,65,154,60,75,60,151,565,1.2,49.0,,,3,False,False,,,True,False,alto
+10308,Staraptor-Mega,Fighting,Flying,85,140,100,60,90,110,585,1.9,50.0,,,4,False,False,,,True,False,muy alto
+10309,Garchomp-Mega-Z,Dragon,Sin segundo tipo,108,130,85,141,85,151,700,1.9,99.0,,,4,False,False,,,False,False,muy alto
+10310,Lucario-Mega-Z,Fighting,Steel,70,100,70,164,70,151,625,1.3,49.4,,,4,False,False,,,True,False,muy alto
+10311,Heatran-Mega,Fire,Steel,91,120,106,175,141,67,700,2.8,570.0,,,4,True,False,,,True,False,muy alto
+10312,Darkrai-Mega,Dark,Sin segundo tipo,70,120,130,165,130,85,700,3.0,240.0,,,4,False,False,,,False,False,muy alto
+10313,Golurk-Mega,Ground,Ghost,89,159,105,70,105,55,583,4.0,330.0,unseen-fist,,5,False,False,unseen-fist,,True,False,muy alto
+10314,Meowstic-Mega,Psychic,Sin segundo tipo,74,48,76,143,101,124,566,0.8,10.1,trace,,6,False,False,trace,,False,False,alto
+10315,Crabominable-Mega,Fighting,Ice,97,157,122,62,107,33,578,2.6,252.8,iron-fist,,7,False,False,iron-fist,,True,False,alto
+10316,Golisopod-Mega,Bug,Steel,75,150,175,70,120,40,630,2.3,148.0,,,7,False,False,,,True,False,muy alto
+10317,Magearna-Mega,Steel,Fairy,80,125,115,170,115,95,700,1.3,248.1,,,7,False,False,,,True,False,muy alto
+10318,Magearna-Original-Mega,Steel,Fairy,80,125,115,170,115,95,700,1.3,248.1,,,7,False,False,,,True,False,muy alto
+10319,Zeraora-Mega,Electric,Sin segundo tipo,88,157,75,147,80,153,700,1.5,44.5,,,7,False,False,,,False,False,muy alto
+10320,Scovillain-Mega,Grass,Fire,65,138,85,138,85,75,586,1.2,22.0,spicy-spray,,9,False,False,spicy-spray,,True,False,muy alto
+10321,Glimmora-Mega,Rock,Poison,83,90,105,150,96,101,625,2.8,77.0,adaptability,,9,False,False,adaptability,,True,False,muy alto
+10322,Tatsugiri-Curly-Mega,Dragon,Water,68,65,90,135,125,92,575,0.6,24.0,,,9,False,False,,,True,False,alto
+10323,Tatsugiri-Droopy-Mega,Dragon,Water,68,65,90,135,125,92,575,0.6,24.0,,,9,False,False,,,True,False,alto
+10324,Tatsugiri-Stretchy-Mega,Dragon,Water,68,65,90,135,125,92,575,0.6,24.0,,,9,False,False,,,True,False,alto
+10325,Baxcalibur-Mega,Dragon,Ice,115,175,117,105,101,87,700,2.1,315.0,,,9,False,False,,,True,False,muy alto
